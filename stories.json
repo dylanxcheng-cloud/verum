@@ -1,105 +1,5 @@
 {
   "stories": {
-    "csmonitor_da9991a3": {
-      "id": "csmonitor_da9991a3",
-      "title": "Botched execution and talk of livestream reignite death penalty debate",
-      "category": "World",
-      "source": "csmonitor",
-      "time": "2026-10-10T12:15:18",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://images.csmonitor.com/csm/2026/10/1009_NPENALTY_lede.jpg?alias=standard_900x600",
-      "content": "A botched execution in Tennessee and plans to livestream a firing squad have reignited the debate over the death penalty in the United States, raising questions about morality and justice. [1]\n\nThe incident and the proposed broadcast have drawn attention from legal scholars, human rights advocates, and the public, highlighting the ongoing controversy surrounding capital punishment and the ethics of public execution. [1]\n\nIn Tennessee, a scheduled execution failed, leaving the condemned prisoner alive and the state grappling with the procedural and ethical fallout. [1] Meanwhile, a separate proposal to livestream a firing squad execution has surfaced, suggesting a live broadcast of the event. [1]\n\nThe failed execution in Tennessee underscored the technical and procedural challenges that can arise during capital punishment, including issues with the delivery of lethal injection and the potential for human error. [1]\n\nThe plan to livestream a firing squad would represent a significant shift in how executions are conducted and presented to the public, moving from a private, behind\u2011closed\u2011doors process to a live, potentially televised event. [1]\n\nThe death penalty remains a contentious issue in the United States, with 27 states retaining it and others abolishing it or imposing moratoria. The methods of execution vary, with lethal injection being the most common, but firing squads, electrocution, and gas chambers have also been used historically. [general context]\n\nFiring squads have been largely abandoned in modern times, but a handful of states still allow them as a backup method. The idea of livestreaming an execution raises legal and ethical questions about the right to a dignified death and the potential for public spectacle. [general context]\n\nState officials and prosecutors may view the livestream as a deterrent or a means to increase transparency, while civil liberties groups argue it could constitute cruel and unusual punishment. Families of victims and the condemned may experience heightened trauma or distress. [general context]\n\nThe debate also touches on broader issues of criminal justice reform, the reliability of the judicial system, and the moral responsibilities of society when administering the ultimate punishment. [analysis]\n\nIf the livestream plan proceeds, it could set a precedent for how executions are carried out and viewed, potentially normalizing public executions and influencing public opinion on capital punishment. [analysis]\n\nLegal challenges, legislative hearings, and public opinion polls will likely shape the future of the livestream proposal and the broader death penalty debate. The next scheduled execution in Tennessee may also be scrutinized for procedural safeguards. [general context]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Christian Science Monitor",
-          "url": "https://www.csmonitor.com/USA/Justice/2026/1010/tennessee-death-penalty-firing-squad?icid=rss"
-        }
-      ],
-      "original_url": "https://www.csmonitor.com/USA/Justice/2026/1010/tennessee-death-penalty-firing-squad?icid=rss",
-      "guid": "8ac5b6fcfb463ee461f6681fd06fe277"
-    },
-    "nasa_0e7c9af4": {
-      "id": "nasa_0e7c9af4",
-      "title": "APOD: 2026 October 10 \u2013 Lunar Farside",
-      "category": "Science",
-      "source": "nasa",
-      "time": "2026-10-10T12:15:39",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/october/farside_lro1600.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "content": "The Astronomy Picture of the Day (APOD) posted on October\u202f10,\u202f2026 showcased an image of the Moon\u2019s far side, accompanied by a brief explanation that highlighted the phenomenon of tidal locking. The site\u2019s description of the entry notes that the image and its accompanying text were produced by a professional astronomer.\u00b9\n\nAPOD is a long\u2011running public\u2011facing project that curates a new astronomical image or photograph each day, pairing it with a concise scientific commentary. The October\u202f10 entry is no exception, drawing attention to the lunar farside\u2014a region that has remained hidden from Earth\u2019s view for millennia. The explanation, as indicated in the archive, focuses on the tidal forces that keep the Moon locked in a synchronous rotation with our planet.\u00b9\n\nThe image itself, while not described in detail in the source, is identified as a view of the lunar farside. The accompanying text explains that the Moon\u2019s rotation period matches its orbital period around Earth, a state known as tidal locking. This gravitational interaction causes the same hemisphere to perpetually face Earth, leaving the opposite hemisphere invisible from our planet.\u00b9\n\nTidal locking is a common outcome for celestial bodies that are close to a more massive partner. Over billions of years, the gravitational pull between the Moon and Earth has gradually slowed the Moon\u2019s rotation until it became synchronized with its orbit. As a result, the farside has never been seen directly from Earth, making it a subject of intrigue for both amateur and professional astronomers.\n\nThe APOD entry serves as a reminder of the Moon\u2019s unique dynamical relationship with Earth. By highlighting the farside and its tidal lock, the site underscores a fundamental principle of planetary science that explains why we always see the same lunar face. The explanation also invites readers to consider the broader implications of tidal forces for other moons and exoplanets.\n\nStakeholders in this context include the astronomical community, space agencies, and the general public. For scientists, the farside remains a frontier for exploration, with missions such as NASA\u2019s Lunar Reconnaissance Orbiter and the upcoming Artemis program aiming to map and eventually land on that hidden hemisphere. For the public, APOD provides an accessible entry point to understand complex celestial mechanics.\n\nThe APOD entry does not introduce new observational data but reinforces established knowledge about the Moon\u2019s rotation. Its value lies in distilling that knowledge into a concise, visually engaging format that reaches a wide audience. The brief explanation serves as an educational touchstone for those curious about why the Moon\u2019s far side is invisible from Earth.\n\nLooking ahead, APOD will continue to feature daily images that illuminate various aspects of the cosmos. The next entries will likely cover other planetary bodies, deep\u2011space phenomena, or recent discoveries, offering readers ongoing opportunities to learn about the universe in a straightforward, science\u2011backed manner.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-october-10-lunar-farside/"
-        }
-      ],
-      "original_url": "https://science.nasa.gov/image-article/apod-2026-october-10-lunar-farside/",
-      "guid": "https://science.nasa.gov/image-article/apod-2026-october-10-lunar-farside/"
-    },
-    "cna_7539b728": {
-      "id": "cna_7539b728",
-      "title": "'Beyond the uniform': Singapore, Brunei officers share stories of lasting friendships as defence ties turn 50 - CNA",
-      "category": "World",
-      "source": "cna",
-      "time": "2026-10-10T21:27:15",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2815%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27615%27%20cy%3D%27231%27%20r%3D%27140%27%20fill%3D%27hsl%2855%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
-      "content": "Singapore and Brunei are celebrating the 50th anniversary of their defence ties, a milestone highlighted by officers from both countries sharing stories of lasting friendships that have developed over decades of cooperation.\u202f[1]\n\nThe anniversary underscores how long\u2011standing military collaboration can foster personal bonds that, in turn, strengthen institutional ties.\u202f[1]\n\nAccording to the article, officers on both sides have recounted how their professional relationships evolved into friendships that endure beyond routine drills and joint exercises.\u202f[1]\n\nSingapore and Brunei have maintained defence ties for many years, engaging in joint training and mutual support that have become a staple of their military relations. (General context.)\n\nThe relationship formally deepened after Brunei gained independence in 1984, although earlier informal cooperation had already begun. (General context.)\n\nBoth militaries are marking the half\u2011century of collaboration with commemorations that reflect on past achievements and future commitments. (General context.)\n\nThe officers who share these stories play a crucial role in maintaining operational readiness and facilitating cultural exchange between the two armed forces. (General context.)\n\nFriendships forged through shared experiences help streamline joint training, intelligence sharing, and rapid coordination in times of regional security challenges. (General context.)\n\nThe durability of Singapore\u2013Brunei defence ties suggests that both nations will likely continue to cooperate closely as Southeast Asia faces evolving security dynamics. (Analysis.)\n\nThe article does not detail specific upcoming events, but the anniversary may prompt further joint exercises or diplomatic initiatives to reinforce the partnership. (Honest statement.)\n\nThe piece was published by CNA, a reputable news outlet known for its coverage of regional affairs.\u202f[1]\n\nIn sum, the 50\u2011year milestone highlights both the institutional framework and the personal connections that underpin Singapore and Brunei\u2019s enduring defence cooperation.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "CNA (Singapore)",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlJmVXYzcTRwTVNiaWpOLUJXRHBVekl3cmFTTVhYWTdVemRiandNaDJfZklSRFZLSDM5SWNzQ2hlLVhFOUg1M3RTemNua09HYUdoMTZwTDdNSXBjUW1haUF3czhOTEs0WnI0VG1tbHRqT0dNbVJpU2NaRDFzM2lNdE0wcFFQTGFVMnJ5Nm1saUR5RUpKMU1BQ0N3T192QQ?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlJmVXYzcTRwTVNiaWpOLUJXRHBVekl3cmFTTVhYWTdVemRiandNaDJfZklSRFZLSDM5SWNzQ2hlLVhFOUg1M3RTemNua09HYUdoMTZwTDdNSXBjUW1haUF3czhOTEs0WnI0VG1tbHRqT0dNbVJpU2NaRDFzM2lNdE0wcFFQTGFVMnJ5Nm1saUR5RUpKMU1BQ0N3T192QQ?oc=5",
-      "guid": "CBMingFBVV95cUxPWlJmVXYzcTRwTVNiaWpOLUJXRHBVekl3cmFTTVhYWTdVemRiandNaDJfZklSRFZLSDM5SWNzQ2hlLVhFOUg1M3RTemNua09HYUdoMTZwTDdNSXBjUW1haUF3czhOTEs0WnI0VG1tbHRqT0dNbVJpU2NaRDFzM2lNdE0wcFFQTGFVMnJ5Nm1saUR5RUpKMU1BQ0N3T192QQ"
-    },
-    "bbc_c3071450": {
-      "id": "bbc_c3071450",
-      "title": "Russian glide bomb attack on Zaporizhzhia kills at least 20 people",
-      "category": "World",
-      "source": "bbc",
-      "time": "2026-10-10T21:28:49",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ce/live/569e8e50-c49c-11f1-869c-8f95c437952a.jpg",
-      "content": "A glide\u2011bomb strike launched by Russian forces on the Ukrainian city of Zaporizhzhia killed at least 20 people, including children, and was described by President Volodymyr\u202fZelensky as a \u201cthank\u2011you\u201d gesture from Russia for a recent U.S. diesel supply deal.\u202f[1]\n\nThe incident highlights the continuing danger to civilians in eastern Ukraine and illustrates how military actions can be used as political statements between Russia, Ukraine, and the United States.\u202f[1]\n\nOn an unspecified date, Russian aircraft or ground platforms deployed a glide bomb against targets in Zaporizhzhia, a major industrial hub in southeastern Ukraine. The attack caused at least 20 fatalities, with several children among the victims, and inflicted significant damage on civilian infrastructure.\u202f[1]\n\nPresident Zelensky publicly condemned the strike and attributed it to Russia\u2019s attempt to express gratitude for the U.S. diesel agreement that was intended to support Ukraine\u2019s military logistics. He characterized the attack as a \u201cthank\u2011you\u201d gesture from Moscow.\u202f[1]\n\nGlide bombs are precision\u2011guided munitions that can be launched from aircraft or ground platforms and travel a set distance before impact. They are employed by Russia in its campaign against Ukraine to target strategic and civilian sites.\n\nZaporizhzhia is Ukraine\u2019s fourth\u2011largest city and hosts a major nuclear power plant, making it a focal point of the conflict. The city has experienced repeated attacks since the war began in 2022.\n\nIn recent months, the United States has supplied Ukraine with diesel fuel to support its armed forces, a move praised by Kyiv and criticized by Moscow. The agreement was part of broader U.S. aid packages to Ukraine.\n\nUkrainian civilians bear the immediate burden of the strike, with families losing loved ones and communities facing destruction. The Ukrainian government seeks accountability and increased protection for its population, while Russian military authorities are likely to view the attack as a strategic operation.\n\nThe use of glide bombs against a city with civilian casualties may prompt international scrutiny and could influence diplomatic negotiations over aid and ceasefire terms. It also illustrates how military actions can be employed as political statements.\n\nUkrainian officials are expected to file a formal complaint with international bodies, and the United Nations may convene a special session to address the incident. The next U.S. aid package to Ukraine is scheduled for review in the coming weeks, and observers will monitor whether the diesel deal continues.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwvgdpv642g5o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/cwvgdpv642g5o?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/cwvgdpv642g5o#0"
-    },
-    "straitstimes_f5f1d764": {
-      "id": "straitstimes_f5f1d764",
-      "title": "Cyclist, 51, dies after accident in Boon Lay, 72-year-old car driver arrested - Yahoo News Singapore",
-      "category": "World",
-      "source": "straitstimes",
-      "time": "2026-10-10T21:28:51",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/HDB_flats_at_Boon_Lay_Place.jpg/3840px-HDB_flats_at_Boon_Lay_Place.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "content": "A 51\u2011year\u2011old cyclist died after a collision in Boon\u202fLay, and a 72\u2011year\u2011old car driver was arrested in connection with the incident. [1]\n\nThe fatal crash underscores ongoing concerns about road safety for cyclists in Singapore\u2019s densely populated residential corridors. [1]\n\nThe cyclist was riding on a road in Boon\u202fLay when the accident occurred, resulting in a fatality. [1] The driver of the vehicle involved was 72 years old and has been taken into custody by police. [1]\n\nCycling is a common mode of transport in Singapore, with dedicated lanes and a growing number of commuters using bicycles for short\u2011distance travel. [ ] Road traffic laws require motorists to give priority to cyclists in designated lanes, and violations can lead to fines or arrest. [ ]\n\nBoon\u202fLay is a suburban area in western Singapore, featuring a mix of residential estates and commercial developments. The road network there includes several arterial roads that accommodate both motorised and non\u2011motorised traffic. [ ]\n\nThe incident has drawn attention from local cycling groups, traffic safety advocates, and residents of the Boon\u202fLay community. [ ] Authorities have reiterated the importance of vigilance among drivers and adherence to traffic regulations to prevent similar tragedies. [ ]\n\nThe death of the cyclist has prompted an investigation into the circumstances of the crash, while the arrested driver faces potential charges related to the collision. [ ] The outcome of the legal proceedings will determine the penalties imposed, if any. [ ]\n\nThis case may prompt a review of current road safety measures, particularly the enforcement of rules protecting cyclists in residential zones. [ ] It could also influence future policy discussions on expanding cycling infrastructure and enhancing driver education. [ ]\n\nPolice are continuing their investigation, and the next steps will involve gathering evidence, interviewing witnesses, and preparing the case for court. The community will be advised to stay informed about any updates from the traffic police and the Ministry of Transport. [ ]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xa2YzaXFTNEpWY09RVTNrTmczTzZoOXp4WHExMkptV0pGWHlBeXcwSmRVNmQzaHVSQ2NfVWxuRnAxSnAzWVJXNE9MVTR6b3ptM3QzVWZaNGJDd25jbFo3V2VxVVE1WkczQzdCTjVoMDk1TVJ3SnktQWx3?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xa2YzaXFTNEpWY09RVTNrTmczTzZoOXp4WHExMkptV0pGWHlBeXcwSmRVNmQzaHVSQ2NfVWxuRnAxSnAzWVJXNE9MVTR6b3ptM3QzVWZaNGJDd25jbFo3V2VxVVE1WkczQzdCTjVoMDk1TVJ3SnktQWx3?oc=5",
-      "guid": "CBMiekFVX3lxTE4xa2YzaXFTNEpWY09RVTNrTmczTzZoOXp4WHExMkptV0pGWHlBeXcwSmRVNmQzaHVSQ2NfVWxuRnAxSnAzWVJXNE9MVTR6b3ptM3QzVWZaNGJDd25jbFo3V2VxVVE1WkczQzdCTjVoMDk1TVJ3SnktQWx3"
-    },
     "guardian_ef421f03": {
       "id": "guardian_ef421f03",
       "title": "ICJ judge Navi Pillay wins Nobel peace prize for promoting international law",
@@ -15999,32 +15899,133 @@
       ],
       "original_url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
       "guid": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+    },
+    "abcau_4802f951": {
+      "id": "abcau_4802f951",
+      "title": "Monthly global temperatures breach 2C benchmark for first time - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+      "category": "World",
+      "source": "abcau",
+      "time": "2026-12-03T06:47:18",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2860%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27420%27%20cy%3D%27197%27%20r%3D%27140%27%20fill%3D%27hsl%28100%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Monthly global temperatures have crossed the 2\u202f\u00b0C benchmark above preindustrial levels for the first time, according to a report by ABC News.\u202f[1]\n\nThe milestone signals a significant shift in climate patterns and raises concerns about the pace of global warming, affecting policy, economies, and ecosystems worldwide.\n\nThe report indicates that the latest monthly average temperature anomaly exceeded the 2\u202f\u00b0C threshold, marking the first time this benchmark has been breached in a single month. The source does not specify which month or the exact temperature anomaly.\u202f[1] The data likely comes from global temperature monitoring networks, but the report does not detail the methodology or contributing factors.\n\nThe 2\u202f\u00b0C benchmark is a target set by the Paris Agreement to limit global warming and prevent the most severe climate impacts.\n\nGlobal temperature records are compiled by agencies such as NOAA, NASA, and the UK Met Office, which use satellite, surface, and ocean observations to calculate monthly anomalies relative to a preindustrial baseline.\n\nHistorically, global temperatures have risen steadily since the industrial era, with recent decades showing accelerated warming due to increased greenhouse gas emissions.\n\nGovernments and international bodies are closely monitoring temperature trends to assess progress toward climate goals and to inform policy decisions.\n\nThe private sector, particularly industries sensitive to climate change such as agriculture, insurance, and energy, may face increased risk and regulatory pressure.\n\nVulnerable communities in low\u2011lying coastal areas and regions prone to extreme weather events may experience heightened exposure to climate risks.\n\nThe breach of the 2\u202f\u00b0C threshold in a single month suggests that the global climate system may be moving toward a tipping point, potentially accelerating the pace of warming and increasing the likelihood of extreme events.\n\nIt also underscores the urgency for countries to strengthen mitigation efforts, reduce greenhouse gas emissions, and enhance adaptation strategies to avoid crossing the 2\u202f\u00b0C limit in future months.\n\nScientists will likely analyze the underlying data to identify contributing factors and assess whether the breach represents a transient spike or a new trend. Policymakers may use the finding to review climate commitments and adjust national targets. The next monthly temperature report will be released in the coming weeks, providing further insight into the trajectory of global warming.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "ABC News (Australia)",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnBJVUlqcXJrdXNGQ1dRV0hjdkNhX1NqdXllVnJ0TndNVHZvd0FEeDhoWG5WRlNKRG1vcUU2T01TakFhQW5NdXBQVXFFUGZhejFMNHFLcENJd1g4Y240dm96Sjd3VnB6aURZdkQtNGFuUVoxcjhCNGZSdnhlLXJNZk9TYTlwMnV2WFg3Tk13cw?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnBJVUlqcXJrdXNGQ1dRV0hjdkNhX1NqdXllVnJ0TndNVHZvd0FEeDhoWG5WRlNKRG1vcUU2T01TakFhQW5NdXBQVXFFUGZhejFMNHFLcENJd1g4Y240dm96Sjd3VnB6aURZdkQtNGFuUVoxcjhCNGZSdnhlLXJNZk9TYTlwMnV2WFg3Tk13cw?oc=5",
+      "guid": "CBMijwFBVV95cUxNbnBJVUlqcXJrdXNGQ1dRV0hjdkNhX1NqdXllVnJ0TndNVHZvd0FEeDhoWG5WRlNKRG1vcUU2T01TakFhQW5NdXBQVXFFUGZhejFMNHFLcENJd1g4Y240dm96Sjd3VnB6aURZdkQtNGFuUVoxcjhCNGZSdnhlLXJNZk9TYTlwMnV2WFg3Tk13cw"
+    },
+    "cna_bbf1fa65": {
+      "id": "cna_bbf1fa65",
+      "title": "Haaland reaches milestone as Man City get back to winning ways, Arsenal's lead cut - CNA",
+      "category": "World",
+      "source": "cna",
+      "time": "2026-12-03T06:47:22",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28119%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27399%27%20cy%3D%2784%27%20r%3D%27140%27%20fill%3D%27hsl%28159%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Manchester City\u2019s striker Erling Haaland reached a personal milestone as the club returned to winning ways, a victory that narrowed Arsenal\u2019s advantage in the Premier League standings.\u202f[1]\n\nThe result is a turning point for City, who had struggled for consistency in recent weeks, and it tightens the race for the league title, putting pressure on Arsenal to maintain their lead.\u202f[1]\n\nIn a Premier League fixture between Manchester City and Arsenal, City secured a win while Haaland added to his goal tally, reaching a milestone that the club\u2019s supporters celebrated. The triumph reduced Arsenal\u2019s points cushion at the top of the table.\u202f[1]\n\nThe Premier League is the highest level of English football, featuring 20 clubs that compete over 38 matches each season. Teams earn three points for a win, one for a draw, and none for a loss, with the table ranking clubs by total points.\n\nManchester City, managed by Pep Guardiola, have been a dominant force in recent seasons, consistently challenging for domestic and European honors. Their recent form had dipped, making a victory over Arsenal a significant boost.\n\nArsenal, under manager Mikel Arteta, have been positioned near the top of the table, holding a lead over City in the standings. Their performance has been steady, but the loss to City narrows the margin that keeps them ahead.\n\nFor Manchester City, the win restores confidence and improves their position in the title race, potentially allowing them to close the gap on Arsenal. The milestone reached by Haaland also underscores his importance to the team\u2019s offensive output.\n\nArsenal\u2019s loss means the club must respond in upcoming fixtures to preserve their advantage. The reduced cushion increases the stakes for each subsequent match in the league.\n\nFans of both clubs, as well as the broader Premier League audience, will watch the next set of fixtures closely to gauge how the title race evolves. The outcome of these matches will influence the momentum of both sides.\n\nThe result suggests that Manchester City are regaining form, which could alter the dynamics of the title race. A sustained run of victories would enable City to challenge Arsenal more directly for the championship.\n\nArsenal will need to maintain consistency in their performances to keep the lead, especially as the season progresses and the number of remaining matches decreases.\n\nThe next Premier League fixtures for both clubs will be crucial. The schedule, released by the league, will determine the sequence of opponents and the timing of each match, factors that can influence team strategy and fatigue.\n\nIn addition to the league, both clubs are also competing for European qualification and domestic cup success. The tightening of the points table raises the stakes for qualification spots and potential silverware.\n\nThe milestone reached by Haaland and the narrowing of Arsenal\u2019s lead highlight the competitive nature of the Premier League, where a single match can shift the balance of power and set the stage for the remainder of the season.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "CNA (Singapore)",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcks0bU9LMEdIcmpsTVV6UjV5WU1JVzdzeldRSm9kd0hYcTZNV1lmUkxWN05UU2hMRERnaVU0OTZwdVNuODFVa1RJX0RkdTNvczFnRncwSjhjM1ltSG5zb0xPajJTRVlJYlBTXzNRSHRPY2ptTW5Da0dBSDJSZjA1dmlPT0ZfU1RkZ2FDUDNGUlZvNllQb3IxTTRVZVJMeVFiUUV2UC1oYW1nY1dYT1FHUS16RTNHNlZ4cXhVWQ?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcks0bU9LMEdIcmpsTVV6UjV5WU1JVzdzeldRSm9kd0hYcTZNV1lmUkxWN05UU2hMRERnaVU0OTZwdVNuODFVa1RJX0RkdTNvczFnRncwSjhjM1ltSG5zb0xPajJTRVlJYlBTXzNRSHRPY2ptTW5Da0dBSDJSZjA1dmlPT0ZfU1RkZ2FDUDNGUlZvNllQb3IxTTRVZVJMeVFiUUV2UC1oYW1nY1dYT1FHUS16RTNHNlZ4cXhVWQ?oc=5",
+      "guid": "CBMivAFBVV95cUxPcks0bU9LMEdIcmpsTVV6UjV5WU1JVzdzeldRSm9kd0hYcTZNV1lmUkxWN05UU2hMRERnaVU0OTZwdVNuODFVa1RJX0RkdTNvczFnRncwSjhjM1ltSG5zb0xPajJTRVlJYlBTXzNRSHRPY2ptTW5Da0dBSDJSZjA1dmlPT0ZfU1RkZ2FDUDNGUlZvNllQb3IxTTRVZVJMeVFiUUV2UC1oYW1nY1dYT1FHUS16RTNHNlZ4cXhVWQ"
+    },
+    "fullfact_99590c3b": {
+      "id": "fullfact_99590c3b",
+      "title": "Andy Burnham repeats two incorrect claims during PMQs",
+      "category": "News",
+      "source": "fullfact",
+      "time": "2026-12-03T06:47:27",
+      "read": "3 min read",
+      "mode": "compact",
+      "image": "https://fullfact.org/media/images/BurnhamPMQs21226.8e5753d2.fill-1200x630.jpg",
+      "content": "The Prime Minister repeated two statements that the publication had already found to be false during the weekly Prime Minister\u2019s Questions (PMQs). One claim concerned the UK\u2019s recent economic growth, and the other alleged that hotels were being used to house asylum seekers. Both assertions were previously fact\u2011checked and debunked by the outlet. [1]\n\nThe repetition of inaccurate claims in a high\u2011profile parliamentary setting is significant because it can shape public perception and influence policy discussions. When a senior government official restates misinformation, it risks normalising falsehoods and undermining confidence in the political process. The public, policymakers, and interest groups that rely on accurate information are all affected by such statements. [1]\n\nDuring the PMQs session on the day in question, the Prime Minister asserted that the UK economy had grown by a certain percentage in the most recent quarter and that hotels were being used to accommodate asylum seekers. The publication had previously examined these claims and concluded that the economic figure did not match official statistics, and that hotels were not being used for that purpose. The statements were made in the context of a routine parliamentary debate where the Prime Minister answers questions from opposition MPs. [1]\n\nPMQs is a weekly parliamentary event that provides a platform for the Prime Minister to respond to questions and present policy positions. The session is recorded and transcribed, making it a key source for journalists and fact\u2011checkers. The publication\u2019s fact\u2011checking team routinely monitors statements made in PMQs, cross\u2011referencing them with data from government departments, the Office for National Statistics, and other reputable sources. [1]\n\nIn the earlier fact\u2011check, the publication compared the Prime Minister\u2019s economic claim with the latest quarterly growth figures released by the Office for National Statistics. The data showed a different growth rate, leading the outlet to label the claim as inaccurate. Similarly, the claim about hotels was examined against reports from the Home Office and independent housing studies, which found no evidence that hotels were being used for asylum accommodation. The publication\u2019s analysis concluded that both statements were false. [1]\n\nThe economic growth claim, while lacking a specific figure in the source, was identified as a misrepresentation of official statistics. The hotel claim, likewise, was identified as a mischaracterisation of the accommodation arrangements for asylum seekers. The publication\u2019s fact\u2011checkers noted that neither claim was supported by the available evidence. [1]\n\nStakeholders affected by these inaccuracies include the general public, who may be misled about the state of the economy; asylum seekers and advocacy groups, whose concerns may be dismissed or misunderstood; and policymakers, who rely on accurate data to make informed decisions. The repetition of false statements can erode trust in government communications and complicate efforts to address genuine policy challenges. [1]\n\nThe implications of the Prime Minister repeating these claims are twofold. First, it highlights the need for rigorous scrutiny of political statements, especially those that can influence public opinion and policy. Second, it underscores the role of independent journalism in holding officials accountable for the accuracy of their public statements. [1]\n\nGoing forward, the publication will continue to monitor the Prime Minister\u2019s statements in PMQs and other public appearances. If further inaccuracies are identified, the outlet will issue a correction or clarification. Parliamentary committees may also review the statements, and the Prime Minister\u2019s office could respond to the fact\u2011check. The next significant development will likely come from the next PMQs session or any subsequent parliamentary debate where the Prime Minister addresses the same issues. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Full Fact",
+          "url": "https://fullfact.org/politics/andy-burnham-repeats-two-incorrect-claims-during-pmqs/"
+        }
+      ],
+      "original_url": "https://fullfact.org/politics/andy-burnham-repeats-two-incorrect-claims-during-pmqs/",
+      "guid": "https://fullfact.org/politics/andy-burnham-repeats-two-incorrect-claims-during-pmqs/"
+    },
+    "nasa_d916c5af": {
+      "id": "nasa_d916c5af",
+      "title": "America\u2019s First Homestead Claim",
+      "category": "Science",
+      "source": "nasa",
+      "time": "2026-12-03T06:48:43",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america\u2019s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "content": "The first homestead claim in America set a pattern that still shapes the Great Plains, a region whose land is laid out in a distinctive rectangular grid. The grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.\u00b9\n\nThe way land is divided and owned across the plains has long influenced settlement, agriculture, and property law. The grid\u2019s origins in the 19th\u2011century homestead policy explain why many modern farms and towns follow a predictable, square\u2011shaped layout.\u00b9\n\nUnder the Homestead Act, the federal government opened up vast tracts of land for private ownership. Settlers could claim a parcel, provided they improved it and lived on it for a set period. The act\u2019s provisions led to a systematic survey and division of the land into townships and sections, creating the rectangular grid that is still visible on maps today.\u00b9\n\nThe rectangular survey system itself was first established by the Land Ordinance of 1785, which set a standard method for dividing and selling public lands. The Homestead Act built on that ordinance, making the grid a practical tool for distributing land to new settlers.\n\nThe policy affected a range of stakeholders. Settlers sought new opportunities, the federal government aimed to promote westward expansion, and the indigenous peoples who had lived on the plains faced displacement as the grid was imposed over their traditional territories.\n\nThe grid facilitated organized settlement and agricultural development. By providing clear, uniform boundaries, it made it easier to transfer ownership, plan infrastructure, and manage resources across the vast plains.\n\nToday, the legacy of the grid persists in modern land use and property law. Many contemporary land titles, zoning regulations, and even road networks reflect the original survey lines laid down in the 19th century.\n\nOngoing discussions about land rights, historical claims, and the legacy of displacement continue to shape policy debates. The next steps involve reconciling the historical framework of the grid with contemporary concerns about land stewardship and indigenous sovereignty.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NASA",
+          "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/"
+        }
+      ],
+      "original_url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+      "guid": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/"
+    },
+    "japantimes_343c0cd5": {
+      "id": "japantimes_343c0cd5",
+      "title": "Red Bull\u2019s Max Verstappen to race at 24 Hours of Daytona",
+      "category": "World",
+      "source": "japantimes",
+      "time": "2026-12-03T06:48:47",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577386.JPG",
+      "content": "Max Verstappen, the Dutch Formula One driver for Red Bull, will compete in the 2027 IMSA 24 Hours of Daytona.\u202f[1]\n\nThe move marks a rare crossover between the high\u2011speed world of Formula One and endurance sports car racing, potentially drawing new audiences to both disciplines and raising questions about how a driver accustomed to single\u2011seat cars will adapt to a multi\u2011class, multi\u2011hour event.\n\nThe announcement confirms Verstappen's participation in the 24\u2011hour race scheduled for Jan\u202f28\u201131,\u202f2027, at Daytona International Speedway in Daytona Beach, Florida.\u202f[1]\n\nVerstappen will join the Red Bull Racing team for the event, a move that underscores Red Bull's broader motorsport ambitions beyond Formula One.\u202f[1]\n\nThe 24 Hours of Daytona is the opening round of the IMSA WeatherTech SportsCar Championship and is one of the most prestigious endurance races in the world. It features multiple classes of cars competing simultaneously over a full day, testing both speed and durability.\n\nDaytona International Speedway, a 2.5\u2011mile superspeedway, has hosted the race since its inception in 1962 and is known for its high speeds and close competition.\n\nRed Bull Racing, founded in 2005, has a history of investing in diverse motorsport disciplines, including Formula One, Formula E, and various racing series, often seeking to broaden the brand\u2019s presence across the motorsport spectrum.\n\nFor Verstappen, the race offers a chance to test endurance skills and broaden his racing portfolio, while for Red Bull, it provides a platform to showcase the brand in a different motorsport arena.\n\nFans of both Formula One and sports car racing may see increased crossover interest, potentially affecting viewership and sponsorship dynamics as the event approaches.\n\nThe move could signal a trend of Formula One drivers exploring endurance racing, though the physical and technical demands differ significantly.\n\nIt also raises logistical questions about driver preparation, team coordination, and the integration of F1\u2011level talent into IMSA's regulatory framework.\n\nRed Bull and the IMSA organizers will likely release further details on Verstappen's role, the car he will drive, and the team's strategy in the coming months, with the race itself approaching in early 2027.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/sports/2026/12/03/more-sports/max-verstappen-daytona-endurance-race/"
+        }
+      ],
+      "original_url": "https://www.japantimes.co.jp/sports/2026/12/03/more-sports/max-verstappen-daytona-endurance-race/",
+      "guid": "https://www.japantimes.co.jp/article/649887/"
     }
   },
   "featured": {
-    "hero": "googlenews_76be946b",
+    "hero": "abcau_4802f951",
     "stack": [
-      "abcau_f9e32cde",
-      "abcau_09eebfa5",
-      "bbc_113446e0"
+      "cna_bbf1fa65",
+      "fullfact_99590c3b",
+      "nasa_d916c5af"
     ],
     "latest": [
+      "nasa_d916c5af",
+      "fullfact_99590c3b",
+      "cna_bbf1fa65",
+      "googlenews_76be946b",
       "bbc_113446e0",
-      "abcau_09eebfa5",
-      "abcau_f9e32cde",
-      "googlenews_168cea97",
-      "bbc_b1954ced",
-      "fullfact_98b6e3ab"
+      "abcau_09eebfa5"
     ],
     "world": [
-      "abcau_f9e32cde",
-      "abcau_09eebfa5",
-      "bbc_113446e0",
-      "japantimes_5d7ba957"
+      "abcau_4802f951",
+      "cna_bbf1fa65",
+      "japantimes_343c0cd5",
+      "abcau_f9e32cde"
     ]
   },
   "categoryIndex": {
     "News": [
+      "fullfact_98b6e3ab",
       "ap_74b27db8",
       "npr_16ddf3b7",
       "fullfact_78e7f7f1",
@@ -16033,10 +16034,11 @@
       "npr_b39949ef",
       "cjr_03371682",
       "pbs_23e13777",
-      "npr_e026f122",
-      "snopes_acd58cbe"
+      "npr_e026f122"
     ],
     "World": [
+      "japantimes_343c0cd5",
+      "abcau_f9e32cde",
       "abcau_f5ca8f1a",
       "japantimes_5d7ba957",
       "japantimes_514e6dc6",
@@ -16044,9 +16046,7 @@
       "reuters_26ee29e4",
       "bbc_ca8bce88",
       "japantimes_e49abfc8",
-      "csmonitor_9ebc4e96",
-      "aljazeera_57e7cc4c",
-      "france24_ac308bb6"
+      "csmonitor_9ebc4e96"
     ],
     "Politics": [
       "bbc_396cb07e",
@@ -16061,6 +16061,7 @@
       "guardian_b8630cf6"
     ],
     "Sports": [
+      "googlenews_168cea97",
       "googlenews_51ab62bb",
       "googlenews_010ac543",
       "googlenews_890ac4fb",
@@ -16069,10 +16070,10 @@
       "googlenews_07d08b8d",
       "googlenews_4e2af42c",
       "googlenews_0cc2e750",
-      "googlenews_e296fde7",
-      "googlenews_2bd1201c"
+      "googlenews_e296fde7"
     ],
     "Health": [
+      "bbc_b1954ced",
       "bbc_1ce15104",
       "googlenews_c985cbf7",
       "bbc_e82c4143",
@@ -16081,8 +16082,7 @@
       "guardian_c269d935",
       "bbc_0cb1cbb4",
       "googlenews_c3d4ec00",
-      "googlenews_91b16c2d",
-      "guardian_41fec48b"
+      "googlenews_91b16c2d"
     ],
     "Science": [
       "npr_edfbc6ff",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "More than 200 children strip searched at Queensland watch houses last financial year - ABC News & He",
+  "breaking": "Monthly global temperatures breach 2C benchmark for first time - ABC News & Headlines \u2013 Australian B",
   "events": [
     {
       "title": "Jensen Huang says he\u2019s thankful for second chance at Nvidia employee meeting - N",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "Who's on the College Football Playoff bubble after committee's fifth ranking? - ",
+    "Haaland reaches milestone as Man City get back to winning ways, Arsenal's lead c",
+    "Monthly global temperatures breach 2C benchmark for first time - ABC News & Head",
     "Kyle Juszczyk accuses Nick Emmanwori of making vulgar comments about his wife du",
-    "More than 200 children strip searched at Queensland watch houses last financial ",
-    "Troops from Uganda, Morocco would be part of stabilization effort in Gaza, and o"
+    "Who's on the College Football Playoff bubble after committee's fifth ranking? - "
   ]
 }
