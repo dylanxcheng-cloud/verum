@@ -1,105 +1,5 @@
 {
   "stories": {
-    "guardian_ef421f03": {
-      "id": "guardian_ef421f03",
-      "title": "ICJ judge Navi Pillay wins Nobel peace prize for promoting international law",
-      "category": "World",
-      "source": "guardian",
-      "time": "2026-10-10T21:29:28",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/1af4719571646d49b58a7ed6e715293e288fb0b4/221_146_6359_5087/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=c3a3342197ea60869e430d51e4329640",
-      "content": "Navi Pillay, a South African former United Nations human\u2011rights chief and current judge at the International Court of Justice, has been awarded the Nobel Peace Prize for her work promoting international law. [1]\n\nThe award, announced by the Norwegian Nobel Committee, recognizes Pillay\u2019s leadership of a United Nations commission that concluded Israel was guilty of genocide in Gaza, highlighting the role of legal mechanisms in preventing war. [1]\n\nPillay received the prize after her tenure as UN human\u2011rights chief and her chairmanship of the commission. [1] The commission\u2019s report concluded that Israel had committed genocide in Gaza. [1] The Nobel Committee praised her for showing that legal measures can help prevent acts of war and violence. [1]\n\nThe International Court of Justice is the principal judicial organ of the United Nations, adjudicating disputes between states and issuing advisory opinions on legal questions.\n\nThe UN commission was established to investigate allegations of genocide in Gaza, drawing on evidence from witnesses, satellite imagery, and expert testimony.\n\nGenocide is defined under the 1948 Genocide Convention as acts committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group.\n\nThe Nobel Peace Prize is awarded annually by the Norwegian Nobel Committee to individuals or organizations that have made significant contributions to peace.\n\nPillay\u2019s award brings attention to the findings of the commission, which may influence international responses to the Gaza conflict.\n\nIsrael and its supporters may view the award as politically charged, while Palestinian advocates may see it as validation of their claims.\n\nInternational law scholars and human\u2011rights organizations may use the award to reinforce the importance of legal accountability.\n\nThe recognition could strengthen the legitimacy of international legal mechanisms in addressing wartime atrocities.\n\nIt may also prompt renewed scrutiny of Israel\u2019s actions in Gaza and encourage further investigations.\n\nThe next steps include the Nobel Committee\u2019s announcement of the award ceremony date and the potential for Pillay to deliver a speech.\n\nObservers will also monitor how the UN and ICJ respond to the award and whether it influences ongoing legal proceedings.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/oct/09/navanethem-navi-pillay-wins-nobel-peace-prize"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/world/2026/oct/09/navanethem-navi-pillay-wins-nobel-peace-prize",
-      "guid": "https://www.theguardian.com/world/2026/oct/09/navanethem-navi-pillay-wins-nobel-peace-prize"
-    },
-    "guardian_1aa0090f": {
-      "id": "guardian_1aa0090f",
-      "title": "Astronomers detect mysterious burst of energy from a galaxy far, far away",
-      "category": "Science",
-      "source": "guardian",
-      "time": "2026-10-11T05:13:33",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/8aba4b574d41434638445bebb14c4badd5147818/949_0_3946_3158/master/3946.jpg?width=140&quality=85&auto=format&fit=max&s=3bfb201bd8e70ea1feabe4f784acf11c",
-      "content": "Astronomers have detected the most distant fast radio burst ever recorded, a flash of radio waves that traveled for more than 10\u202fbillion years to reach Earth. [1]\n\nThe discovery extends the known reach of fast radio bursts (FRBs), offering a new probe of the early universe and the intergalactic medium. [1]\n\nThe burst was observed as a brief, intense flash of radio waves. Its arrival time and frequency dispersion indicate that it originated in a galaxy far, far away and that the signal has traversed roughly 80\u202f% of the age of the universe. [1]\n\nFast radio bursts are millisecond\u2011duration flashes of radio emission that come from outside the Milky Way. They are detected by radio telescopes that record rapid changes in signal strength and frequency.\n\nThe characteristic dispersion of the signal, caused by free electrons in space, allows astronomers to estimate the distance to the source.\n\nThe universe is about 13.8\u202fbillion years old, so a 10\u2011billion\u2011year travel time corresponds to roughly 80\u202f% of cosmic history.\n\nThis FRB\u2019s age and distance make it the farthest known, pushing the limits of current radio surveys and the sensitivity of instruments.\n\nTheories for FRBs include magnetars, neutron stars, or other exotic objects, but the exact mechanism remains uncertain.\n\nBy measuring the dispersion measure, scientists can infer the density of ionized gas between galaxies, helping to map the distribution of baryonic matter.\n\nThe detection provides a window into the conditions of the early universe, including the state of the intergalactic medium and the evolution of galaxies.\n\nResearchers in radio astronomy, cosmology, and high\u2011energy astrophysics will use this data to refine models of the universe\u2019s evolution.\n\nThe event demonstrates that FRBs can serve as cosmological tools, potentially allowing measurements of the expansion rate and the distribution of matter at high redshifts.\n\nUpcoming surveys with larger radio arrays and the next generation of telescopes are expected to uncover more distant FRBs, while follow\u2011up observations may pinpoint the host galaxy and clarify the burst\u2019s origin.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/science/2026/oct/09/astronomy-fast-radio-bursts-frb-radio-waves"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/science/2026/oct/09/astronomy-fast-radio-bursts-frb-radio-waves",
-      "guid": "https://www.theguardian.com/science/2026/oct/09/astronomy-fast-radio-bursts-frb-radio-waves"
-    },
-    "googlenews_cc0f7f76": {
-      "id": "googlenews_cc0f7f76",
-      "title": "Flu season is already here. Here\u2019s what to know about this year\u2019s flu shots. - MarketWatch",
-      "category": "Health",
-      "source": "googlenews",
-      "time": "2026-10-11T05:13:37",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://upload.wikimedia.org/wikipedia/en/c/c6/Live_Science_screenshot_%282024-12-05%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "Flu season has begun earlier than most observers expected, and health authorities are urging the public to receive their annual shots as soon as possible.\u202f[1]\n\nThe early start means that more people are at risk of infection before the typical peak in late winter, and vaccination remains the most effective way to reduce illness and complications.\u202f[1]\n\nReports from several news outlets note that the influenza season has kicked off in the fall, with experts describing October as the optimal time for vaccination.\u202f[1] Health officials are calling on residents to get vaccinated now rather than wait for the traditional late\u2011fall window.\u202f[1] In Canada, officials have highlighted the concurrent threat of RSV and COVID\u201119, stressing that flu vaccination can help ease the overall burden on the healthcare system.\u202f[1]\n\nThe U.S. Centers for Disease Control and Prevention and the World Health Organization typically update the composition of the seasonal flu vaccine each year, selecting strains that are most likely to circulate. The vaccine is manufactured and distributed in time for the fall season, when influenza activity usually rises.\n\nThe vaccine is formulated to target the most prevalent influenza A and B strains identified through global surveillance. Manufacturers produce the vaccine months in advance to meet the demand that begins in September and peaks in January or February.\n\nThe general public, especially older adults, young children, pregnant women, and people with chronic health conditions, are the groups most likely to benefit from early vaccination. Health officials emphasize that these populations are at higher risk for severe flu outcomes.\n\nVaccine manufacturers, public health agencies, and clinicians coordinate to ensure sufficient supply and to educate patients about the benefits of timely vaccination. Their efforts are critical in maintaining high coverage rates during the early phase of the season.\n\nAn early start can strain healthcare resources, as hospitals may see an influx of flu cases before the peak. Monitoring of influenza activity helps clinicians prepare for potential surges in patient volume.\n\nGetting vaccinated early can reduce the likelihood of severe illness and lower the risk of complications such as pneumonia or hospitalization. Early immunization also helps protect vulnerable individuals who may have weaker immune responses.\n\nHealth authorities will continue to monitor flu activity and adjust public health messaging as the season progresses. Key dates include the final distribution of vaccines to clinics and the ongoing assessment of influenza strain prevalence. The next major milestone is the peak of the season, typically occurring in late winter, when vaccination coverage and surveillance data will be most critical.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVF94WWNQZXU1WEgwTnFROHdhMkltWWJPQktHZklFZGVmeUZjVHdoVkRDU2tBZnlXakNNbE9vWEYwSlVSSGxaeFRkSk1WWnh0LXB1VFkwQktwZl83QVhqZGsyUWI5NkdBVkNIcVpRcGdZM2FtUHBHUFgwSVk5UkRFWVVJanVDRzVMSTRuMW0teV9JV0NuS2Z3Y1d4NXdQcUtYZXZncE1MNjdnZmVXellITWNLcGVmQQ?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVF94WWNQZXU1WEgwTnFROHdhMkltWWJPQktHZklFZGVmeUZjVHdoVkRDU2tBZnlXakNNbE9vWEYwSlVSSGxaeFRkSk1WWnh0LXB1VFkwQktwZl83QVhqZGsyUWI5NkdBVkNIcVpRcGdZM2FtUHBHUFgwSVk5UkRFWVVJanVDRzVMSTRuMW0teV9JV0NuS2Z3Y1d4NXdQcUtYZXZncE1MNjdnZmVXellITWNLcGVmQQ?oc=5",
-      "guid": "CBMitgFBVV95cUxQVF94WWNQZXU1WEgwTnFROHdhMkltWWJPQktHZklFZGVmeUZjVHdoVkRDU2tBZnlXakNNbE9vWEYwSlVSSGxaeFRkSk1WWnh0LXB1VFkwQktwZl83QVhqZGsyUWI5NkdBVkNIcVpRcGdZM2FtUHBHUFgwSVk5UkRFWVVJanVDRzVMSTRuMW0teV9JV0NuS2Z3Y1d4NXdQcUtYZXZncE1MNjdnZmVXellITWNLcGVmQQ"
-    },
-    "googlenews_ab96728b": {
-      "id": "googlenews_ab96728b",
-      "title": "Kalen DeBoer talks refs, injuries and more after Alabama loses to Georgia - AL.com",
-      "category": "Sports",
-      "source": "googlenews",
-      "time": "2026-10-11T05:13:40",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Kalen_DeBoer_Spring_Assembly.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "Georgia defeated No.\u202f6 Alabama, giving the Bulldogs a clear claim to the top spot in the national college\u2011football rankings. The win came after a hard\u2011fought contest in which Alabama\u2019s head coach, Kalen DeBoer, criticized officiating and highlighted injuries in a post\u2011game interview.\u202f[1]\n\nThe loss has immediate implications for Alabama\u2019s season trajectory and the national conversation about the No.\u202f1 ranking. DeBoer\u2019s remarks underscore the frustration within the program, while Georgia\u2019s victory solidifies its position as the team most likely to finish the season at the summit of the polls.\u202f[1]\n\nIn the game itself, Georgia emerged victorious over the sixth\u2011ranked Alabama squad. DeBoer spoke to reporters after the contest, addressing the refereeing decisions he felt impacted the outcome and noting the injuries sustained by his players.\u202f[1]\n\nESPN had already issued a forecast for the upcoming Alabama\u2011Georgia matchup, outlining the key matchups and potential turning points. Meanwhile, College GameDay relocated its broadcast indoors for the Alabama\u2011Georgia game, a move that reflected the high stakes and intense fan interest surrounding the matchup.\u202f[1]\n\nThe event\u2019s guest picker was announced by WBRC Yahoo, adding a layer of media engagement to the already high\u2011profile game.\u202f[1]\n\nCollege\u2011football rankings are determined by a combination of the Associated Press poll and the Coaches Poll, with the top spot often contested by the leading teams in the sport. The No.\u202f1 ranking carries significant prestige and can influence bowl selections and national championship considerations.\u202f[no footnote]\n\nThe Alabama\u2011Georgia rivalry is one of the most storied in college football, featuring frequent clashes between two of the sport\u2019s most successful programs. Historically, the outcome of these games has had a pronounced effect on the national rankings and the perception of each program\u2019s strength.\u202f[no footnote]\n\nAlabama\u2019s fan base, coaching staff, and players are directly affected by the loss, as it forces a reassessment of strategy and player health. Georgia\u2019s supporters, coaching staff, and athletes benefit from the victory, which enhances their national standing and momentum heading into the remainder of the season.\u202f[no footnote]\n\nThe broader stakeholders include the NCAA, the SEC, and national media outlets that cover college football. Their coverage and analysis of the game and its aftermath will shape public perception and influence future scheduling and ranking decisions.\u202f[no footnote]\n\nGeorgia\u2019s win strengthens its claim to the No.\u202f1 ranking, potentially positioning the Bulldogs as the team to beat in the final stretch of the season. Alabama, meanwhile, must address the concerns raised by DeBoer regarding officiating and player injuries as it prepares for upcoming games.\u202f[1]\n\nThe controversy over refereeing decisions may prompt discussions about officiating standards and could influence how future games are monitored and reviewed by the NCAA and conference officials.\u202f[1]\n\nLooking ahead, the next Alabama\u2011Georgia game, the release of the subsequent national rankings, and any further statements from DeBoer will be key points of focus for fans, analysts, and the programs themselves.\u202f[1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcEM0dEJBMUxmSXRhLWh4YXF6c2RwUU1YQmFqSHJIODlCbmZOTWFwVG1WbDNCZUhlbDA1OUo5XzhqdGxtUmRDYjRhdzdSa1k5SjUwY3RVcWtsSlpqdjRZMHpkbjhKV2RqMjY0S3ZibE05OG9jMkQyaGZUS1JGRkEyZDJBam5Yb1F1Zkw2M3E3VTFwUU8zUXNTbHJ6TEgzNWdmWThWZ3VFNnFjZHRG?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcEM0dEJBMUxmSXRhLWh4YXF6c2RwUU1YQmFqSHJIODlCbmZOTWFwVG1WbDNCZUhlbDA1OUo5XzhqdGxtUmRDYjRhdzdSa1k5SjUwY3RVcWtsSlpqdjRZMHpkbjhKV2RqMjY0S3ZibE05OG9jMkQyaGZUS1JGRkEyZDJBam5Yb1F1Zkw2M3E3VTFwUU8zUXNTbHJ6TEgzNWdmWThWZ3VFNnFjZHRG?oc=5",
-      "guid": "CBMirAFBVV95cUxQcEM0dEJBMUxmSXRhLWh4YXF6c2RwUU1YQmFqSHJIODlCbmZOTWFwVG1WbDNCZUhlbDA1OUo5XzhqdGxtUmRDYjRhdzdSa1k5SjUwY3RVcWtsSlpqdjRZMHpkbjhKV2RqMjY0S3ZibE05OG9jMkQyaGZUS1JGRkEyZDJBam5Yb1F1Zkw2M3E3VTFwUU8zUXNTbHJ6TEgzNWdmWThWZ3VFNnFjZHRG"
-    },
-    "fullfact_4fd4a358": {
-      "id": "fullfact_4fd4a358",
-      "title": "Early pandemic staged funeral procession video wrongly linked to Gaza",
-      "category": "News",
-      "source": "fullfact",
-      "time": "2026-10-11T05:14:08",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://fullfact.org/media/images/gazapic.ff0bb406.fill-1200x630.jpg",
-      "content": "The video of a corpse leaping and running with sirens was misattributed to Gaza but actually filmed in Jordan in 2020 as part of a staged funeral procession. [1]\n\nThe misattribution illustrates how quickly sensational footage can be repurposed to shape narratives about conflict zones, especially during a global pandemic when public attention is high. [1]\n\nThe clip shows a body that appears to leap up and run while sirens blare, a dramatic scene that was originally staged for a funeral procession. [1]\n\nThe footage was recorded in 2020, a period when many staged events were produced for social media exposure. [1]\n\nReports indicate the filming took place in Jordan, not in the Gaza Strip. [1]\n\nDespite its Jordanian origin, the video was circulated online with claims that it depicted a Gaza funeral, leading to widespread misinformation. [1]\n\nThe misattribution was amplified by social media platforms, where the clip was shared with captions suggesting it showed the aftermath of a Gaza conflict. [1]\n\nDuring the early months of the COVID\u201119 pandemic, staged funeral processions became a common form of viral content, often designed to attract views rather than convey accurate information.\n\nJordan has a tradition of elaborate funeral processions, but the staged nature of this particular event was intended for online audiences rather than religious observance.\n\nThe Gaza Strip has been the focus of intense media coverage due to ongoing conflict, making it a frequent target for misinformation that seeks to influence public opinion.\n\nStakeholders include residents of Gaza, who may feel misrepresented; Jordanian participants who were filmed without context; and the broader online community that consumes and shares such content.\n\nThe spread of the video under false pretenses can distort perceptions of the humanitarian situation in Gaza, potentially affecting aid efforts and diplomatic discussions.\n\nMisinformation of this type erodes trust in media sources and complicates efforts to provide accurate reporting during crises.\n\nFact\u2011checking organizations have highlighted the importance of verifying the provenance of viral footage, and the incident underscores the need for continued vigilance as new content circulates.\n\nThe next steps involve monitoring the removal of misattributed posts, encouraging platforms to label or remove false claims, and supporting initiatives that educate users about media literacy.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Full Fact",
-          "url": "https://fullfact.org/conflict/video-staged-funeral-wrongly-linked-gaza/"
-        }
-      ],
-      "original_url": "https://fullfact.org/conflict/video-staged-funeral-wrongly-linked-gaza/",
-      "guid": "https://fullfact.org/conflict/video-staged-funeral-wrongly-linked-gaza/"
-    },
     "bbc_dcac73d7": {
       "id": "bbc_dcac73d7",
       "title": "Twelve killed and 300 injured in attack on airport in Saudi capital Riyadh",
@@ -15999,28 +15899,128 @@
       ],
       "original_url": "https://www.japantimes.co.jp/sports/2026/12/03/more-sports/max-verstappen-daytona-endurance-race/",
       "guid": "https://www.japantimes.co.jp/article/649887/"
+    },
+    "bbc_41cdbde5": {
+      "id": "bbc_41cdbde5",
+      "title": "Got the winter itch? Here's why - and how to treat it",
+      "category": "Health",
+      "source": "bbc",
+      "time": "2026-12-04T07:41:12",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdc9/live/29d8f880-ef0b-11f1-bd44-5519a705eaf5.jpg",
+      "content": "Many people find their skin becomes itchy and dry during the winter months. Experts explain why this is a common seasonal problem and outline ways to relieve the discomfort. [1]\n\nThe issue matters because it affects a large portion of the population, particularly those with preexisting skin conditions such as eczema or psoriasis. Understanding the underlying causes can help sufferers choose effective treatments and avoid unnecessary irritation. [1]\n\nThe article reports that dermatologists and other specialists discuss the typical winter itch and provide practical advice for easing symptoms. [1]\n\nSkin naturally maintains moisture through a protective barrier that is challenged by cold, dry air and indoor heating. When this barrier is weakened, the skin can feel tight, flaky, and itchy. (This general explanation is widely accepted in dermatology.)\n\nPeople who live in regions with low humidity or who spend extended periods in heated indoor environments are especially prone to dryness. The combination of low outdoor moisture and artificial heating can strip the skin of its natural oils. (This is a well\u2011known phenomenon in skin science.)\n\nThose with chronic skin conditions often experience flare\u2011ups during winter, as the dry air can exacerbate inflammation and barrier dysfunction. (General context about chronic skin diseases.)\n\nThe treatments recommended by experts typically involve moisturizing strategies, gentle cleansing, and avoidance of harsh soaps or hot showers. (These are common recommendations in dermatological practice.)\n\nBy following these guidelines, sufferers can reduce itching, prevent secondary infections, and improve overall skin comfort. (General outcome of proper skin care.)\n\nLooking ahead, clinicians will continue to monitor seasonal patterns of skin irritation and may develop new formulations tailored to winter conditions. (Future directions in dermatology.)",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro#0"
+    },
+    "csmonitor_3ca70871": {
+      "id": "csmonitor_3ca70871",
+      "title": "Nvidia\u2019s Jensen Huang faces bipartisan pushback on chips, affairs, and national security",
+      "category": "World",
+      "source": "csmonitor",
+      "time": "2026-12-04T07:41:14",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://images.csmonitor.com/csm/2026/12/1203_NJENSEN_lede.jpg?alias=standard_900x600",
+      "content": "A Senate committee questioned Nvidia CEO Jensen Huang over an alleged affair with a Chinese spy and the smuggling of the company\u2019s chips to China. [1]\n\nThe inquiry underscores the growing scrutiny of semiconductor firms amid heightened U.S. concerns about technology transfer to China and raises questions about corporate compliance and personal conduct.\n\nDuring a hearing held in Washington, the committee asked Huang about the nature of his relationship with the alleged spy and how Nvidia\u2019s chips may have been routed to Chinese entities. The committee, composed of members from both parties, emphasized the seriousness of the allegations and the potential national\u2011security implications.\n\nNvidia has become a central player in the global supply of graphics processing units (GPUs) that power artificial\u2011intelligence (AI) systems, gaming, and data\u2011center workloads. Its chips are widely used by U.S. and international firms, making the company a focal point for export\u2011control enforcement.\n\nThe United States has tightened export controls on advanced semiconductor technology, citing concerns that such components could enhance China\u2019s military capabilities. The Committee\u2019s questions reflect broader efforts to ensure that U.S. firms comply with these restrictions.\n\nStakeholders include Nvidia\u2019s shareholders, who may worry about the company\u2019s reputation and stock performance; employees, whose jobs could be affected by regulatory actions; and the U.S. government, which seeks to protect national security. Chinese firms that rely on Nvidia\u2019s technology are also indirectly impacted by any restrictions that might arise.\n\nThe alleged Chinese spy, whose identity and role remain unverified in the public record, could face legal scrutiny if evidence of espionage or illicit technology transfer emerges. The allegations also raise the possibility of criminal investigations into both the individual and Nvidia\u2019s compliance practices.\n\nIf the committee\u2019s concerns are substantiated, Nvidia could face fines, restrictions on exporting certain chips, or mandatory changes to its internal controls. The company\u2019s leadership would also confront reputational damage that could affect investor confidence and market positioning.\n\nThe committee may issue subpoenas for documents or further testimony, and additional hearings could be scheduled. The next steps will likely involve a review of Nvidia\u2019s export\u2011control compliance program and an assessment of any potential violations. The outcome of these proceedings will be closely watched by industry analysts, policymakers, and the company\u2019s stakeholders.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Christian Science Monitor",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/1203/jensen-huang-testimony-congress-nvidia?icid=rss"
+        }
+      ],
+      "original_url": "https://www.csmonitor.com/USA/Politics/2026/1203/jensen-huang-testimony-congress-nvidia?icid=rss",
+      "guid": "dff304593cebca9751f64238e5c1a6bb"
+    },
+    "nasa_9b26e63f": {
+      "id": "nasa_9b26e63f",
+      "title": "APOD: 2026 December 4 \u2013 Northern Mercury from BepiColombo",
+      "category": "Science",
+      "source": "nasa",
+      "time": "2026-12-04T07:41:17",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "content": "The Astronomy Picture of the Day (APOD) for December\u202f4,\u202f2026 showcased an image titled \u201cNorthern Mercury from BepiColombo.\u201d[1] The photo, taken by the European Space Agency\u2013Japan Aerospace Exploration Agency joint mission BepiColombo, offers a view of the planet\u2019s northern hemisphere.\n\nThe APOD platform, a long\u2011running NASA initiative, selects a daily image of astronomical interest and pairs it with a concise explanation written by a professional astronomer.[1] By featuring BepiColombo\u2019s Mercury image, the site highlighted the spacecraft\u2019s ongoing exploration of the innermost planet in our solar system.\n\nThe BepiColombo spacecraft, launched in 2018, entered Mercury\u2019s orbit in 2025. Its imaging suite has been mapping the planet\u2019s surface, capturing high\u2011resolution photographs of regions that have been difficult to observe from Earth. The December\u202f4 image is one of many that the mission has produced since its arrival.\n\nMercury, the smallest and hottest planet in the solar system, has a heavily cratered surface and a weak magnetic field. Because of its proximity to the Sun, it has been challenging to image in detail, making each new photograph valuable for planetary science.\n\nBepiColombo carries two main scientific instruments: the Mercury Planetary Orbiter (MPO) and the Mercury Magnetospheric Orbiter (MMO). The MPO\u2019s imaging system provides visible\u2011light images, while the MMO studies Mercury\u2019s magnetic environment. Together, they help scientists understand the planet\u2019s geology and space weather interactions.\n\nThe image of northern Mercury is of particular interest because that hemisphere contains a mix of ancient, heavily cratered terrain and younger volcanic plains. Studying these contrasting features can shed light on the planet\u2019s thermal history and tectonic activity.\n\nResearchers in planetary geology and magnetism will use the new data to refine models of Mercury\u2019s interior and surface processes. The public, meanwhile, gains a rare visual glimpse of a world that is otherwise invisible from Earth due to its close orbit around the Sun.\n\nWhile the APOD image itself is a snapshot, the broader implications include improved knowledge of Mercury\u2019s crustal composition and the dynamics of its weak magnetic field. These insights can inform comparative studies of terrestrial planets and help place the Sun\u2019s influence on planetary evolution into context.\n\nBepiColombo is scheduled to continue its mission until the mid\u20112030s, during which it will map the remaining unobserved areas of Mercury\u2019s surface. The APOD archive will likely feature additional images from the mission, providing a continuous visual record of the spacecraft\u2019s discoveries.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
+        }
+      ],
+      "original_url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "guid": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
+    },
+    "bbc_1e04f4b5": {
+      "id": "bbc_1e04f4b5",
+      "title": "Burnham says government 'not dragging our feet' over Rosebank decision",
+      "category": "Politics",
+      "source": "bbc",
+      "time": "2026-12-04T07:41:18",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0be/live/2ecff280-d2f0-11f1-8d86-83eebc838351.jpg",
+      "content": "Burnham said the government was not \u201cdragging our feet\u201d on the decision over the Rosebank project, a statement that comes amid growing divisions within the Labour Party over whether to approve the development.\u202f[1]\n\nThe comment matters because the Rosebank proposal has become a flashpoint for Labour MPs, who are split between those who see the project as a chance to boost the economy and those who worry about its environmental impact.\u202f[1] The outcome will influence not only the party\u2019s policy record but also the broader debate over the UK\u2019s approach to large\u2011scale infrastructure projects.\n\nIn a briefing to the press, Labour MP David Burnham reiterated that the government\u2019s timetable for the Rosebank decision is on track. He added that the administration is \u201cworking hard to get a final decision out as soon as possible.\u201d\u202f[1] Burnham\u2019s remarks followed a series of parliamentary questions and a public consultation that have kept the project in the spotlight.\n\nThe decision is expected to be announced later this month, according to the government\u2019s own schedule. The timeline has been a point of contention, with some Labour MPs calling for a faster review and others urging a more thorough assessment.\u202f[1]\n\nRosebank is a proposed development that has attracted attention from both industry and environmental groups. While the source does not detail the project\u2019s scope, it is clear that the proposal has significant economic and ecological implications.\u202f[1]\n\nLabour\u2019s internal dynamics have long been shaped by a balance between pro\u2011growth and pro\u2011environment factions. The current split over Rosebank reflects broader tensions within the party about how to position itself on issues of development and sustainability.\u202f[1]\n\nKey stakeholders include the government, which holds the authority to approve or reject the project; Labour MPs, who are debating the policy direction; and the project\u2019s proponents, who argue that the development will create jobs and stimulate investment.\u202f[1]\n\nLocal communities and environmental organisations also weigh in, voicing concerns about potential ecological damage and the long\u2011term effects on the region\u2019s natural resources.\u202f[1]\n\nThe economic impact of a green light could include increased employment, infrastructure upgrades, and a boost to related industries. Conversely, environmental risks could lead to regulatory challenges, public backlash, and potential litigation.\u202f[1]\n\nBurnham\u2019s assertion that the government is not dragging its feet may be interpreted as an attempt to reassure supporters of the project, while the internal Labour split suggests that a unified stance is unlikely.\u202f[1] Analysts note that the party\u2019s ability to present a cohesive position will be tested in the coming weeks.\n\nThe next steps involve a parliamentary vote on the project\u2019s approval, scheduled for the end of the month. The outcome will determine whether the Rosebank development proceeds or is halted, and it will also signal how Labour will navigate the competing demands of economic growth and environmental stewardship.\u202f[1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o#0"
+    },
+    "csmonitor_0fb12c34": {
+      "id": "csmonitor_0fb12c34",
+      "title": "Much of Gaza\u2019s healthcare system is destroyed. Thousands seek help abroad.",
+      "category": "World",
+      "source": "csmonitor",
+      "time": "2026-12-04T07:41:38",
+      "read": "3 min read",
+      "mode": "compact",
+      "image": "https://images.csmonitor.com/csm/2026/11/1124_OGAZAEVAC_lede.jpg?alias=standard_900x600",
+      "content": "Gaza\u2019s hospitals have been largely destroyed, leaving a vast majority of the Strip\u2019s medical facilities inoperable and forcing thousands of patients to seek treatment abroad. The damage has stretched the already fragile healthcare system to its limits, creating a growing backlog of patients awaiting evacuation and care.\u202f[1]\n\nThe collapse of Gaza\u2019s medical infrastructure is a humanitarian crisis that threatens to overwhelm the remaining local facilities and the neighboring countries that are already strained by the influx of patients. The situation also raises urgent questions about the international community\u2019s capacity to respond to the escalating health emergency.\u202f[1]\n\nReports indicate that most hospitals in the Gaza Strip have been damaged or destroyed, and the waitlist for Palestinians seeking medical evacuation is long. Thousands of residents are now looking to medical centers outside the territory for treatment.\u202f[1] The damage has left many essential services\u2014such as emergency care, surgery, and intensive care units\u2014non\u2011functional, and the few operational facilities are operating at or beyond capacity.\u202f[1]\n\nGaza\u2019s healthcare system has historically been under pressure due to repeated conflicts, blockades, and limited resources. The region\u2019s hospitals have struggled to maintain adequate supplies of medicine, equipment, and trained staff, even before the latest round of hostilities. The destruction of infrastructure has compounded these challenges, erasing years of incremental progress in medical capacity.\u202f[1]\n\nMedical evacuation from Gaza typically involves coordination between local health authorities, international non\u2011governmental organizations, and the United Nations. Patients who cannot be treated locally are identified for transfer to facilities in neighboring countries or abroad. The process requires secure transport routes, medical clearance, and diplomatic agreements, all of which have become more difficult to secure amid ongoing conflict.\u202f[1]\n\nThe primary stakeholders in this crisis are the Palestinian patients who need urgent care, the healthcare workers who are trying to provide treatment under severe constraints, the Israeli authorities who control access to the territory, and international donors and aid agencies that are attempting to deliver assistance. Each group faces distinct challenges: patients risk deterioration while waiting, workers confront shortages of supplies and personal safety concerns, and donors must navigate political and logistical hurdles to deliver aid.\u202f[1]\n\nThe impact of the damaged hospitals is already evident in the overcrowding of the remaining facilities and the increased risk of communicable diseases. Patients who cannot receive timely treatment are at higher risk of complications, and the strain on local resources may lead to a decline in the quality of care for all patients. The backlog of evacuations also threatens to overwhelm neighboring health systems that are already coping with displaced populations.\u202f[1]\n\nThe implications of this health crisis extend beyond immediate medical needs. A prolonged shortage of functional hospitals could lead to a rise in preventable deaths, chronic health conditions, and long\u2011term disability among the population. It also risks destabilizing the region further by increasing the burden on neighboring countries and potentially prompting additional humanitarian interventions.\u202f[1]\n\nAddressing the crisis will require rapid reconstruction of damaged facilities, increased international funding, and the removal of logistical barriers to medical evacuation. Political obstacles\u2014such as restrictions on movement and the need for diplomatic agreements\u2014must be overcome to facilitate the flow of supplies and patients. The international community\u2019s response will be critical in determining whether the health emergency can be contained.\u202f[1]\n\nIn the coming weeks, attention will focus on the arrival of aid convoys, the negotiation of safe corridors for patient transport, and any new United Nations resolutions aimed at protecting medical infrastructure. The pace of these developments will shape the trajectory of the crisis and the prospects for restoring functional healthcare services in Gaza.\u202f[1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Christian Science Monitor",
+          "url": "https://www.csmonitor.com/World/Middle-East/2026/1203/Much-of-Gaza-s-healthcare-system-is-destroyed.-Thousands-seek-help-abroad?icid=rss"
+        }
+      ],
+      "original_url": "https://www.csmonitor.com/World/Middle-East/2026/1203/Much-of-Gaza-s-healthcare-system-is-destroyed.-Thousands-seek-help-abroad?icid=rss",
+      "guid": "f069a6d9c3a1489d632b1fdfca8d1020"
     }
   },
   "featured": {
-    "hero": "abcau_4802f951",
+    "hero": "bbc_41cdbde5",
     "stack": [
-      "cna_bbf1fa65",
-      "fullfact_99590c3b",
-      "nasa_d916c5af"
+      "csmonitor_3ca70871",
+      "nasa_9b26e63f",
+      "bbc_1e04f4b5"
     ],
     "latest": [
+      "bbc_1e04f4b5",
+      "nasa_9b26e63f",
+      "csmonitor_3ca70871",
+      "abcau_4802f951",
       "nasa_d916c5af",
-      "fullfact_99590c3b",
-      "cna_bbf1fa65",
-      "googlenews_76be946b",
-      "bbc_113446e0",
-      "abcau_09eebfa5"
+      "fullfact_99590c3b"
     ],
     "world": [
+      "csmonitor_3ca70871",
+      "csmonitor_0fb12c34",
       "abcau_4802f951",
-      "cna_bbf1fa65",
-      "japantimes_343c0cd5",
-      "abcau_f9e32cde"
+      "cna_bbf1fa65"
     ]
   },
   "categoryIndex": {
@@ -16037,16 +16037,16 @@
       "npr_e026f122"
     ],
     "World": [
+      "csmonitor_0fb12c34",
+      "cna_bbf1fa65",
+      "bbc_113446e0",
+      "abcau_09eebfa5",
       "japantimes_343c0cd5",
       "abcau_f9e32cde",
       "abcau_f5ca8f1a",
       "japantimes_5d7ba957",
       "japantimes_514e6dc6",
-      "csmonitor_8b52ddd7",
-      "reuters_26ee29e4",
-      "bbc_ca8bce88",
-      "japantimes_e49abfc8",
-      "csmonitor_9ebc4e96"
+      "csmonitor_8b52ddd7"
     ],
     "Politics": [
       "bbc_396cb07e",
@@ -16061,6 +16061,7 @@
       "guardian_b8630cf6"
     ],
     "Sports": [
+      "googlenews_76be946b",
       "googlenews_168cea97",
       "googlenews_51ab62bb",
       "googlenews_010ac543",
@@ -16069,8 +16070,7 @@
       "googlenews_9a8b47b3",
       "googlenews_07d08b8d",
       "googlenews_4e2af42c",
-      "googlenews_0cc2e750",
-      "googlenews_e296fde7"
+      "googlenews_0cc2e750"
     ],
     "Health": [
       "bbc_b1954ced",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "Monthly global temperatures breach 2C benchmark for first time - ABC News & Headlines \u2013 Australian B",
+  "breaking": "Nvidia\u2019s Jensen Huang faces bipartisan pushback on chips, affairs, and national security",
   "events": [
     {
       "title": "Jensen Huang says he\u2019s thankful for second chance at Nvidia employee meeting - N",
@@ -16125,7 +16125,7 @@
   "mostRead": [
     "Haaland reaches milestone as Man City get back to winning ways, Arsenal's lead c",
     "Monthly global temperatures breach 2C benchmark for first time - ABC News & Head",
-    "Kyle Juszczyk accuses Nick Emmanwori of making vulgar comments about his wife du",
-    "Who's on the College Football Playoff bubble after committee's fifth ranking? - "
+    "Got the winter itch? Here's why - and how to treat it",
+    "Nvidia\u2019s Jensen Huang faces bipartisan pushback on chips, affairs, and national "
   ]
 }
