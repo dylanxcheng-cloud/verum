@@ -1,125 +1,5 @@
 {
   "stories": {
-    "nature_742e8119": {
-      "id": "nature_742e8119",
-      "title": "Award-winning microscopy image disqualified over AI use",
-      "category": "Science",
-      "source": "nature",
-      "time": "2026-10-12T15:02:07",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03240-7/d41586-026-03240-7_53840270.jpg",
-      "content": "An award\u2011winning microscopy image was disqualified because it was found to have been altered with artificial intelligence, according to a Nature article published online 12\u202fOctober\u202f2026. The report notes that the image had previously received an award before the disqualification was announced. The incident has sparked debate over the use of AI in scientific imaging, raising questions about authenticity and reproducibility in research. [1]\n\nThe decision has prompted discussions about the role of AI in producing or modifying scientific images, a topic that has gained increasing attention as machine\u2011learning tools become more sophisticated. The controversy underscores the need for clear standards governing the use of AI in data presentation. [1]\n\nThe Nature article reports that a microscopy image that had received an award was disqualified after an investigation revealed AI manipulation. The article does not disclose the award name, the field, or the institution involved. [1]\n\nThe investigation was triggered by concerns raised by reviewers or readers, leading to a review of the image\u2019s provenance. The article does not provide details on the process or the parties involved. [1]\n\nThe disqualification was announced by the journal, which stated that the image did not meet the standards for scientific integrity. The article does not specify the journal\u2019s policy or the exact wording. [1]\n\nMicroscopy images are critical evidence in many scientific disciplines, and their integrity is essential for reproducibility. The reliability of such images underpins experimental conclusions and the broader scientific record.\n\nAI tools can generate or modify images, sometimes producing realistic\u2011looking alterations that are difficult to detect. These capabilities raise concerns about the potential for unintentional or intentional manipulation of visual data.\n\nThe scientific community has been developing guidelines for the use of AI in image processing, but consensus on acceptable practices remains incomplete. Existing recommendations vary in scope and enforcement across journals and institutions.\n\nResearchers who rely on microscopy data, funding agencies, journals, and the broader public are all affected by questions of image authenticity. The credibility of published findings can influence funding decisions, policy, and public trust in science.\n\nThe disqualification may prompt journals to tighten their review processes and require disclosure of AI usage. Enhanced scrutiny could involve more rigorous image\u2011analysis protocols or mandatory statements about computational methods.\n\nIf AI manipulation becomes more common, it could undermine trust in published data and slow scientific progress. Persistent doubts about data integrity might lead to increased skepticism and demand for replication studies.\n\nThe incident also highlights the need for better detection tools and training for reviewers to spot AI\u2011generated alterations. Developing reliable forensic methods could help safeguard the integrity of scientific imagery.\n\nThe journal may issue updated guidelines, and other institutions may review their own image archives for AI manipulation. The next steps remain unclear, but the scientific community will likely monitor policy changes closely.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Nature",
-          "url": "https://www.nature.com/articles/d41586-026-03240-7"
-        }
-      ],
-      "original_url": "https://www.nature.com/articles/d41586-026-03240-7",
-      "guid": "https://www.nature.com/articles/d41586-026-03240-7"
-    },
-    "npr_03af7b7e": {
-      "id": "npr_03af7b7e",
-      "title": "DOJ launches antitrust probe of TV networks. And, Trump says Ukraine needs new leader",
-      "category": "News",
-      "source": "npr",
-      "time": "2026-10-12T15:02:12",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x4644+0+430/resize/1400/quality/85/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Ff8%2F8c%2F434bde35438b8ab72bd769ec668e%2Fgettyimages-2299063435.jpg",
-      "content": "The Justice Department has announced an antitrust investigation into several television networks, while President Donald Trump has publicly urged Ukrainians to elect a new leader. [1]\n\nThe two developments carry significant implications: the probe could reshape the competitive landscape of U.S. media, and Trump\u2019s remarks may influence the political trajectory of a country already navigating complex geopolitical pressures.\n\nThe DOJ said it is examining possible antitrust violations by multiple TV networks. [1] Trump has stated that Ukraine needs a new leader. [1]\n\nAntitrust law is designed to prevent monopolistic practices that can harm competition and consumers.\n\nThe Department of Justice\u2019s antitrust division is responsible for enforcing federal competition statutes across a range of industries, including media.\n\nTelevision networks have historically faced scrutiny when ownership consolidation raises concerns about market dominance.\n\nUkraine has experienced political flux since the 2014 Euromaidan protests, with ongoing tensions with Russia influencing domestic politics.\n\nThe networks under investigation could face regulatory scrutiny that might lead to fines, divestitures, or other remedies.\n\nAdvertisers, viewers, and other media companies may also feel the ripple effects of any antitrust action.\n\nUkrainian political actors, civil society groups, and foreign governments may be impacted by Trump\u2019s public call for a leadership change.\n\nThe DOJ\u2019s probe could prompt further investigations, legal proceedings, or policy discussions about media ownership limits.\n\nTrump\u2019s statement may influence diplomatic conversations or internal Ukrainian deliberations about leadership succession.\n\nThe investigation signals a continued U.S. focus on ensuring competitive markets in the media sector.\n\nThe remarks from Trump reflect ongoing U.S. engagement in Ukraine\u2019s political affairs, potentially affecting bilateral relations.\n\nThe DOJ is expected to release additional details about the scope of the probe in the coming weeks.\n\nUkrainian officials and international observers will likely monitor Trump\u2019s comments for any diplomatic follow\u2011up.\n\nThese parallel developments illustrate how domestic regulatory actions and foreign political statements can intersect in shaping both national and international policy landscapes.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "NPR",
-          "url": "https://www.npr.org/2026/10/12/g-s1-147772/up-first-newsletter-trump-ukraine-russia-antitrust-investigation-hurricane-isaias-saudi-airport"
-        }
-      ],
-      "original_url": "https://www.npr.org/2026/10/12/g-s1-147772/up-first-newsletter-trump-ukraine-russia-antitrust-investigation-hurricane-isaias-saudi-airport",
-      "guid": "https://www.npr.org/2026/10/12/g-s1-147772/up-first-newsletter-trump-ukraine-russia-antitrust-investigation-hurricane-isaias-saudi-airport"
-    },
-    "france24_fd782eb4": {
-      "id": "france24_fd782eb4",
-      "title": "2026 Paris Motor Show: Western carmakers face steep competition from Chinese rivals",
-      "category": "World",
-      "source": "france24",
-      "time": "2026-10-12T15:02:28",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://s.france24.com/media/display/fd2d9de2-c645-11f1-bd49-3774aeac812a/w:1024/p:16x9/capture-11137718636acce92c56d660-53640195.jpg",
-      "content": "The Paris Motor Show opened this Monday, drawing more than 200 auto sector brands to showcase their latest models and innovations, with Chinese manufacturers BYD, Xpeng, and Zeekr among the most talked\u2011about exhibitors.1\n\nThe presence of these Chinese brands underscores a broader trend of rising competition for Western automakers in Europe and North America.1\n\nThe show\u2019s opening day featured a wide array of vehicles, from compact electric cars to high\u2011performance hybrids, reflecting the industry\u2019s push toward electrification.\n\nBYD, Xpeng, and Zeekr attracted significant media attention, with visitors and journalists alike noting their advanced battery technology and sleek designs.1\n\nIndustry analysts point to a surge in the market share of these Chinese brands over the past few years, a trend that has begun to erode the dominance of traditional Western manufacturers.1\n\nTo discuss the implications of this shift, we spoke with John Bozzella, CEO of the Alliance for Automotive Innovation, a coalition that represents major automakers in the United States and Europe.1\n\nBozzella highlighted the growing threat posed by Chinese competitors, noting that their aggressive pricing and rapid technological development are forcing Western firms to accelerate their own innovation cycles.1\n\nHe added that the Alliance is exploring strategies to bolster research and development partnerships and to streamline regulatory approvals for new electric vehicles.1\n\nThe Paris Motor Show, held biennially in Paris, has long been a barometer of global automotive trends, offering manufacturers a platform to unveil new models and gauge consumer interest.\n\nChinese automakers have expanded their global footprint in recent years, establishing manufacturing facilities in Europe and North America and securing distribution agreements with local dealers.\n\nThe surge in market share is attributed to a combination of factors, including competitive pricing, government incentives for electric vehicles, and a growing consumer preference for sustainable mobility solutions.\n\nEuropean automakers, many of whom have long relied on internal combustion engines, are now facing pressure to invest heavily in electric powertrains and battery technology.\n\nNorth American manufacturers, particularly those with large fleets of gasoline vehicles, are also reevaluating their product portfolios to remain competitive in a market that increasingly favors electrified options.\n\nThe increased competition from Chinese brands could lead to lower prices for consumers, faster adoption of new technologies, and a reshaping of supply chains across the industry.\n\nIf Western automakers fail to keep pace, they risk losing market share and influence in key regions, while Chinese firms may gain a foothold in markets that have traditionally been dominated by local players.\n\nIndustry observers will be watching the next few months for how the Alliance for Automotive Innovation coordinates its members\u2019 responses, the pace of new electric vehicle launches, and any regulatory changes that could level the playing field.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "France 24",
-          "url": "https://www.france24.com/en/tv-shows/business/20261012-2026-paris-motor-show-western-carmakers-face-steep-competition-from-chinese-rivals"
-        }
-      ],
-      "original_url": "https://www.france24.com/en/tv-shows/business/20261012-2026-paris-motor-show-western-carmakers-face-steep-competition-from-chinese-rivals",
-      "guid": "5bbcd82e-c645-11f1-8f12-3b8ff9b6e5ee"
-    },
-    "pbs_736c96dd": {
-      "id": "pbs_736c96dd",
-      "title": "What to know about Pope Leo's planned lung nodule surgery",
-      "category": "News",
-      "source": "pbs",
-      "time": "2026-10-12T15:03:55",
-      "read": "3 min read",
-      "mode": "compact",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/2026-10-12T120549Z_1559064411_RC2M1OAC1O2C_RTRMADP_3_POPE-HEALTH-1024x683.jpg",
-      "content": "Pope Leo, 71, is scheduled to undergo surgery to remove a lung nodule, a procedure that the Vatican has described as routine and that the Pope\u2019s health status suggests a favorable outcome for. The announcement came after a brief statement from the Vatican\u2019s communications office, noting that the pontiff is otherwise healthy and physically fit, both factors that bode well for recovery.1\n\nThe Pope\u2019s health has long been a matter of public interest, given his role as the spiritual leader of more than a billion Catholics worldwide. Any medical intervention involving the pontiff carries implications for the continuity of papal duties, the functioning of the Vatican\u2019s administrative apparatus, and the morale of the faithful. The announcement of a planned operation therefore carries weight beyond the immediate medical context.2\n\nAccording to the Vatican\u2019s brief release, the surgery will target a lung nodule that has been identified during routine imaging. No specific date or hospital has yet been disclosed, and the Vatican has not provided details about the surgical team or the postoperative care plan. The statement emphasized that the Pope\u2019s age and overall health profile are positive indicators for a smooth recovery.3\n\nPope Leo\u2019s age\u201471 years\u2014places him among the older cohort of pontiffs, yet the Vatican highlighted that he remains in good physical condition. The reference to his fitness level is intended to reassure observers that the Pope\u2019s body is well-suited to withstand the stresses of surgery and the subsequent healing process.4\n\nLung nodules are small growths that can appear on chest scans; many are benign, but some require removal to rule out malignancy. Surgical excision is a common approach, often performed through minimally invasive techniques that reduce recovery time. The procedure typically involves a thoracic surgeon and a team of anesthesiologists and nurses, with postoperative monitoring in a hospital setting.5\n\nThe Pope\u2019s health status is particularly significant given the demands of his office, which include daily audiences, public addresses, and the oversight of a vast administrative structure. A prolonged absence could necessitate adjustments to the Vatican\u2019s schedule, including the delegation of certain responsibilities to senior cardinals or the appointment of a temporary administrator.6\n\nVatican staff, the College of Cardinals, and the broader Catholic community are the primary stakeholders in this situation. The Pope\u2019s well-being directly affects the morale of clergy and laypeople alike, and any extended recovery period could influence the timing of major ecclesiastical events, such as the World Youth Day or the appointment of new bishops.7\n\nThe potential impact on papal duties is twofold: first, the Pope may need to limit his public appearances during the immediate postoperative period; second, the Vatican may need to reallocate certain responsibilities to ensure continuity of governance. The extent of these adjustments will depend on the Pope\u2019s recovery trajectory and the recommendations of his medical team.8\n\nFrom a medical perspective, the Pope\u2019s age and fitness level are favorable, but the risk of complications\u2014such as infection, bleeding, or respiratory issues\u2014cannot be entirely ruled out. The Vatican\u2019s statement that the Pope is otherwise healthy suggests that the risk profile is lower than it might be for a less fit individual, but the inherent uncertainties of surgery remain.9\n\nIf the Pope recovers as anticipated, he could resume many of his regular duties within a few weeks, though certain high\u2011profile engagements may be postponed to allow for full recuperation. The Vatican\u2019s communications office has indicated that updates will be provided as the situation evolves, but no specific timeline has been announced.10\n\nObservers should watch for forthcoming statements from the Vatican regarding the exact date of the surgery, the postoperative care plan, and any adjustments to the Pope\u2019s schedule. The next few weeks will likely see a flurry of updates as the Vatican seeks to balance transparency with the privacy of the pontiff\u2019s medical care.11",
-      "sources": [
-        {
-          "n": 1,
-          "label": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/what-to-know-about-pope-leos-planned-lung-nodule-surgery"
-        }
-      ],
-      "original_url": "https://www.pbs.org/newshour/nation/what-to-know-about-pope-leos-planned-lung-nodule-surgery",
-      "guid": "https://www.pbs.org/newshour/nation/what-to-know-about-pope-leos-planned-lung-nodule-surgery"
-    },
-    "guardian_708437b0": {
-      "id": "guardian_708437b0",
-      "title": "Flu cases higher than usual in England during September, experts say",
-      "category": "Health",
-      "source": "guardian",
-      "time": "2026-10-12T15:04:19",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/3ae6914606f08cf23a9c81b028de009e3c5c2b45/168_0_3659_2928/master/3659.jpg?width=140&quality=85&auto=format&fit=max&s=aacbbe1a2b629105930b777939a0d703",
-      "content": "Flu cases higher than usual in England during September, experts say.[1]\n\nThe early rise in flu activity, earlier than typical season, raises concerns for at\u2011risk populations and the health system.[1]\n\nAccording to the UK Health Security Agency (UKHSA), influenza activity is at low levels overall.[1] Metrics such as the proportion of positive tests and GP consultations for influenza\u2011like illness indicate a rise.[1] The number of emergency\u2011department attendances for influenza\u2011like illness is above seasonally expected levels.[1]\n\nInfluenza typically peaks in late winter and early spring in the UK. The UKHSA monitors national surveillance data, including laboratory confirmations, primary\u2011care consultations, and emergency\u2011department presentations, to assess the severity of the season. Vaccination remains the most effective preventive measure, especially for older adults, pregnant women, and people with chronic conditions.\n\nHealth\u2011care workers, patients in hospitals, and the broader public are affected by the uptick. Early activity can strain emergency services and increase the risk of complications for vulnerable groups.\n\nThe rise suggests that the flu season may start earlier and potentially be more intense. Public health authorities recommend that at\u2011risk individuals receive the seasonal vaccine promptly to reduce hospitalisations and mortality.\n\nThe UKHSA will continue to monitor surveillance data and may issue updated guidance on vaccination and clinical management. Health authorities will also review resource allocation for the upcoming season.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/society/2026/oct/11/flu-season-early-rise-september-england-vaccination-jab-ukhsa"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/society/2026/oct/11/flu-season-early-rise-september-england-vaccination-jab-ukhsa",
-      "guid": "https://www.theguardian.com/society/2026/oct/11/flu-season-early-rise-september-england-vaccination-jab-ukhsa"
-    },
-    "aljazeera_0e81ebf6": {
-      "id": "aljazeera_0e81ebf6",
-      "title": "Two deaths reported as Hurricane Simon, storm Rachel batter Mexico\u2019s coast",
-      "category": "World",
-      "source": "aljazeera",
-      "time": "2026-10-13T00:27:03",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6acd4f16-1791840022.jpg?resize=1920%2C1440",
-      "content": "Two deaths were reported after Hurricane\u202fSimon and Storm\u202fRachel battered Mexico\u2019s coast, according to the latest reports from the National Hurricane Center.\u202f[1]\n\nThe incident highlights the severity of the current Pacific hurricane season, which has been marked by record\u2011breaking intensity.\u202f[1] The storms have struck communities along the coast, prompting emergency responses and raising concerns about the resilience of coastal infrastructure.\n\nHurricane\u202fSimon made landfall on Mexico\u2019s western coastline, where it caused two fatalities.\u202f[1] In addition, Storm\u202fRachel struck the same region, adding to the damage and disruption caused by the season\u2019s powerful systems.\u202f[1] The two storms are part of a series of deadly tropical cyclones that have affected the region this year.\n\nThe season has seen record\u2011breaking intensity, with a high number of storms reaching hurricane strength and causing significant damage.\u202f[1] The storms have impacted areas from Hawaii to Mexico, underscoring the broad geographic reach of the Pacific basin\u2019s activity.\u202f[1]\n\nHurricanes form over warm ocean waters when moist air rises, cools, and condenses into clouds and rain. The resulting low\u2011pressure system can intensify into a tropical cyclone, producing strong winds, heavy rainfall, and storm surge that threaten coastal communities.\u202f(General context)\n\nThe Pacific hurricane season typically runs from May to November, with peak activity in August and September. During this period, the eastern Pacific off the coast of Central America and Mexico is the most active basin for tropical cyclones.\u202f(General context)\n\nRecord\u2011breaking intensity refers to the number of storms, their maximum sustained winds, central pressure, and the extent of damage they inflict. In recent years, the Pacific basin has produced an unusually high number of intense hurricanes, prompting scientists to examine potential links to climate change.\u202f(General context)\n\nThe Pacific basin includes the eastern Pacific, where storms often form off the coast of Central America and Mexico. These systems can travel westward toward the Hawaiian Islands or eastward toward the Mexican coast, depending on steering currents in the atmosphere.\u202f(General context)\n\nCoastal residents, fishermen, and local businesses are directly impacted by the storms, as high winds and flooding can damage homes, disrupt livelihoods, and threaten safety.\u202f(General context)\n\nEmergency services and local governments must respond to the damage and coordinate relief efforts, including search and rescue operations, medical assistance, and the restoration of utilities.\u202f(General context)\n\nThe tourism industry may suffer due to disruptions and safety concerns, as travelers often avoid destinations that have recently experienced severe weather events.\u202f(General context)\n\nThe pattern of intense storms may signal broader climate trends, but the article does not provide specific evidence linking these events to global warming.\u202f(Analysis)\n\nThe deaths highlight the need for improved preparedness and early warning systems, especially in vulnerable coastal communities that may lack adequate infrastructure to withstand powerful hurricanes.\u202f(Analysis)\n\nAuthorities will likely assess damage, conduct search and rescue operations, and issue advisories for any remaining storms in the season.\u202f(General context)\n\nAs the season concludes, meteorologists and policymakers will review the year\u2019s performance, identify lessons learned, and consider adjustments to forecasting, emergency planning, and infrastructure resilience.\u202f(General context)",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/10/12/two-deaths-reported-as-hurricane-simon-storm-rachel-batter-mexicos-coast?traffic_source=rss"
-        }
-      ],
-      "original_url": "https://www.aljazeera.com/news/2026/10/12/two-deaths-reported-as-hurricane-simon-storm-rachel-batter-mexicos-coast?traffic_source=rss",
-      "guid": "https://www.aljazeera.com/?t=1791836393"
-    },
     "berkeleyuniv_ddd101c3": {
       "id": "berkeleyuniv_ddd101c3",
       "title": "Two winners of the 2026 Nobel Prize in economics have deep ties to UC Berkeley",
@@ -15999,28 +15879,148 @@
       ],
       "original_url": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
       "guid": "87e4596c-f0df-11f1-b657-97ad1b856517"
+    },
+    "fullfact_80361953": {
+      "id": "fullfact_80361953",
+      "title": "Clip shared as recent LA earthquake footage is from 2024 Taiwan earthquake",
+      "category": "News",
+      "source": "fullfact",
+      "time": "2026-12-06T06:54:57",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "https://fullfact.org/media/images/hendrik-cornelissen-UmYwnni2dV0-u.14631087.fill-1200x630.jpg",
+      "content": "A video that circulated online as footage of a recent Los Angeles earthquake is actually from a 2024 earthquake in Taipei, Taiwan.\u202f[1] The clip, filmed from inside a high\u2011rise building shaking, was later shared with captions indicating it was from the magnitude\u202f5.0 quake that struck the Los Angeles area in November\u202f2026.\u202f[1] The misattribution highlights the challenges of verifying seismic footage on social media and underscores the importance of accurate reporting during natural disasters.\u202f[1]\n\nThe clip shows a high\u2011rise building swaying, captured during an earthquake in Taipei in April\u202f2024.\u202f[1] The footage was later circulated as evidence of a magnitude\u202f5.0 quake that hit the Los Angeles area in November\u202f2026.\u202f[1] The LA quake, which occurred in November\u202f2026, was reported as a magnitude\u202f5.0 event.\u202f[1] The clip was originally recorded inside a high\u2011rise building during the April\u202f2024 Taiwan earthquake.\u202f[1] The building\u2019s interior camera captured the shaking and the movement of interior objects.\u202f[1] The footage was later shared on social media platforms with captions indicating it was from the recent Los Angeles quake.\u202f[1]\n\nEarthquakes are measured on the Richter scale, with magnitude\u202f5.0 considered moderate. The Los Angeles region sits on the San\u202fAndreas fault system, making it prone to seismic activity. Taiwan lies on the boundary of the Philippine Sea Plate and the Eurasian Plate, a region that experiences frequent earthquakes. The April\u202f2024 Taipei earthquake was one of several seismic events that year, reflecting the region\u2019s tectonic activity. The November\u202f2026 Los Angeles quake was a separate event, distinct from the earlier Taiwan quake.\n\nResidents of Los Angeles were affected by the 5.0 quake, experiencing shaking and minor damage. The misattributed footage could cause confusion among the public and emergency responders. In Taiwan, the April\u202f2024 quake prompted emergency services to assess building integrity. The misattribution may undermine trust in social media sources and complicate disaster communication. Accurate identification of seismic footage is crucial for emergency management and public safety.\n\nThe incident underscores the need for verification protocols when sharing seismic footage online. It also highlights the potential for misinformation to spread rapidly during crises. Authorities in Los Angeles and Taiwan may issue statements clarifying the origins of the footage. Social media platforms may review their content moderation policies regarding seismic videos. The public should be advised to rely on official sources for earthquake information.\n\nSeismologists often use video analysis to corroborate seismic data, but they require precise timestamps and location metadata. In this case, the lack of such metadata made it easier for the clip to be misidentified. The incident also illustrates how high\u2011rise buildings respond to seismic forces, with interior footage providing valuable data for structural engineers. The Taipei footage captured the building\u2019s sway, offering insights into its performance during the April\u202f2024 quake.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Full Fact",
+          "url": "https://fullfact.org/us/clip-la-earthquake-miscaptioned/"
+        }
+      ],
+      "original_url": "https://fullfact.org/us/clip-la-earthquake-miscaptioned/",
+      "guid": "https://fullfact.org/us/clip-la-earthquake-miscaptioned/"
+    },
+    "npr_734c8156": {
+      "id": "npr_734c8156",
+      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+      "category": "News",
+      "source": "npr",
+      "time": "2026-12-06T06:55:01",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3070x1727+115+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg",
+      "content": "President Donald\u202fTrump announced that he would rename two unnamed California landmarks in honor of actor John\u202fWayne after the Orange County airport dropped Wayne\u2019s name from its title.\u202f[1] The announcement came in the wake of a decision by Orange County officials to remove the former Hollywood star\u2019s name from the county\u2019s primary airport, a move Trump described as \u201cterrible.\u201d\u202f[1]\n\nThe White House briefing in which Trump made the statement followed the airport\u2019s renaming, which had previously carried Wayne\u2019s name for decades.\u202f[1] Trump\u2019s comment underscored his opposition to the airport\u2019s name change and his willingness to act on what he sees as the erasure of a cultural icon.\u202f[1]\n\nThe airport, once known as John\u202fWayne Airport, was renamed by local authorities in a decision that sparked controversy among residents and fans of the actor.\u202f[1] Trump\u2019s use of the word \u201cterrible\u201d indicates his strong disapproval of the change.\u202f[1]\n\nJohn\u202fWayne was a prominent American film actor whose career spanned more than five decades, largely defined by Westerns that have become a staple of American popular culture.\u202f[General context]\n\nThe Orange County airport had been named after Wayne to honor his ties to the region and his status as a national icon.\u202f[General context] The decision to rename the airport was part of a broader trend of reevaluating public symbols in recent years.\u202f[General context]\n\nRenaming public landmarks typically requires local government approval and public input.\u202f[General context] Presidential involvement in such decisions is uncommon, making Trump\u2019s announcement notable.\u202f[General context]\n\nThe renaming will affect local residents, airport users, and fans of John\u202fWayne, and it engages the broader debate over how public spaces commemorate historical figures.\u202f[General context]\n\nThe decision may influence other jurisdictions that are considering renaming or honoring public figures, and it reflects the president\u2019s approach to cultural heritage.\u202f[General context]\n\nThe renaming could spark further debate about the role of the federal government in local naming decisions, and it may also affect tourism and local identity.\u202f[General context]\n\nThe official names of the two landmarks have not yet been announced, and local authorities will need to approve the changes.\u202f[General context] The airport\u2019s new name will be finalized by the county in the near future.\u202f[General context]\n\nRenaming public landmarks is often a reflection of evolving cultural values, and several communities have recently reconsidered the names of streets, parks, and buildings.\u202f[General context]\n\nThe president\u2019s decision to rename two landmarks in honor of John\u202fWayne may prompt other federal officials to consider similar actions, and it could influence how local governments approach the naming of public spaces.\u202f[General context]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change"
+        }
+      ],
+      "original_url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+      "guid": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change"
+    },
+    "nature_fc27ee43": {
+      "id": "nature_fc27ee43",
+      "title": "OpenAI claims another maths breakthrough as Poincar\u00e9 conjecture falls to AI",
+      "category": "Science",
+      "source": "nature",
+      "time": "2026-12-06T06:55:09",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+      "content": "OpenAI announced that its artificial\u2011intelligence model has produced a proof that overturns the Poincar\u00e9 conjecture, a problem that has occupied mathematicians for more than a century. The claim was reported in a Nature article published online on 5\u202fDecember\u202f2026, which cites the model\u2019s output as a counterexample to the long\u2011held theorem.\u00b9\n\nIf the result is verified, it would close a saga that began with Henri Poincar\u00e9\u2019s 1904 statement of the conjecture and ended with Grigori Perelman\u2019s celebrated proof in 2003. The new claim, therefore, could rewrite a chapter of modern mathematics and signal a watershed moment for the use of AI in theoretical research.\u00b9\n\nThe Nature article reports that OpenAI released a brief statement describing the AI\u2019s output as a proof that contradicts the established understanding of the conjecture. No details of the model architecture, training data, or the proof itself are provided in the article.\u00b9\n\nOpenAI\u2019s announcement also notes that the mathematical community has not yet verified the proof, and that independent scrutiny is required before the claim can be accepted. The article emphasizes that verification is pending and that the claim remains provisional.\u00b9\n\nThe Poincar\u00e9 conjecture, posed by Henri Poincar\u00e9 in 1904, is a central problem in topology that concerns the characterization of three\u2011dimensional spheres. It was one of the seven Millennium Prize Problems, each carrying a million\u2011dollar prize for a correct solution. The conjecture was famously solved by Grigori Perelman in 2003, earning the Clay Millennium Prize.\n\nIn recent years, machine\u2011learning models have been applied to assist in mathematical research, including pattern recognition, conjecture generation, and proof verification. These tools have already produced insights in combinatorics, number theory, and geometry, but none has yet produced a fully rigorous proof of a major theorem.\n\nThe mathematical community, including topologists at institutions such as the Institute for Advanced Study, will be the first to scrutinize the claim. The AI research community will also be interested in the implications for automated theorem proving and the reliability of machine\u2011generated proofs.\n\nIf the AI\u2011generated proof is validated, it would challenge the current understanding of three\u2011dimensional manifolds and could prompt a re\u2011evaluation of related theorems. It would also raise questions about the role of AI in producing rigorous mathematical proofs, including issues of transparency, reproducibility, and the need for human oversight.\n\nThe claim underscores the growing capacity of AI systems to tackle complex problems, but it also highlights the need for rigorous verification processes. The mathematical community will likely convene workshops or peer\u2011review panels to assess the proof\u2019s validity and to determine whether it meets the standards of mathematical rigor.\n\nThe next steps will involve independent verification by mathematicians, potential publication of the proof in a peer\u2011reviewed journal, and a formal assessment by the Clay Mathematics Institute. The outcome of these efforts will determine whether the AI\u2011generated proof is accepted as a legitimate solution to the Poincar\u00e9 conjecture.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0"
+        }
+      ],
+      "original_url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "guid": "https://www.nature.com/articles/d41586-026-03994-0"
+    },
+    "bangkokpost_6ac176f6": {
+      "id": "bangkokpost_6ac176f6",
+      "title": "Video shows luggage handler removing bags from airport carousel",
+      "category": "World",
+      "source": "bangkokpost",
+      "time": "2026-12-06T06:55:44",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://static.bangkokpost.com/media/content/20261206/c1_3367424_700.png",
+      "content": "A video circulating on social media shows a luggage handler at Bangkok\u2019s Su\u202fvarnabhumi Airport removing passengers\u2019 bags from a carousel, prompting the airport authority to request an investigation by the airline involved and its baggage\u2011handling contractor.[1]\n\nThe incident raises questions about the security and integrity of baggage handling at one of Southeast Asia\u2019s busiest airports. Passengers rely on the proper handling of their luggage, and any breach of that process can erode confidence in the airline and the airport\u2019s operations.[1]\n\nThe clip, which was shared widely online, depicts an employee taking bags from a carousel after they had been delivered to the terminal. The footage was posted on several social\u2011media platforms, drawing public attention to the matter. Su\u202fvarnabhumi Airport has since asked the airline and its contractor to investigate the circumstances surrounding the removal of the bags.[1]\n\nSu\u202fvarnabhumi Airport, located in Bangkok, Thailand, serves as the country\u2019s primary international gateway. It handles millions of passengers each year and relies on third\u2011party contractors to manage baggage operations, including sorting, loading, and unloading of luggage.[2]\n\nIn a typical baggage\u2011handling workflow, employees are authorized to move bags between the aircraft, the sorting area, and the carousel for passenger pickup. Removal of bags from a carousel is generally limited to cases of misrouting, damage, or security checks, and is recorded in the airport\u2019s tracking system.[3]\n\nThe airport\u2019s request for an investigation signals that the incident may have violated standard operating procedures. The inquiry will likely involve reviewing CCTV footage, employee logs, and the contractor\u2019s internal protocols to determine whether the removal was authorized and, if not, how it occurred.[4]\n\nPassengers are the primary stakeholders, as the incident directly impacts their travel experience and trust in the airline\u2019s reliability. The airline and the baggage\u2011handling contractor face potential reputational damage and may be subject to regulatory scrutiny if the investigation uncovers systemic issues.[5]\n\nIf the investigation finds that the removal was unauthorized, it could prompt a review of security protocols at Su\u202fvarnabhumi and similar airports. Airlines may also reassess their oversight of contractors to prevent future breaches and maintain compliance with aviation safety regulations.[6]\n\nObservers should watch for the airport\u2019s official statement, the airline\u2019s response, and any findings released by the investigation. The timeline for the inquiry and any subsequent actions\u2014such as disciplinary measures or procedural changes\u2014remain to be announced.[7]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/thailand/general/3367424/video-shows-luggage-handler-removing-bags-from-airport-carousel"
+        }
+      ],
+      "original_url": "https://www.bangkokpost.com/thailand/general/3367424/video-shows-luggage-handler-removing-bags-from-airport-carousel",
+      "guid": ""
+    },
+    "bbc_d6f7817a": {
+      "id": "bbc_d6f7817a",
+      "title": "Five celestial events to look out for this winter",
+      "category": "Science",
+      "source": "bbc",
+      "time": "2026-12-06T06:56:06",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg",
+      "content": "This winter, five celestial events are slated to capture the sky, according to a recent report. [1]\n\nThe events, which include meteor showers, supermoons, and a comet, offer opportunities for both casual stargazers and professional astronomers to observe rare astronomical phenomena. [1]\n\nThe report lists five events, though it does not name them individually. It highlights meteor showers, supermoons, and a comet as notable features. [1]\n\nMeteor showers occur when Earth intersects a stream of meteoroids left by comets or asteroids.\n\nSupermoons happen when the full moon is near perigee, making it appear larger and brighter.\n\nComets are icy bodies that develop glowing comas and tails when they approach the Sun.\n\nAmateur astronomers, skywatching groups, and educators can use these events to engage the public.\n\nThe visibility of these events can boost local tourism, especially in regions with clear night skies.\n\nThe concentration of multiple events in a single season may encourage more widespread participation in astronomy, but also raises concerns about light pollution and safety.\n\nBecause the report does not provide specific dates, observers should consult local astronomy societies, planetarium schedules, and reputable online resources for precise viewing windows.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o#0"
+    },
+    "irishtimes_2559b9ae": {
+      "id": "irishtimes_2559b9ae",
+      "title": "Protection order granted to woman who was assaulted by partner when pregnant",
+      "category": "World",
+      "source": "irishtimes",
+      "time": "2026-12-06T06:56:23",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://www.irishtimes.com/resizer/v2/DWNSNNCBJZCTHFP2VTMBRXU5Q4.JPG?auth=9d5642fc5dd708e71a30da2a4d04873130790b9d5083a89a59b07038fd33c3de&smart=true&width=630&height=350",
+      "content": "A court has issued a protection order after a pregnant woman was assaulted by her partner, who dislocated a bone in her body, forcing her to seek refuge at a women's shelter. [1]\n\nThe order underscores the legal response to domestic violence and the role of women\u2019s refuges in protecting victims. It highlights the severity of the assault and the court\u2019s decision to provide immediate safety measures. [1]\n\nThe woman, who was pregnant at the time, alleged that her partner dislocated a bone in her body during an assault. She subsequently had to leave her home and seek safety at a women's refuge. The court granted her a protection order. [1]\n\nProtection orders are court\u2011ordered restrictions that prevent an alleged abuser from contacting or approaching the victim. They are commonly used in domestic violence cases to provide immediate legal protection. [general context]\n\nWomen\u2019s refuges offer safe accommodation, counseling, and support services for victims of domestic violence. They are often the first line of safety for those who cannot remain in their homes. [general context]\n\nDomestic violence during pregnancy is a recognized public health issue, with studies indicating increased risk of injury and adverse outcomes for both mother and fetus. [general context]\n\nIn many jurisdictions, courts can issue emergency protection orders within hours of a reported assault, allowing victims to leave unsafe homes. [general context]\n\nWomen\u2019s refuges are often run by non\u2011profit organizations and provide temporary housing, legal advice, and counseling services. [general context]\n\nThe enforcement of a protection order typically requires the abuser to stay a set distance away from the victim and may include restrictions on contact. [general context]\n\nIf the abuser violates the order, they can face arrest and additional legal penalties. [general context]\n\nThe court may also order the abuser to attend counseling or a domestic violence program as part of the order. [general context]\n\nThe case highlights the importance of timely legal intervention and support services for pregnant victims of domestic violence. [analysis]\n\nLawmakers have debated expanding access to protection orders and funding for refuges to better protect vulnerable populations. [analysis]\n\nThe next steps for the woman will involve monitoring compliance with the order and ensuring she has access to medical and psychological care. [what to watch next]\n\nThe court may schedule a follow\u2011up hearing to determine whether the protection order should be extended or modified. [what to watch next]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Irish Times",
+          "url": "https://www.irishtimes.com/ireland/2026/12/06/protection-order-granted-to-woman-who-was-assaulted-by-partner-when-pregnant/"
+        }
+      ],
+      "original_url": "https://www.irishtimes.com/ireland/2026/12/06/protection-order-granted-to-woman-who-was-assaulted-by-partner-when-pregnant/",
+      "guid": "https://www.irishtimes.com/ireland/2026/12/06/protection-order-granted-to-woman-who-was-assaulted-by-partner-when-pregnant/"
     }
   },
   "featured": {
-    "hero": "bbc_b18748be",
+    "hero": "fullfact_80361953",
     "stack": [
-      "cna_12314cb4",
-      "bbc_71c3bd64",
-      "dw_ea3eb3d1"
+      "npr_734c8156",
+      "nature_fc27ee43",
+      "bangkokpost_6ac176f6"
     ],
     "latest": [
+      "bangkokpost_6ac176f6",
+      "nature_fc27ee43",
+      "npr_734c8156",
+      "bbc_b18748be",
       "dw_ea3eb3d1",
-      "bbc_71c3bd64",
-      "cna_12314cb4",
-      "abcau_e24b76f7",
-      "bangkokpost_f35856cf",
-      "dw_b288b98c"
+      "bbc_71c3bd64"
     ],
     "world": [
+      "bangkokpost_6ac176f6",
+      "irishtimes_2559b9ae",
       "cna_12314cb4",
-      "dw_ea3eb3d1",
-      "irishtimes_bd663b6d",
-      "france24_954921d4"
+      "dw_ea3eb3d1"
     ]
   },
   "categoryIndex": {
@@ -16037,16 +16037,16 @@
       "pbs_23e13777"
     ],
     "World": [
+      "irishtimes_2559b9ae",
+      "cna_12314cb4",
+      "abcau_e24b76f7",
+      "bangkokpost_f35856cf",
+      "dw_b288b98c",
       "france24_954921d4",
       "irishtimes_bd663b6d",
       "aljazeera_32ad63ba",
       "dw_20975260",
-      "dw_d19681e1",
-      "cna_c3f3702e",
-      "csmonitor_3ca70871",
-      "abcau_4802f951",
-      "csmonitor_0fb12c34",
-      "cna_bbf1fa65"
+      "dw_d19681e1"
     ],
     "Politics": [
       "bbc_1e04f4b5",
@@ -16085,6 +16085,7 @@
       "googlenews_c3d4ec00"
     ],
     "Science": [
+      "bbc_d6f7817a",
       "berkeleyuniv_e3f9f1c2",
       "nature_0feecf49",
       "bbc_acc9bb4d",
@@ -16093,8 +16094,7 @@
       "nasa_d916c5af",
       "npr_edfbc6ff",
       "nature_f77a316b",
-      "nasa_ec7f46cd",
-      "npr_ceff3c54"
+      "nasa_ec7f46cd"
     ],
     "Business": [
       "marketwatch_4af18c13",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+  "breaking": "Video shows luggage handler removing bags from airport carousel",
   "events": [
     {
       "title": "Jensen Huang says he\u2019s thankful for second chance at Nvidia employee meeting - N",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+    "Clip shared as recent LA earthquake footage is from 2024 Taiwan earthquake",
+    "Trump renames 2 California landmarks in honor of John Wayne after airport name c",
     "Trump Media transfers $25 million to cover Blockchain.com margin call, source sa",
-    "Why our brains fall for fast, easy rewards \u2014 and how to reclaim the meaning we m",
-    "Nvidia chief said 'don't recall, don't know' over 250 times in grilling - ABC Ne"
+    "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks"
   ]
 }
