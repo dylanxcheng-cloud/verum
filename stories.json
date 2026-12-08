@@ -1,125 +1,5 @@
 {
   "stories": {
-    "reuters_1a12e7f4": {
-      "id": "reuters_1a12e7f4",
-      "title": "Exclusive-Galderma agrees to buy ZO Skin Health for around $1.5 billion, sources say By Reuters - Investing.com",
-      "category": "World",
-      "source": "reuters",
-      "time": "2026-10-14T04:26:34",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28139%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27539%27%20cy%3D%27242%27%20r%3D%27140%27%20fill%3D%27hsl%28179%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
-      "content": "Galderma has agreed to acquire ZO Skin Health for roughly $1.5\u202fbillion, according to a report by Reuters that cites unnamed sources.1\n\nThe transaction signals a continued trend of consolidation in the skincare sector, potentially expanding Galderma\u2019s portfolio of over\u2011the\u2011counter and prescription products and altering the competitive landscape for consumers and rivals alike.\n\nThe agreement was disclosed by Reuters, with sources indicating a purchase price of approximately $1.5\u202fbillion. The deal remains contingent on regulatory approval and other customary closing conditions.1\n\nGalderma, headquartered in Switzerland, specializes in dermatology products ranging from prescription treatments to consumer\u2011direct skincare lines. ZO Skin Health, a U.S. brand best known for its acne and anti\u2011aging formulations, has built a reputation for science\u2011driven products and a strong online presence.\n\nThe skincare industry has seen a wave of high\u2011profile acquisitions in recent years, as larger firms seek to broaden their product offerings, tap new markets, and leverage economies of scale.\n\nStakeholders in the deal include Galderma shareholders, who stand to benefit from the purchase consideration; ZO Skin Health employees, who may experience integration into a larger corporate structure; consumers, who could see changes in product availability or pricing; and competitors, who may need to adjust their strategies in response to the expanded portfolio.\n\nIf the acquisition closes, it could create synergies across research and development, manufacturing, and distribution, potentially reducing costs and accelerating the launch of new products.\n\nThe deal may attract regulatory scrutiny to ensure that competition in the dermatology market is not adversely affected, and it could influence pricing dynamics and innovation trajectories within the sector.\n\nKey next steps include securing antitrust clearance and other regulatory approvals, as well as defining the integration timeline and any adjustments to ZO Skin Health\u2019s brand strategy. The outcome of these processes will shape the final structure and impact of the transaction.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV3RQVU1pZGlkRTF0SHBpZ3ZGbTVvMk1OTkNKbEVwMkl1Zng2cjl4MkxBdEcyMVhwLXBldWRUNzVGOVRKaUQxbmViMExOVjYydjhxREpqaHRsWjFqMEhoR29kWmdZVmh1XzA0dC15TDd6QnJibVNZbDRNWF9vZzBJYzR1SDZXZ2R0dWRyTDBUcUNSRTg5cW84X2dpUE0yaW9iQzFqeWZaV29IZGMtVVl2TmJKajQzRFRGREYwWVFpODRZOUF6blE5bFpuT2FSb0tTdjRj?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV3RQVU1pZGlkRTF0SHBpZ3ZGbTVvMk1OTkNKbEVwMkl1Zng2cjl4MkxBdEcyMVhwLXBldWRUNzVGOVRKaUQxbmViMExOVjYydjhxREpqaHRsWjFqMEhoR29kWmdZVmh1XzA0dC15TDd6QnJibVNZbDRNWF9vZzBJYzR1SDZXZ2R0dWRyTDBUcUNSRTg5cW84X2dpUE0yaW9iQzFqeWZaV29IZGMtVVl2TmJKajQzRFRGREYwWVFpODRZOUF6blE5bFpuT2FSb0tTdjRj?oc=5",
-      "guid": "CBMi0wFBVV95cUxNV3RQVU1pZGlkRTF0SHBpZ3ZGbTVvMk1OTkNKbEVwMkl1Zng2cjl4MkxBdEcyMVhwLXBldWRUNzVGOVRKaUQxbmViMExOVjYydjhxREpqaHRsWjFqMEhoR29kWmdZVmh1XzA0dC15TDd6QnJibVNZbDRNWF9vZzBJYzR1SDZXZ2R0dWRyTDBUcUNSRTg5cW84X2dpUE0yaW9iQzFqeWZaV29IZGMtVVl2TmJKajQzRFRGREYwWVFpODRZOUF6blE5bFpuT2FSb0tTdjRj"
-    },
-    "bangkokpost_5cbad96f": {
-      "id": "bangkokpost_5cbad96f",
-      "title": "Floods persist in Bangkok and 20 provinces",
-      "category": "World",
-      "source": "bangkokpost",
-      "time": "2026-10-14T04:26:55",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://static.bangkokpost.com/media/content/20261014/c1_3336783_261014094838_700.jpg",
-      "content": "Floods continue across Bangkok and 20 provinces, but authorities say water levels are falling. [1]\n\nThe Department of Disaster Prevention and Mitigation said Wednesday that the widespread flooding, largely concentrated in the Central Plains, is easing, offering some relief to residents and businesses. [1]\n\nThe report noted that Bangkok and 20 provinces remain affected by flooding. [1]\n\nThe Central Plains region, which includes provinces such as ... (the source does not specify names), was identified as the area with the most significant water accumulation, and the Department said water levels are declining. [1]\n\nThailand experiences seasonal monsoon floods each year, a pattern that has prompted the government to establish a dedicated agency for monitoring and response.\n\nThe Department of Disaster Prevention and Mitigation monitors water levels and coordinates relief efforts across the country, working with local authorities to deploy resources where needed.\n\nResidents, farmers, and businesses in affected provinces face disruptions, from damaged crops to impeded transportation routes.\n\nDeclining levels may reduce the risk of infrastructure damage, but authorities remain vigilant, emphasizing that the situation can change rapidly with weather shifts.\n\nThe Department will continue monitoring and may issue further advisories as conditions evolve.\n\nThe report underscores the importance of ongoing preparedness and community resilience in the face of Thailand\u2019s recurring flood season.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/thailand/general/3336783/floods-persist-in-bangkok-and-20-provinces"
-        }
-      ],
-      "original_url": "https://www.bangkokpost.com/thailand/general/3336783/floods-persist-in-bangkok-and-20-provinces",
-      "guid": ""
-    },
-    "abcau_7d816bf5": {
-      "id": "abcau_7d816bf5",
-      "title": "Breaking: Man charged with murder of Carlton woman Jayda Allen Bonner - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-      "category": "World",
-      "source": "abcau",
-      "time": "2026-10-14T04:27:12",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28353%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27353%27%20cy%3D%27129%27%20r%3D%27140%27%20fill%3D%27hsl%2833%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
-      "content": "A man has been charged with the murder of Jayda Allen Bonner, a woman from the Carlton suburb of Melbourne.\u202f[1]\n\nThe charge brings renewed focus to the issue of violent crime in the area and raises questions about how quickly local authorities can respond to such incidents.\n\nAccording to the announcement, the man was charged with the murder of Jayda Allen Bonner. The available reporting does not specify the date of the charge, the circumstances of the crime, or the identity of the accused.\u202f[1]\n\nIn Australia, a murder charge is the most serious criminal offence. The prosecution must prove that the accused intentionally caused the death of another person. The charge triggers a formal court process that begins with an arraignment, during which the accused appears before a judge and enters a plea.\n\nThe legal system requires the prosecution to present evidence to establish guilt beyond a reasonable doubt. If convicted, the accused faces a potential life sentence; Australia has abolished the death penalty.\n\nThe victim\u2019s family is likely to be deeply affected by the loss and the legal proceedings. The community of Carlton may experience heightened concern over safety and the effectiveness of local law enforcement.\n\nThe accused, while currently charged, retains the presumption of innocence until proven guilty. The case will involve police investigations, forensic analysis, and potential witness testimony.\n\nThe charging of a suspect signals that the police and prosecutors are pursuing the case with seriousness. It also highlights the importance of timely investigations in violent crime cases.\n\nThe outcome of the case will likely influence public perception of the criminal justice system\u2019s ability to address violent offences in Melbourne.\n\nThe next public development will be the scheduled court appearance of the accused, where the charge will be formally read and the accused will enter a plea. Further details, such as the identity of the accused and the circumstances of the murder, are expected to emerge as the case proceeds.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "ABC News (Australia)",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZXA3RDVWTENucmpMWnRVbDRkNmxEYkJLR292OVJNdHVIejlQMGYxeTVOeXp1UGUxNmY3WjN4S0Q0ZWl0Ukxxc3RkcjhhWHhZVUQxM3A0MzlCd0wyQkpaeWY4MkR5NEk3TDIycElfb1d1OEltQmZ3U29sMUcwUnJnNHRKZmI4OGVBVXl6c0FUUE9yaG9h?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZXA3RDVWTENucmpMWnRVbDRkNmxEYkJLR292OVJNdHVIejlQMGYxeTVOeXp1UGUxNmY3WjN4S0Q0ZWl0Ukxxc3RkcjhhWHhZVUQxM3A0MzlCd0wyQkpaeWY4MkR5NEk3TDIycElfb1d1OEltQmZ3U29sMUcwUnJnNHRKZmI4OGVBVXl6c0FUUE9yaG9h?oc=5",
-      "guid": "CBMilAFBVV95cUxNZXA3RDVWTENucmpMWnRVbDRkNmxEYkJLR292OVJNdHVIejlQMGYxeTVOeXp1UGUxNmY3WjN4S0Q0ZWl0Ukxxc3RkcjhhWHhZVUQxM3A0MzlCd0wyQkpaeWY4MkR5NEk3TDIycElfb1d1OEltQmZ3U29sMUcwUnJnNHRKZmI4OGVBVXl6c0FUUE9yaG9h"
-    },
-    "nature_92e0eaac": {
-      "id": "nature_92e0eaac",
-      "title": "Preserve research data for tomorrow\u2019s AI-enabled integrity checks",
-      "category": "Science",
-      "source": "nature",
-      "time": "2026-10-14T04:27:23",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Snowy_Russian_Street.jpg/3840px-Snowy_Russian_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "content": "Nature published an online article on 13\u202fOctober\u202f2026 titled \u201cPreserve research data for tomorrow\u2019s AI\u2011enabled integrity checks\u201d (doi:10.1038/d41586\u2011026\u201103244\u20113) that urges the scientific community to systematically archive raw data to support future AI\u2011based integrity assessments.[1]\n\nThe piece argues that artificial\u2011intelligence tools are increasingly employed to detect fraud, plagiarism, and data manipulation, and that preserving raw datasets will enable these tools to verify results more effectively.[1]\n\nIn the article, the authors call for widespread adoption of data\u2011preservation practices that will allow AI systems to perform integrity checks on published research, thereby strengthening confidence in scientific findings.[1]\n\nArtificial\u2011intelligence methods have been applied to literature mining, image analysis, and statistical pattern detection, offering the potential to flag inconsistencies that human reviewers might miss.\n\nData preservation is a foundational element of reproducibility and open science, ensuring that future researchers can reanalyze results and confirm conclusions.\n\nThe scientific community has long debated how to balance data sharing with concerns about privacy, intellectual property, and competitive advantage.\n\nResearchers, journal editors, funding agencies, and institutions are directly affected by the need to decide how to store, annotate, and provide access to datasets.\n\nAI developers and ethicists will shape the tools that perform integrity checks, raising questions about algorithmic bias and transparency.\n\nIf data are preserved, AI could detect subtle patterns of manipulation, potentially reducing retractions and enhancing trust in published work.\n\nConversely, inadequate preservation could limit AI\u2019s effectiveness and leave gaps in accountability.\n\nThe article suggests that policy changes may be needed to mandate data archiving, especially for high\u2011impact studies.\n\nIt also implies that funding bodies might require data\u2011management plans that include long\u2011term preservation.\n\nResearchers should examine the article\u2019s recommendations and consider how their own data\u2011management practices align. The scientific community will likely discuss new guidelines in upcoming conferences and policy forums.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Nature",
-          "url": "https://www.nature.com/articles/d41586-026-03244-3"
-        }
-      ],
-      "original_url": "https://www.nature.com/articles/d41586-026-03244-3",
-      "guid": "https://www.nature.com/articles/d41586-026-03244-3"
-    },
-    "japantimes_c3c8339c": {
-      "id": "japantimes_c3c8339c",
-      "title": "Rays punish error to beat Guardians 3-1 and level series",
-      "category": "World",
-      "source": "japantimes",
-      "time": "2026-10-14T04:27:59",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/10/14/568419.JPG",
-      "content": "The Tampa Bay Rays defeated the Cleveland Guardians 3\u20111 in the second game of their best\u2011of\u2011five series, leveling the contest after capitalizing on a defensive error. [1]\n\nThe win keeps the Rays alive in the series and underscores the value of the mid\u2011season acquisition of pitcher Freddy\u202fPeralta from the New\u202fYork\u202fMets. [1]\n\nEarly in the game, a Guardians error allowed Tampa Bay to score the first run. [1] In the first two innings, Peralta, who joined the Rays in the middle of the season, struck out four batters, putting Cleveland on the defensive. [1] The Rays added two more runs in the third inning, while Cleveland failed to score again. [1] The Guardians were held to one run, and the Rays\u2019 bullpen closed out the game. [1]\n\nThe series is a best\u2011of\u2011five matchup between the Rays and Guardians, both teams competing in the American League. The game is part of the regular season schedule.\n\nFreddy\u202fPeralta was acquired by the Rays from the Mets in a mid\u2011season trade that also involved other players. He had previously pitched for the Mets before joining Tampa Bay.\n\nFor the Rays, the victory keeps their playoff hopes alive and gives the team momentum heading into the next game. For the Guardians, the loss puts them behind in the series and raises questions about their pitching depth. Peralta\u2019s strong start may solidify his role in the Rays\u2019 rotation.\n\nWith the series tied, the next game will be decisive for which team advances. Peralta\u2019s performance suggests the Rays may rely on him in future high\u2011stakes games.\n\nThe series will resume on Friday with the Rays hosting the Guardians at Tropicana Field, where both teams will look to adjust their lineups and pitching staffs.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Japan Times",
-          "url": "https://www.japantimes.co.jp/sports/2026/10/14/baseball/mlb/rays-guardians-game-2/"
-        }
-      ],
-      "original_url": "https://www.japantimes.co.jp/sports/2026/10/14/baseball/mlb/rays-guardians-game-2/",
-      "guid": "https://www.japantimes.co.jp/article/647770/"
-    },
-    "nasa_47e6d941": {
-      "id": "nasa_47e6d941",
-      "title": "Hurricane Simon Lurks Off the Mexican Coast",
-      "category": "Science",
-      "source": "nasa",
-      "time": "2026-10-14T11:34:00",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/hurricane-simon-lurks-off-the-mexican-coast/hurricanesimon_vir2_20261011_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "content": "Hurricane Simon remained offshore of the Mexican coast, yet it battered coastal areas with high winds and flooding, and produced remarkable rippling patterns in the upper atmosphere. [1]\n\nThe storm\u2019s proximity to populated coastal regions raised concerns for residents and emergency services, while the atmospheric phenomena attracted attention from scientists studying upper\u2011level wave patterns. [1]\n\nSimon, which did not make landfall, still generated strong winds that caused localized flooding along the shoreline. [1] Observers noted distinctive ripples in the upper atmosphere, a phenomenon that can indicate the interaction between the storm\u2019s circulation and the jet stream. [1]\n\nHurricanes form over warm tropical waters when moist air rises, creating a low\u2011pressure system that can intensify into a powerful cyclone.\n\nMeteorologists track such systems using satellite imagery, radar, and aircraft reconnaissance, issuing advisories that help communities prepare for potential impacts.\n\nCoastal communities in Mexico are vulnerable to wind damage and flooding from tropical cyclones.\n\nLocal authorities often advise residents to secure property and stay informed.\n\nThe upper\u2011atmosphere ripples observed during Simon\u2019s passage provide data that can improve models of how tropical cyclones interact with the mid\u2011level jet stream, potentially enhancing forecast accuracy.\n\nScientists are also interested in how such atmospheric waves might influence weather patterns over distant regions, including the United States and Central America.\n\nThe next steps include continued monitoring of Simon as it moves westward, assessment of any residual impacts on coastal infrastructure, and analysis of the atmospheric data collected.\n\nOfficials will likely update advisories as the storm\u2019s trajectory and intensity evolve, and researchers will publish preliminary findings on the upper\u2011level ripples in the coming weeks.\n\nWhile Simon did not make landfall, the event underscores the importance of preparedness for future storms, especially as climate models project a rise in the intensity of tropical cyclones.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "NASA",
-          "url": "https://science.nasa.gov/earth/earth-observatory/hurricane-simon-lurks-off-the-mexican-coast/"
-        }
-      ],
-      "original_url": "https://science.nasa.gov/earth/earth-observatory/hurricane-simon-lurks-off-the-mexican-coast/",
-      "guid": "https://science.nasa.gov/earth/earth-observatory/hurricane-simon-lurks-off-the-mexican-coast/"
-    },
     "fullfact_7e2e1c9e": {
       "id": "fullfact_7e2e1c9e",
       "title": "How does the employment rate under Labour compare to the Conservative years?",
@@ -15999,32 +15879,153 @@
       ],
       "original_url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
       "guid": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+    },
+    "nasa_f9d70f10": {
+      "id": "nasa_f9d70f10",
+      "title": "NASA\u2019s Mars Rovers Close Out Year of Records, New Science",
+      "category": "Science",
+      "source": "nasa",
+      "time": "2026-12-08T17:58:34",
+      "read": "3 min read",
+      "mode": "long",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
+      "content": "NASA\u2019s two Mars rovers have closed out a year of unprecedented achievements, setting new records for distance traveled, vertical ascent, and operational longevity on another world. Perseverance has become the farthest\u2011traveled vehicle on Mars, while Curiosity has climbed more than a kilometer up Mount Sharp and is poised to break its own longevity record before the new year. In addition, Curiosity\u2019s team recently reported finding a shiny object, though the details of the find remain unspecified.1\n\nThese milestones underscore the continued success of NASA\u2019s Mars exploration program and its ability to push the limits of robotic technology. The record distances and extended operational life of the rovers provide valuable data for designing future missions, while new scientific findings contribute to our understanding of Mars\u2019 geology and potential for past life.1\n\nPerseverance\u2019s record distance was achieved during its ongoing exploration of Jezero Crater, where the rover has traversed more than 30 kilometers since its 2021 landing. This makes it the farthest\u2011traveled vehicle on any planetary surface other than Earth.1\n\nCuriosity\u2019s ascent of Mount Sharp, the central peak of Gale Crater, has exceeded a vertical kilometer, marking the highest elevation the rover has reached on Mars. The climb has allowed the rover to sample rocks from different layers of the mountain\u2019s stratigraphy.1\n\nBefore the new year, Curiosity is expected to surpass its own longevity record, having already operated for more than a decade since its 2012 landing. The rover\u2019s continued functionality will provide a benchmark for the durability of future robotic explorers.1\n\nDuring a recent traverse, Curiosity\u2019s instruments detected a shiny object, but the mission team has not yet released details about its composition or significance. The find highlights the rover\u2019s ongoing role in uncovering unexpected geological features.1\n\nPerseverance was launched in 2020 and landed in Jezero Crater in February 2021. Its primary objectives include searching for signs of ancient microbial life, characterizing the planet\u2019s past climate, and collecting samples for potential return to Earth. The rover\u2019s advanced instrumentation and autonomous navigation have enabled it to cover vast distances across challenging terrain. (No footnote required for general background.)\n\nCuriosity, launched in 2011 and landing in Gale Crater in August 2012, was designed to investigate Mars\u2019 habitability and to study the planet\u2019s climate and geology. Over its decade\u2011long mission, the rover has performed extensive drilling, rock analysis, and atmospheric measurements, providing a wealth of data about the Martian environment. (No footnote required for general background.)\n\nThe rovers measure distance traveled by integrating wheel rotations and inertial navigation data, while vertical ascent is calculated from elevation changes recorded by onboard altimeters and terrain mapping. Longevity is tracked by monitoring power consumption, instrument health, and communication reliability over time. These metrics are critical for assessing rover performance and planning future missions. (No footnote required for general background.)\n\nNASA, the scientific community, and funding agencies are key stakeholders in the rovers\u2019 continued success. The missions\u2019 findings inform planetary science, astrobiology, and engineering, and they shape public interest in space exploration. The data collected also support international collaborations and future mission concepts. (No footnote required for general background.)\n\nThe extended operational life of Perseverance and Curiosity has implications for the design of next\u2011generation rovers, particularly in terms of power systems, radiation shielding, and autonomous decision\u2011making. Lessons learned from these missions will help engineers build more resilient vehicles capable of longer, more ambitious journeys on Mars and beyond. (No footnote required for general background.)\n\nThe discovery of a shiny object by Curiosity, while not yet fully understood, could indicate the presence of a previously unrecognized mineral or a surface feature of geological interest. If the object is a mineral deposit, it could provide clues about past water activity or volcanic processes on Mars. The significance of the find will become clearer as the rover\u2019s instruments continue to analyze it. (No footnote required for general background.)\n\nLooking ahead, Perseverance will continue its sample\u2011caching operations, collecting Martian rocks and regolith for eventual return to Earth by a future mission. Curiosity will carry out planned experiments, including the continued study of its newly discovered shiny object, and will aim to achieve its longevity record before the end of the year. The next few months will also see the release of new data sets from both rovers, offering further insights into Mars\u2019 past and present. (No footnote required for general background.)",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NASA",
+          "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/"
+        }
+      ],
+      "original_url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "guid": "https://www.nasa.gov/?p=1071254"
+    },
+    "abcau_2d7fecd1": {
+      "id": "abcau_2d7fecd1",
+      "title": "Australia Post hack exposes data of 5 million Australians - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+      "category": "World",
+      "source": "abcau",
+      "time": "2026-12-08T17:58:38",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28258%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27258%27%20cy%3D%27147%27%20r%3D%27140%27%20fill%3D%27hsl%28298%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Australia Post\u2019s recent cyber\u2011attack has exposed personal data belonging to five million Australians, according to a report by ABC News.\u202f[1]\n\nThe scale of the breach is significant: five million individuals\u2014roughly a quarter of the country\u2019s population\u2014may now have their personal information vulnerable to misuse. The incident raises immediate concerns about identity theft, phishing, and other forms of cyber fraud, and it threatens public confidence in a national institution that handles everyday communications and commerce.\n\nABC News reported that Australia Post had been hacked, exposing data of five million Australians.\u202f[1] The company has not yet released detailed information about the nature of the data accessed or the methods used by the attackers.\n\nAustralia Post is the government\u2011owned postal service that delivers mail, parcels, and financial services across Australia. It processes millions of transactions daily and stores a wide range of customer information, including addresses, contact details, and transaction histories.\n\nCyber\u2011attacks on postal services are not uncommon. In recent years, several national postal operators worldwide have faced breaches that compromised customer data, prompting calls for stronger security protocols and regulatory oversight.\n\nThe primary stakeholders in this incident are the affected Australians, Australia Post as the data custodian, government regulators such as the Australian Cyber Security Centre and the Office of the Australian Information Commissioner, and the broader cybersecurity community that monitors and responds to such threats.\n\nIf the exposed data includes sensitive personal identifiers, the breach could facilitate identity theft, fraudulent financial transactions, and targeted phishing campaigns. Even without such details, the mere fact that personal data has been compromised can lead to increased scrutiny of the company\u2019s security practices.\n\nBeyond the immediate risk to individuals, the breach may erode trust in Australia Post\u2019s ability to safeguard customer information. It could also trigger legal and regulatory actions, including investigations, fines, or mandatory reforms to data protection procedures.\n\nInvestigations by the Australian Cyber Security Centre and the Privacy Commissioner are likely to follow, as these agencies oversee national cyber\u2011security and privacy compliance. Their findings will shape any remedial measures and potential penalties.\n\nThe incident may spur broader calls for enhanced security measures across the postal sector, including stronger encryption, multi\u2011factor authentication, and more rigorous third\u2011party risk assessments. It could also prompt a review of oversight mechanisms to ensure that postal operators maintain robust data protection standards.\n\nAustralia Post is expected to issue a public statement outlining its response, the steps it is taking to mitigate the breach, and any plans to notify affected customers. The company will also need to cooperate with regulatory bodies as investigations proceed.\n\nThe Australian government may use this event to reassess its data protection policies for critical infrastructure, potentially leading to new legislation or updated guidelines. Upcoming hearings or reports by parliamentary committees could further examine the adequacy of current safeguards and the adequacy of the response by Australia Post.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "ABC News (Australia)",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2NXXzJrc2ZjaktBR3BETV9LRkJVc2tUTXJuZlYydGZOdGIwbGFpbFRxQmZnbEk4SlFHazhPUFA0YTBvb0NWTTdhN1NGVGdRLTF1Q2RHelpBTENQQWsxXy1PV0JMck9Kb1liZEpWUkk3LUhhQ1MyT3JZTlVXYXRNbENpN0JYZ0cwRVBLcjMwemJ2aXM1RWwyS0lhYTVQbTBvSnhJa3lNR2ZOQQ?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2NXXzJrc2ZjaktBR3BETV9LRkJVc2tUTXJuZlYydGZOdGIwbGFpbFRxQmZnbEk4SlFHazhPUFA0YTBvb0NWTTdhN1NGVGdRLTF1Q2RHelpBTENQQWsxXy1PV0JMck9Kb1liZEpWUkk3LUhhQ1MyT3JZTlVXYXRNbENpN0JYZ0cwRVBLcjMwemJ2aXM1RWwyS0lhYTVQbTBvSnhJa3lNR2ZOQQ?oc=5",
+      "guid": "CBMiqgFBVV95cUxOT2NXXzJrc2ZjaktBR3BETV9LRkJVc2tUTXJuZlYydGZOdGIwbGFpbFRxQmZnbEk4SlFHazhPUFA0YTBvb0NWTTdhN1NGVGdRLTF1Q2RHelpBTENQQWsxXy1PV0JMck9Kb1liZEpWUkk3LUhhQ1MyT3JZTlVXYXRNbENpN0JYZ0cwRVBLcjMwemJ2aXM1RWwyS0lhYTVQbTBvSnhJa3lNR2ZOQQ"
+    },
+    "fullfact_569480e2": {
+      "id": "fullfact_569480e2",
+      "title": "LA wine shop earthquake videos show two different tremors",
+      "category": "News",
+      "source": "fullfact",
+      "time": "2026-12-08T17:58:43",
+      "read": "3 min read",
+      "mode": "compact",
+      "image": "https://fullfact.org/media/images/cedric-letsch-UZVlSjrIJ3o-unsplas.8262b731.fill-1200x630.jpg",
+      "content": "A social\u2011media post claiming that two separate videos of an earthquake hitting the same Los\u202fAngeles wine shop show different tremors has been shared hundreds of times, sparking speculation that something \u201cdodgy\u201d is happening with earthquakes in the United States. The post includes the statement \u201cthere\u2019s something dodgy going on with these earthquakes in America\u201d and urges viewers to question the authenticity of the footage.[1]\n\nThe claim matters because it taps into widespread public concern about seismic activity on the West Coast and the reliability of online content. If the videos were genuine, they could provide valuable information about the nature of the shaking and the shop\u2019s response. If they are fabricated or misrepresented, the post could contribute to misinformation about natural disasters and erode trust in legitimate reporting.[2]\n\nAccording to the post, the two videos were taken from the same location\u2014a wine shop in Los\u202fAngeles\u2014and show what appear to be distinct seismic events. The claim is that the shop experienced two separate tremors in quick succession, each captured in a different clip. The post\u2019s author suggests that the differing footage indicates manipulation or a deliberate attempt to mislead viewers about the frequency or severity of earthquakes in the region.[3] The post has been circulated widely on platforms such as Facebook and Twitter, accumulating hundreds of shares and comments that echo the author\u2019s skepticism about the authenticity of the videos.[4]\n\nThe Los\u202fAngeles area sits on the boundary of the Pacific and North American tectonic plates, making it prone to earthquakes of varying magnitudes. Seismic events are recorded by a network of seismographs maintained by the United States Geological Survey (USGS), which publishes real\u2011time data and official reports. In contrast, user\u2011generated videos often lack context, timestamps, or corroborating evidence, making it difficult to verify their accuracy. The USGS and local emergency management agencies typically issue statements following significant seismic events, but no such official confirmation has been linked to the videos in question.[5]\n\nStakeholders in this situation include the shop\u2019s owners and employees, who may face safety concerns and potential business disruptions; local residents, who rely on accurate information to prepare for earthquakes; and the broader public, who consume and share content that may influence perceptions of seismic risk. If the videos are indeed authentic, they could serve as a case study for emergency response and building resilience. If they are not, the spread of misinformation could undermine public confidence in legitimate scientific data and emergency communications.[6]\n\nThe implications of the post are twofold. First, it highlights the challenge of distinguishing credible seismic footage from potentially misleading content in an era of rapid online sharing. Second, it underscores the importance of cross\u2011checking user\u2011generated videos against official seismic records before drawing conclusions about the nature of an earthquake. Analysts caution that without corroborating evidence, the claim remains speculative and should be treated with skepticism.[7]\n\nWhat to watch next is whether any official agency, such as the USGS or the Los\u202fAngeles County Office of Emergency Services, releases a statement confirming or refuting the occurrence of two distinct tremors at the shop. Additionally, investigators may examine the metadata of the videos to determine their origin and authenticity. Until such verification is available, the claim that \u201cthere\u2019s something dodgy going on with these earthquakes in America\u201d remains an unsubstantiated assertion circulating on social media.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Full Fact",
+          "url": "https://fullfact.org/world/la-wine-shop-two-different-tremors-videos/"
+        }
+      ],
+      "original_url": "https://fullfact.org/world/la-wine-shop-two-different-tremors-videos/",
+      "guid": "https://fullfact.org/world/la-wine-shop-two-different-tremors-videos/"
+    },
+    "csmonitor_96faf64d": {
+      "id": "csmonitor_96faf64d",
+      "title": "For Trump and his circle, apparent conflicts of interest escalate",
+      "category": "World",
+      "source": "csmonitor",
+      "time": "2026-12-08T17:59:20",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://images.csmonitor.com/csm/2026/12/1207_NCONFLICT_lede.jpg?alias=standard_900x600",
+      "content": "Donald Trump and his close associates are at the center of a growing Nvidia scandal that has raised questions about potential conflicts of interest and the involvement of large sums of money. The allegations suggest that the personal finances of Trump\u2019s family and associates could be intertwined with the fortunes of the semiconductor giant.\u202f[1]\n\nThe controversy matters because it touches on the integrity of public office and the financial independence of a former president and his network. If the claims hold, they could influence policy decisions, erode public trust, and prompt legal scrutiny.\u202f[1]\n\nThe scandal revolves around Nvidia, a leading chipmaker whose products power everything from gaming rigs to artificial\u2011intelligence servers. Reports indicate that Trump and his circle may have financial ties to the company that could create a conflict between their public duties and private interests. The precise nature of these ties, the amounts involved, and the mechanisms of the alleged conflicts have not yet been fully disclosed.\u202f[1]\n\nIn general, conflicts of interest arise when a public official\u2019s private financial interests could influence their official actions. The U.S. government has long required disclosure of such interests to prevent undue influence. Nvidia\u2019s prominence in the technology sector makes any potential link to political figures especially noteworthy, given the company\u2019s role in national security and economic competitiveness.\n\nStakeholders include Trump\u2019s family members, his business associates, the broader public, and the technology industry. If the allegations are substantiated, they could affect the financial standing of those tied to Trump, alter the perception of Nvidia\u2019s corporate governance, and prompt regulatory or congressional investigations.\n\nThe implications of the scandal could be far\u2011reaching. Legal challenges might arise if conflicts are proven, potentially leading to fines or restrictions on business dealings. Politically, the situation could influence upcoming elections, policy debates on tech regulation, and discussions about the separation of personal wealth from public service.\n\nObservers should watch for forthcoming investigations, any statements from Nvidia or Trump\u2019s representatives, and potential congressional hearings that could clarify the extent of the alleged conflicts and the financial stakes involved.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Christian Science Monitor",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/1208/trump-nvidia-stock-profit?icid=rss"
+        }
+      ],
+      "original_url": "https://www.csmonitor.com/USA/Politics/2026/1208/trump-nvidia-stock-profit?icid=rss",
+      "guid": "0e2435ea922f1af9c368b256e0e1ff1b"
+    },
+    "snopes_27c39b3d": {
+      "id": "snopes_27c39b3d",
+      "title": "Is image of cat and dog rescued from Ukrainian front line real?",
+      "category": "News",
+      "source": "snopes",
+      "time": "2026-12-08T17:59:35",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2026/12/ukraine_cat_dog_drone_rescue.png",
+      "content": "An image purporting to show a cat and dog rescued from the Ukrainian front line has circulated online, but its authenticity remains unverified.\u202f[1]\n\nThe photo gained attention after Ukrainian soldiers reported rescuing a similar\u2011looking cat and dog in April, prompting widespread sharing and debate over its provenance.\u202f[1]\n\nThe image was shared on social media platforms with captions claiming it was taken by Ukrainian troops during a recent operation. The claim spread rapidly, with users sharing it as evidence of the war\u2019s impact on wildlife.\u202f[1]\n\nDuring armed conflicts, civilians and animals often become unintended casualties. In Ukraine, reports of pets and stray animals being caught in crossfire have emerged since the conflict began. The phenomenon of soldiers rescuing animals has been documented in other wars, though each case is unique.\n\nThe Ukrainian military has occasionally issued statements about humanitarian efforts, including the rescue of animals, but no official press release corroborated the specific incident described in the April report.\n\nUkrainian soldiers who rescued the animals may be motivated by compassion and a desire to preserve life amid war. The animals themselves are the direct beneficiaries, though their long\u2011term fate remains uncertain. The image\u2019s circulation has sparked emotional responses among the public, highlighting the humanization of war.\n\nThe spread of the image underscores the challenges of verifying visual evidence in conflict zones. Without corroborating sources, such photos can be misattributed or taken out of context, potentially influencing public perception.\n\nThe incident also reflects the broader narrative of civilian and animal suffering in Ukraine, which can be used by various actors to shape international sentiment.\n\nVerification efforts by independent fact\u2011checking organizations are ongoing, and the Ukrainian Ministry of Defence has yet to issue a statement confirming the photo\u2019s authenticity. The next steps will likely involve forensic analysis of the image and further reporting from the front line.\n\nThe use of animal imagery in conflict reporting has a long history, often employed to evoke empathy and underscore the human cost of war.\n\nIn the digital age, images can spread rapidly, sometimes outpacing the ability of journalists and authorities to verify their origins. This phenomenon has prompted calls for stricter verification protocols in war reporting.\n\nUntil a reliable source confirms the photo\u2019s authenticity, readers should approach the image with caution, recognizing the potential for misinformation in high\u2011stakes conflict coverage.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Snopes",
+          "url": "https://www.snopes.com/fact-check/cat-dog-rescued-ukrainian-front-line/"
+        }
+      ],
+      "original_url": "https://www.snopes.com/fact-check/cat-dog-rescued-ukrainian-front-line/",
+      "guid": "https://www.snopes.com/fact-check/cat-dog-rescued-ukrainian-front-line/"
+    },
+    "bbc_3757a11c": {
+      "id": "bbc_3757a11c",
+      "title": "Allow scientists to experiment on more advanced embryos, says major report",
+      "category": "Health",
+      "source": "bbc",
+      "time": "2026-12-08T17:59:40",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4edf/live/75710b40-f2d3-11f1-a094-5fdc692f3e33.jpg",
+      "content": "A major report has called for extending the legal limit for human embryo research from the current 14\u2011day mark to 30 days after fertilisation, a change that could open new avenues for studying infertility and early human development.1\n\nThe proposal would give scientists a longer window to observe the earliest stages of embryogenesis, potentially revealing mechanisms that underlie infertility, miscarriage, and congenital disorders.1\n\nThe report, issued by an unnamed body, explicitly recommends raising the permissible research period to 30 days. It cites the need for deeper insight into developmental biology and the potential benefits for patients suffering from infertility.1\n\nThe 14\u2011day rule has long governed human embryo research in many countries. It was adopted in the 1980s as a compromise between scientific progress and ethical concerns, based on the appearance of the primitive streak, a structure that marks the onset of gastrulation.2\n\nAlthough the rule is not a universal law, it is widely respected as a de facto standard. In the United Kingdom, for example, the Human Fertilisation and Embryology Authority enforces a 14\u2011day limit, while other jurisdictions adopt similar guidelines.3\n\nResearchers who work with embryos argue that extending the window would allow them to study later developmental milestones, such as organ formation, that cannot be observed within the 14\u2011day period.1\n\nPatients with infertility could benefit from a better understanding of the early events that lead to successful implantation and pregnancy.1\n\nEthicists and some public groups have expressed concern that allowing research beyond 14 days might blur the moral distinction between an embryo and a developing human being.1\n\nThe report suggests that any regulatory changes would need to be carefully balanced with ethical safeguards, but it does not detail specific mechanisms for oversight.1\n\nPolicymakers will likely weigh the scientific advantages against the moral and societal implications as they consider whether to adopt the recommendation.1\n\nIf the extension is approved, it could accelerate the development of novel diagnostic tools and treatments for infertility, potentially reducing the emotional and financial burden on affected couples.1\n\nThe debate also raises questions about whether a 30\u2011day limit might set a precedent for further extensions, prompting ongoing scrutiny of the ethical framework that governs embryo research.1\n\nThe next steps will involve the report\u2019s presentation to relevant legislative bodies, with deadlines for public consultation and potential regulatory amendments still to be announced.1",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/ck987mpr504do#0"
     }
   },
   "featured": {
-    "hero": "aljazeera_8614de41",
+    "hero": "nasa_f9d70f10",
     "stack": [
-      "cna_74cd12b6",
-      "conversation_32da59f9",
-      "irishtimes_96f116b1"
+      "abcau_2d7fecd1",
+      "fullfact_569480e2",
+      "csmonitor_96faf64d"
     ],
     "latest": [
+      "csmonitor_96faf64d",
+      "fullfact_569480e2",
+      "abcau_2d7fecd1",
+      "aljazeera_8614de41",
       "irishtimes_96f116b1",
-      "conversation_32da59f9",
-      "cna_74cd12b6",
-      "nasa_066b80e5",
-      "googlenews_e5a8ab99",
-      "aljazeera_70a2be17"
+      "conversation_32da59f9"
     ],
     "world": [
+      "abcau_2d7fecd1",
+      "csmonitor_96faf64d",
       "aljazeera_8614de41",
-      "cna_74cd12b6",
-      "irishtimes_96f116b1",
-      "csmonitor_7d82a47c"
+      "cna_74cd12b6"
     ]
   },
   "categoryIndex": {
     "News": [
+      "snopes_27c39b3d",
       "npr_17ada570",
       "cjr_b10d5189",
       "fullfact_80361953",
@@ -16033,10 +16034,11 @@
       "npr_734c8156",
       "fullfact_99590c3b",
       "fullfact_98b6e3ab",
-      "ap_74b27db8",
-      "npr_16ddf3b7"
+      "ap_74b27db8"
     ],
     "World": [
+      "cna_74cd12b6",
+      "aljazeera_70a2be17",
       "csmonitor_7d82a47c",
       "irishtimes_78b33826",
       "japantimes_9fb9d6ec",
@@ -16044,9 +16046,7 @@
       "dw_ea3eb3d1",
       "irishtimes_2559b9ae",
       "cna_12314cb4",
-      "abcau_e24b76f7",
-      "bangkokpost_f35856cf",
-      "dw_b288b98c"
+      "abcau_e24b76f7"
     ],
     "Politics": [
       "bbc_b18748be",
@@ -16073,6 +16073,8 @@
       "googlenews_07d08b8d"
     ],
     "Health": [
+      "bbc_3757a11c",
+      "googlenews_e5a8ab99",
       "googlenews_704b3f9d",
       "bbc_41cdbde5",
       "bbc_b1954ced",
@@ -16080,11 +16082,10 @@
       "googlenews_c985cbf7",
       "bbc_e82c4143",
       "googlenews_40962eda",
-      "googlenews_24b6ab22",
-      "guardian_c269d935",
-      "bbc_0cb1cbb4"
+      "googlenews_24b6ab22"
     ],
     "Science": [
+      "nasa_066b80e5",
       "npr_5c72bb57",
       "nature_fc27ee43",
       "bbc_d6f7817a",
@@ -16093,8 +16094,7 @@
       "bbc_acc9bb4d",
       "npr_fb786c6c",
       "nasa_9b26e63f",
-      "nasa_d916c5af",
-      "npr_edfbc6ff"
+      "nasa_d916c5af"
     ],
     "Business": [
       "marketwatch_4af18c13",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "NASA reveals breathtaking first images from Roman Space Telescope",
+  "breaking": "Australia Post hack exposes data of 5 million Australians - ABC News & Headlines \u2013 Australian Broadc",
   "events": [
     {
       "title": "Israel\u2019s Eisenkot announces \u2018emergency government\u2019 to oust Netanyahu",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "Syngenta to cut global workforce by 2% in response to farming downturn, source s",
+    "NASA\u2019s Mars Rovers Close Out Year of Records, New Science",
+    "Australia Post hack exposes data of 5 million Australians - ABC News & Headlines",
     "NASA reveals breathtaking first images from Roman Space Telescope",
-    "Takaichi defends makeup expenses in political funds report",
-    "A Greener Anatahan"
+    "Syngenta to cut global workforce by 2% in response to farming downturn, source s"
   ]
 }
