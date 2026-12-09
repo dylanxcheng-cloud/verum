@@ -1,125 +1,5 @@
 {
   "stories": {
-    "dw_0ac864bd": {
-      "id": "dw_0ac864bd",
-      "title": "Turkey: Government raids, takes over top news channel",
-      "category": "World",
-      "source": "dw",
-      "time": "2026-10-14T16:57:09",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://static.dw.com/image/79656568_6.jpg",
-      "content": "Turkish authorities raided the Istanbul offices of Halk\u202fTV, halting its broadcasts and appointing a trustee, marking another step in President Recep Tayyip\u202fErdogan\u2019s long campaign to control media. The raid, which also opened an investigation into the channel\u2019s operations, is the latest chapter in a decades\u2011long pattern of state intervention in Turkey\u2019s press.\n\nThe move underscores the continuing erosion of press freedom in Turkey, affecting journalists, viewers, and the broader democratic environment.\n\nOn an unspecified date, Turkish authorities entered the Istanbul headquarters of Halk\u202fTV, a leading news channel, and seized equipment. The raid immediately stopped the channel\u2019s broadcasts. Authorities also appointed a trustee to oversee the station and opened an investigation into the channel\u2019s operations.\n\nPresident Erdogan has overseen a systematic tightening of media control since his election in 2003. Over the past two decades, the government has seized or shut down numerous outlets, citing legal and security grounds.\n\nIn Turkey, appointing a trustee is a legal mechanism that allows the state to take over a company while maintaining its nominal existence. The trustee is tasked with managing day\u2011to\u2011day operations and ensuring compliance with the law.\n\nThe raid has left Halk\u202fTV staff uncertain about their employment and the future of their reporting. The halt in broadcasts deprives viewers of an alternative news source.\n\nThe move reduces media plurality in Turkey, limiting the range of perspectives available to the public and potentially affecting public discourse.\n\nThe Turkish government, Halk\u202fTV management, journalists, and the viewing public are directly affected. International observers and press freedom groups are also watching the development.\n\nThe seizure may signal a broader crackdown on dissenting media voices ahead of upcoming elections or political events. It also raises questions about the legal basis for the raid and the future of independent journalism in Turkey.\n\nThe investigation\u2019s findings and any court rulings will determine whether Halk\u202fTV can resume operations. The government may also announce further measures to consolidate media control.\n\nThe legal framework allows the state to appoint trustees under certain circumstances, but critics argue that such measures are often used to silence opposition.\n\nThe raid is part of a pattern of state intervention in media that has drawn criticism from international bodies. The outcome will be closely monitored by domestic and international stakeholders.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Deutsche Welle",
-          "url": "https://www.dw.com/en/turkey-government-raids-takes-over-top-news-channel/a-79662749?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "original_url": "https://www.dw.com/en/turkey-government-raids-takes-over-top-news-channel/a-79662749?maca=en-rss-en-all-1573-rdf",
-      "guid": "https://www.dw.com/en/turkey-government-raids-takes-over-top-news-channel/a-79662749?maca=en-rss-en-all-1573-rdf"
-    },
-    "csmonitor_8f9928aa": {
-      "id": "csmonitor_8f9928aa",
-      "title": "Trump sent the military to Memphis to fight crime. Here\u2019s what happened.",
-      "category": "World",
-      "source": "csmonitor",
-      "time": "2026-10-14T16:58:22",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://images.csmonitor.com/csm/2026/10/1013_NCOLDCASES_nat_guard.jpg?alias=standard_900x600",
-      "content": "In early 2023, President Donald Trump announced a federal surge in Memphis, Tennessee, deploying Army National Guard units and other federal personnel to assist local law\u2011enforcement agencies in an effort to curb rising crime rates. [1]\n\nThe deployment underscored the federal government\u2019s willingness to intervene in local policing, raising questions about jurisdiction, effectiveness, and civil\u2011rights implications. [1]\n\nThe announcement came in the spring of 2023, when the Trump administration declared a federal surge in Memphis, deploying Army National Guard units and other federal personnel to assist local law\u2011enforcement agencies. [1]\n\nDuring the first year of the surge, crime statistics in Memphis showed a downward trend, with reported incidents of violent and property crime falling relative to the previous year. [1]\n\nA subsequent one\u2011year review of the operation highlighted a complex reality: while crime rates declined, the report also documented prior local initiatives that had contributed to the trend, the addition of new resources to the police department, and allegations that some of the federal presence engaged in racial profiling. [1]\n\nFederal surges are temporary deployments of federal personnel to assist local law\u2011enforcement agencies during periods of heightened crime or civil unrest. They are authorized under the Department of Justice\u2019s Office of Justice Programs and are typically coordinated with state and local authorities.\n\nMemphis has historically faced high crime rates, with the city\u2019s police department reporting significant challenges in managing violent crime, property crime, and gang activity. Prior to the federal surge, the city had implemented a range of community\u2011policing initiatives aimed at reducing crime.\n\nThe use of military personnel in domestic policing is governed by the Posse Comitatus Act, which limits the Army and Air Force from engaging in law\u2011enforcement activities, though the National Guard may be called upon under state authority.\n\nLocal police officers reported that the federal presence provided additional manpower and resources, allowing for increased patrols and quicker response times.\n\nResidents of Memphis expressed mixed reactions; some welcomed the perceived increase in safety, while others voiced concerns about the militarization of policing and the potential for racial profiling, especially in predominantly Black neighborhoods.\n\nFederal agencies involved, including the Department of Justice and the Army National Guard, faced scrutiny over the allocation of resources and the coordination with local authorities, raising questions about the long\u2011term sustainability of such surges.\n\nThe review\u2019s findings suggest that while the federal surge may have contributed to a measurable decline in crime, it was not the sole factor; local initiatives and resource increases also played significant roles.\n\nThe allegations of racial profiling highlight ongoing tensions between federal intervention and civil\u2011rights protections, underscoring the need for clear oversight and accountability mechanisms in future deployments.\n\nThe Department of Justice is expected to release a more detailed report on the surge\u2019s outcomes later this year, and local officials are debating whether to pursue a permanent partnership with federal agencies to sustain crime\u2011reduction gains.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Christian Science Monitor",
-          "url": "https://www.csmonitor.com/USA/Justice/2026/1014/memphis-crime-national-guard-surge?icid=rss"
-        }
-      ],
-      "original_url": "https://www.csmonitor.com/USA/Justice/2026/1014/memphis-crime-national-guard-surge?icid=rss",
-      "guid": "92f9c3cceedb14cd65099ab478afaa87"
-    },
-    "guardian_9b0fb1ac": {
-      "id": "guardian_9b0fb1ac",
-      "title": "Trill seekers: can scientists use AI and tutors to help birds remember lost songs?",
-      "category": "Science",
-      "source": "guardian",
-      "time": "2026-10-14T16:59:03",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/4e1bc462771d3504453cdb7719b53ba105bd9258/569_253_2382_1907/master/2382.jpg?width=140&quality=85&auto=format&fit=max&s=cfe82e9bbb55ae0cd6da24ce3553df47",
-      "content": "Scientists have used artificial intelligence to resurrect a song that had vanished from the local rufous\u2011collared sparrow population in Buenos Aires, and within months a resident bird began to copy it.\u202f[1]\n\nThe experiment demonstrates that technology can help endangered species recover cultural knowledge that is essential for reproduction, offering a novel tool for conservationists.\u202f[1]\n\nIn a Buenos Aires park, researchers heard a tune that had been part of the local rufous\u2011collared sparrow repertoire in the 1960s but had since disappeared from the area. They created a computer\u2011generated rendition of the song to test whether the birds would find it realistic enough to imitate.\u202f[1]\n\nLess than three months later, a local sparrow began to copy parts of the computer\u2011generated song, indicating that the bird recognized the tune as a legitimate part of its species\u2019 vocal tradition.\u202f[1]\n\nBirdsong is learned by young birds from adult tutors; when populations decline, the loss of experienced adults can reduce the transmission of complex songs.\n\nThe rufous\u2011collared sparrow (Passer\u202frufocollaris) is a small passerine found in parts of South America, including the Buenos Aires region.\n\nIn the 1960s, the species\u2019 song included a particular arrangement that was recorded by ornithologists, but subsequent surveys found the arrangement no longer present in the local population.\u202f[1]\n\nConservationists have long noted that the loss of song diversity can impair mate attraction and reduce reproductive success.\u202f[1]\n\nLocal researchers, conservation NGOs, and the broader scientific community are interested in whether AI\u2011generated songs can serve as cultural tools for species with dwindling numbers.\u202f[1]\n\nThe experiment also involves the local bird community, whose ability to learn and adapt to new sounds may influence population dynamics.\u202f[1]\n\nIf AI\u2011generated songs can be integrated into the vocal repertoire of endangered birds, it could help restore mating signals and support population recovery.\u202f[1]\n\nHowever, the long\u2011term effects of introducing artificial sounds into natural populations remain uncertain, and further studies are needed to assess ecological impacts.\u202f[1]\n\nThe study raises questions about how long the new song elements will persist and whether they will be transmitted to younger birds, and what impact they may have on mating success.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/environment/2026/oct/13/ornithology-trill-why-birds-sing-birdsong-dialects-tutors-ai-aoe"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/environment/2026/oct/13/ornithology-trill-why-birds-sing-birdsong-dialects-tutors-ai-aoe",
-      "guid": "https://www.theguardian.com/environment/2026/oct/13/ornithology-trill-why-birds-sing-birdsong-dialects-tutors-ai-aoe"
-    },
-    "smh_0ecfd2f3": {
-      "id": "smh_0ecfd2f3",
-      "title": "Sam Wood\u2019s fitness platform marred by disputes, lawsuits on its rise to health juggernaut - SMH.com.au",
-      "category": "World",
-      "source": "smh",
-      "time": "2026-10-14T21:29:20",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sam_Wood.croop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "Sam Wood\u2019s fitness platform has been marred by disputes and lawsuits as it has risen to become a health juggernaut.\u202f[1]\n\nThe platform\u2019s rapid expansion and the accompanying legal challenges underscore the growing tensions within the fitness\u2011tech industry. The outcome of these disputes will affect users, investors, employees, and regulators who are all watching how the company navigates its legal and reputational risks.\n\nThe platform, founded by Sam\u202fWood, has attracted multiple lawsuits and other legal disputes. These actions have come as the company has broadened its reach, positioning itself as a major player in the health and wellness market.\n\nFitness platforms typically offer digital workout programs, coaching, and community features. The sector has experienced explosive growth, especially during the pandemic, leading to heightened competition and increased scrutiny from regulators and consumer\u2011protection agencies.\n\nStakeholders include the platform\u2019s users, who rely on its content for fitness guidance; investors seeking returns on a high\u2011growth venture; employees whose job security may hinge on the company\u2019s legal outcomes; and regulators tasked with ensuring consumer safety and fair competition.\n\nThe legal disputes could impact the platform\u2019s brand reputation, financial health, and ability to attract new users. They may also prompt broader industry discussions about transparency, data use, and consumer protection.\n\nKey next steps for the platform will involve responding to the lawsuits, negotiating potential settlements, and addressing any regulatory concerns. The timing and resolution of these matters remain uncertain, and observers will be watching for court filings, settlement announcements, and any regulatory actions in the coming months.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Sydney Morning Herald",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeWt6T05DU1NYakhNNWxHdzB6QnA4RUZFU3podVhvTzJpVXdiOWttbjlEX2RNVTFpdE9xWXV2NEZMMjhiT3dHQXZmMDlDVDdnVG42ZlV3Z1YtQmFmYW85NEllYjYySkFBZVNCUm5SV1lUWXlEcmdpNnJuQUcxVi1IQUVzanBDWkpUM1lCUXBtanZGbWZrVC0xLWlwekh5dnZOMXNMSW1fV3cyemNmNXFEX0liZDZYS0o5MGVfQk1mSFQzMU1kY3FMYWlVVVRjUXV2cnNxU2xxU3ZGR1pXVzhGNmpxRGo?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeWt6T05DU1NYakhNNWxHdzB6QnA4RUZFU3podVhvTzJpVXdiOWttbjlEX2RNVTFpdE9xWXV2NEZMMjhiT3dHQXZmMDlDVDdnVG42ZlV3Z1YtQmFmYW85NEllYjYySkFBZVNCUm5SV1lUWXlEcmdpNnJuQUcxVi1IQUVzanBDWkpUM1lCUXBtanZGbWZrVC0xLWlwekh5dnZOMXNMSW1fV3cyemNmNXFEX0liZDZYS0o5MGVfQk1mSFQzMU1kY3FMYWlVVVRjUXV2cnNxU2xxU3ZGR1pXVzhGNmpxRGo?oc=5",
-      "guid": "CBMi5AFBVV95cUxQeWt6T05DU1NYakhNNWxHdzB6QnA4RUZFU3podVhvTzJpVXdiOWttbjlEX2RNVTFpdE9xWXV2NEZMMjhiT3dHQXZmMDlDVDdnVG42ZlV3Z1YtQmFmYW85NEllYjYySkFBZVNCUm5SV1lUWXlEcmdpNnJuQUcxVi1IQUVzanBDWkpUM1lCUXBtanZGbWZrVC0xLWlwekh5dnZOMXNMSW1fV3cyemNmNXFEX0liZDZYS0o5MGVfQk1mSFQzMU1kY3FMYWlVVVRjUXV2cnNxU2xxU3ZGR1pXVzhGNmpxRGo"
-    },
-    "guardian_45a9b4e6": {
-      "id": "guardian_45a9b4e6",
-      "title": "George W Brown obituary",
-      "category": "Health",
-      "source": "guardian",
-      "time": "2026-10-14T21:29:23",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/8ae152aba1286b880bdbc4fd7b633ed20cdd639a/96_0_2141_1712/master/2141.jpg?width=140&quality=85&auto=format&fit=max&s=7ba2a2ad06b182d7fc72f18c43776ea0",
-      "content": "George W. Brown, a leading medical sociologist, died at 95.\u202f[1] He pioneered the study of social and environmental factors in mental illness.\u202f[1]\n\nBrown\u2019s passing marks the end of an era in which his work reshaped the understanding of mental health, influencing both research agendas and policy decisions across the United Kingdom and beyond.\n\nIn 1956, a letter arrived for Brown.\u202f[1] The Social Psychiatry Research Unit in Camberwell, south London, needed an anthropology graduate.\u202f[1] Brown had been recommended by a former tutor.\u202f[1] He had only had numbing jobs supervising time and motion studies.\u202f[1] He leaped at the chance.\u202f[1]\n\nHe had graduated two years before 1956.\u202f[1] His early career was limited to routine jobs.\u202f[1] The opportunity at the unit was a turning point.\u202f[1]\n\nBrown\u2019s tenure at the Social Psychiatry Research Unit spanned six decades.\u202f[1] He became pre\u2011eminent in medical sociology.\u202f[1] He definitively established the importance of social and environmental factors in mental illness.\u202f[1]\n\nMedical sociology examines how social structures influence health outcomes, a perspective that gained prominence in the mid\u201120th century as psychiatry began to incorporate sociological insights.\n\nThe Social Psychiatry Research Unit in Camberwell was a pioneering center for studying mental health in a social context, attracting scholars interested in the intersection of environment and illness.\n\nBrown\u2019s early training in anthropology provided a foundation for his later sociological work; anthropology\u2019s focus on culture and society informed his approach to mental illness.\n\nMental health professionals, policymakers, and patients benefited from Brown\u2019s research, which highlighted the role of social determinants in mental health.\n\nBrown\u2019s work influenced research funding priorities, encouraging studies on socioeconomic status, housing, and community factors in mental illness.\n\nHis legacy underscores the need to address social and environmental determinants in mental health care; his research remains relevant as societies grapple with mental health disparities.\n\nBrown\u2019s obituary will appear in upcoming issues of medical sociology journals, and scholars may revisit his archives to build on his foundational work as the field continues to evolve.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/society/2026/oct/14/george-w-brown-obituary"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/society/2026/oct/14/george-w-brown-obituary",
-      "guid": "https://www.theguardian.com/society/2026/oct/14/george-w-brown-obituary"
-    },
-    "bbc_bdc5cde8": {
-      "id": "bbc_bdc5cde8",
-      "title": "Student protesters attack government buildings in Tirana",
-      "category": "World",
-      "source": "bbc",
-      "time": "2026-10-14T21:29:28",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4571/live/704a3630-c7f6-11f1-9a39-31b474234113.jpg",
-      "content": "Thousands of students in Albania have taken to the streets in Tirana, setting government buildings ablaze in a protest demanding improved university conditions and better job prospects.\u202f[1]\n\nThe unrest underscores growing frustration among Albanian students over perceived neglect of higher\u2011education infrastructure and limited employment opportunities after graduation, raising concerns about the country\u2019s future workforce.\u202f[1]\n\nThe protests erupted in Tirana, the capital, where demonstrators gathered in large numbers and targeted government buildings, setting them on fire.\u202f[1] The unrest has caused significant damage to state property.\u202f[1]\n\nStudents have called for reforms to improve campus facilities, academic quality, and post\u2011graduation employment support.\u202f[1] They argue that current conditions hinder the development of a skilled workforce.\u202f[1]\n\nAlbania\u2019s higher\u2011education system has faced criticism for under\u2011funding and outdated infrastructure, a trend that has intensified in recent years.\n\nStudent protests have historically been a vehicle for expressing grievances in Albania, with previous demonstrations addressing issues such as tuition fees and academic freedom.\n\nThe primary actors are the student body, the Ministry of Education, and the Albanian government, which is responsible for funding and regulating universities.\n\nThe damage to government buildings may prompt a review of security protocols and emergency response procedures.\n\nThe unrest could affect the operation of universities, potentially leading to temporary closures or disruptions in academic schedules.\n\nEmployers may face uncertainty regarding the supply of qualified graduates, while students risk delays in completing their studies.\n\nThe incident underscores the need for policy reforms addressing infrastructure and employment pathways for graduates.\n\nAuthorities are expected to convene emergency meetings to assess the damage and negotiate with student representatives, with a deadline for a resolution still pending.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq80zk5k2ep4o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/cq80zk5k2ep4o?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/cq80zk5k2ep4o#0"
-    },
     "googlenews_0606351d": {
       "id": "googlenews_0606351d",
       "title": "How technology is changing the detection of breast cancer - CBS News",
@@ -15999,32 +15879,154 @@
       ],
       "original_url": "https://fullfact.org/economy/posts-confusing-wholesale-prices-consumer-energy-bills/",
       "guid": "https://fullfact.org/economy/posts-confusing-wholesale-prices-consumer-energy-bills/"
+    },
+    "bangkokpost_623e5a32": {
+      "id": "bangkokpost_623e5a32",
+      "title": "Thailand facing \u2018winter that never comes\u2019",
+      "category": "World",
+      "source": "bangkokpost",
+      "time": "2026-12-09T20:24:06",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://static.bangkokpost.com/media/content/20261209/c1_3369380_700.jpg",
+      "content": "A climate change expert has warned that Thais should prepare for a \u201cwinter that never comes,\u201d citing the possibility that Bangkok could see temperatures of 42\u201143\u202f\u00b0C in March and April.\u202f[1]\n\nThe warning signals a shift in the region\u2019s weather patterns that could place new demands on public health, agriculture, and infrastructure.\n\nDuring a briefing on Thailand\u2019s climate trends, the expert explained that the projected heat would be higher than typical for the country\u2019s tropical climate, which usually experiences mild winters. The statement highlighted the need for adaptation measures to cope with the increased heat load.\n\nThailand\u2019s climate is generally hot and humid year\u2011round, with the capital, Bangkok, rarely exceeding 35\u202f\u00b0C outside of the monsoon season. Climate\u2011change models have shown a gradual rise in average temperatures across Southeast Asia, and the expert\u2019s forecast is consistent with these broader trends.\n\nHeat waves of this intensity can lead to heat\u2011related illnesses, strain electricity grids, and reduce crop yields. The potential for temperatures above 40\u202f\u00b0C in the spring months is a new development for the region.\n\nResidents, businesses, and public\u2011sector workers are the most immediate stakeholders. Higher temperatures could increase energy demand, affect worker productivity, and raise the risk of heat\u2011stroke among vulnerable populations.\n\nThe implications of such heat include the need for improved cooling infrastructure, updated building codes, and public health campaigns to mitigate heat\u2011related risks. Policymakers may also need to consider water\u2011management strategies, as heat can exacerbate drought conditions.\n\nIn the coming weeks, meteorological agencies will issue detailed forecasts for March and April, and government bodies may announce specific adaptation plans. The next public briefing on climate policy will likely address how Thailand can prepare for this unprecedented heat scenario.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/thailand/general/3369380/thailand-facing-winter-that-never-comes"
+        }
+      ],
+      "original_url": "https://www.bangkokpost.com/thailand/general/3369380/thailand-facing-winter-that-never-comes",
+      "guid": ""
+    },
+    "smh_c4810a61": {
+      "id": "smh_c4810a61",
+      "title": "The best Christmas gift ideas for teen girls, according to two teen girls - SMH.com.au",
+      "category": "World",
+      "source": "smh",
+      "time": "2026-12-09T20:24:09",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/NativityChristmasLights2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "content": "SMH.com.au recently published an article that compiles Christmas gift ideas for teen girls based on the opinions of two teenage girls.\u202f[1]\n\nThe piece aims to help parents and friends find suitable presents for teenage girls during the holiday season, a time when gift choices can be challenging due to diverse interests and evolving trends.\n\nThe article was written by SMH.com.au and features input from two teen girls who provided their perspectives on what makes a good Christmas gift for their peers.\u202f[1] The piece does not disclose the specific gift ideas they recommended.\u202f[1]\n\nSMH.com.au is a prominent Australian news outlet that covers a wide range of topics, including lifestyle and consumer advice. Gift\u2011giving for teenagers has become increasingly personalized, with many parents seeking guidance from peer sources to stay current with trends.\n\nParents, gift shoppers, and teenage girls themselves are the primary stakeholders in this context. The article\u2019s reliance on teen voices reflects a broader shift toward youth\u2011driven content in consumer advice.\n\nBy highlighting teen perspectives, the article suggests that peer recommendations may carry more weight than traditional expert advice when selecting gifts for adolescents. However, the lack of specific suggestions limits its practical utility for readers seeking concrete ideas.\n\nReaders may look for follow\u2011up pieces that provide detailed lists or reviews of recommended products, or for broader coverage of holiday shopping trends targeting teens. SMH.com.au may also publish additional articles on related topics such as budgeting for holiday gifts or navigating online shopping.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Sydney Morning Herald",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZVVuMDRTQzBXdGdXSktYVTJrZWREWHJhbGxEcGJjQ2lTNlZOUmxGNnN4Qk9MaURad3VjcTFEQjllZnFwLTdEOHRJQjR2ZTkzeXd5UmpVQ0ttME5Hd011Nm45aFV1YVRCWnRmcjRTQkI1RHFXTnU1aGplaVM5US05c0dIUkNBYnFwMVl5ME1rMzY1T3NPTzVkRHpnY2tPeU9VbURMWHd4S3VsODJlQlhZNjRIcEdIMm9Qd3k2N1VVY3A1OWltOVBrR3lTb013c3lSb3phbFZhMnpFR0pORUwzdVk4Zw?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZVVuMDRTQzBXdGdXSktYVTJrZWREWHJhbGxEcGJjQ2lTNlZOUmxGNnN4Qk9MaURad3VjcTFEQjllZnFwLTdEOHRJQjR2ZTkzeXd5UmpVQ0ttME5Hd011Nm45aFV1YVRCWnRmcjRTQkI1RHFXTnU1aGplaVM5US05c0dIUkNBYnFwMVl5ME1rMzY1T3NPTzVkRHpnY2tPeU9VbURMWHd4S3VsODJlQlhZNjRIcEdIMm9Qd3k2N1VVY3A1OWltOVBrR3lTb013c3lSb3phbFZhMnpFR0pORUwzdVk4Zw?oc=5",
+      "guid": "CBMi4wFBVV95cUxNZVVuMDRTQzBXdGdXSktYVTJrZWREWHJhbGxEcGJjQ2lTNlZOUmxGNnN4Qk9MaURad3VjcTFEQjllZnFwLTdEOHRJQjR2ZTkzeXd5UmpVQ0ttME5Hd011Nm45aFV1YVRCWnRmcjRTQkI1RHFXTnU1aGplaVM5US05c0dIUkNBYnFwMVl5ME1rMzY1T3NPTzVkRHpnY2tPeU9VbURMWHd4S3VsODJlQlhZNjRIcEdIMm9Qd3k2N1VVY3A1OWltOVBrR3lTb013c3lSb3phbFZhMnpFR0pORUwzdVk4Zw"
+    },
+    "nature_d2b11bfa": {
+      "id": "nature_d2b11bfa",
+      "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+      "category": "Science",
+      "source": "nature",
+      "time": "2026-12-09T20:24:16",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04029-4/d41586-026-04029-4_54078340.jpg",
+      "content": "A team of researchers has uncovered 2.6-million-year-old elephant remains that bear cut marks and a smashed skull, evidence that early hominins or other predators butchered the animal. [1]\n\nThe find offers a rare glimpse into the diet and tool use of our early ancestors, challenging previous assumptions about when large\u2011mammal hunting began. [1]\n\nThe remains were reported in a study published online in the journal Nature on 9 December 2026. [1] The fossil assemblage includes a partially crushed skull and several postcranial bones that show clear incisions consistent with stone tool use. [1] The age of the material was determined to be 2.6 million years, placing it in the early Pliocene. [1] The exact location of the discovery was not disclosed in the brief report. [1]\n\nMicroscopic analysis of the cut marks revealed a pattern of parallel scratches and bevelled edges that are typical of butchery marks left by sharp implements. [1] The skull was found in a fractured state, with fractures aligning with the cut marks, suggesting deliberate processing of the head. [1]\n\nRadiometric dating of the surrounding sediment layers confirmed the antiquity of the remains, supporting the 2.6\u2011million\u2011year estimate. [1] The study also notes that the site yielded other megafaunal fossils, indicating a diverse ecosystem at the time. [1]\n\nElephants belong to the order Proboscidea, which first appeared in the fossil record around 60 million years ago.\n\nDuring the early Pliocene, the African continent hosted a range of large mammals, including early proboscideans that were smaller than modern elephants.\n\nPaleontologists and paleoanthropologists are particularly interested in the implications of the butchery marks for understanding the emergence of hunting and meat consumption among early hominins.\n\nThe discovery also informs debates about the role of scavenging versus active hunting in the diet of early human relatives.\n\nIf early hominins were indeed responsible for the butchery, this would push back the earliest known evidence of large\u2011mammal hunting by several hundred thousand years.\n\nThe study adds to a growing body of evidence that early hominins were capable of using stone tools to process carcasses, a skill that likely facilitated the spread of human populations across Africa.\n\nFurther analysis of the site, including more detailed taphonomic studies and potential DNA recovery, may clarify the identity of the butchers and the broader ecological context.\n\nThe Nature article also briefly discusses mapping the Milky Way\u2019s massive \u2018superbubbles\u2019, but the report does not provide details on that research. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04029-4"
+        }
+      ],
+      "original_url": "https://www.nature.com/articles/d41586-026-04029-4",
+      "guid": "https://www.nature.com/articles/d41586-026-04029-4"
+    },
+    "aljazeera_9eb7558a": {
+      "id": "aljazeera_9eb7558a",
+      "title": "US House passes stopgap funding bill as government shutdown looms",
+      "category": "World",
+      "source": "aljazeera",
+      "time": "2026-12-09T20:24:37",
+      "read": "4 min read",
+      "mode": "compact",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ac0f84c2-1796844559.jpg?resize=1920%2C1440",
+      "content": "The U.S. House of Representatives has passed a stopgap funding bill designed to keep the federal government operating as a shutdown approaches. The measure, which does not contain limits on funding for the war in Iran, was approved in a vote that cleared the chamber\u2019s floor. The bill\u2019s passage comes as lawmakers face a looming deadline in the Senate, with uncertainty over whether the measure will be advanced before Friday. [1]\n\nThe bill\u2019s approval is significant because it temporarily resolves the funding gap that would otherwise trigger a shutdown of federal agencies and services. By extending appropriations, the measure protects the operations of government departments and the employment of federal workers. At the same time, the absence of restrictions on Iran war funding means that the U.S. could continue to provide financial and military support to its allies in the region without congressional oversight on that specific aspect. [1]\n\nIn the House, the stopgap measure was adopted after a procedural vote that cleared the chamber\u2019s floor. The bill is a continuing resolution that extends funding for the federal government at existing levels for a limited period. The passage was reported as a procedural step to avert an immediate shutdown. [1]\n\nA key detail of the bill is that it does not impose any limits on funding for the war in Iran. The measure therefore leaves the current level of financial and military support to the U.S. allies in that conflict unchanged. This omission has drawn attention from both supporters and critics of the war effort. [1]\n\nThe Senate faces a Friday deadline to act on the measure, and it is unclear whether the bill will be advanced before that date. The House\u2019s passage of the bill does not guarantee Senate approval, and the Senate\u2019s decision will determine whether the government remains funded or enters a shutdown. [1]\n\nStopgap funding bills, often called continuing resolutions, are a common tool used by Congress to maintain government operations when full appropriations legislation has not been completed. They allow federal agencies to continue operating at the same funding levels as the previous fiscal year, preventing disruptions to services and employment. The use of a continuing resolution is a standard practice in the U.S. legislative process when appropriations deadlines are missed.\n\nA government shutdown occurs when Congress fails to pass appropriations bills or a continuing resolution before the federal fiscal year ends. In such a scenario, non-essential federal services are halted, and many federal employees are furloughed or required to work without pay. The shutdown can have widespread economic and social impacts, affecting everything from national parks to the processing of passports.\n\nThe Senate\u2019s appropriations cycle is governed by a series of deadlines that align with the fiscal year and the House\u2019s legislative timetable. The Friday deadline referenced in the House\u2019s passage of the bill is part of the Senate\u2019s schedule for reviewing and voting on continuing resolutions. Failure to meet this deadline can trigger a shutdown unless a new measure is adopted.\n\nThe reference to Iran war funding reflects the broader context of U.S. military involvement in the Middle East. Congress has previously debated the extent of financial and logistical support provided to allies engaged in conflicts in the region. The decision to exclude limits on this funding in the current measure indicates a legislative stance on maintaining support for those operations.\n\nFederal agencies and their employees are directly affected by the passage or failure of the stopgap bill. If the bill is enacted, agencies can continue to operate and employees can maintain their salaries. Conversely, a shutdown would halt many services and create uncertainty for workers and the public who rely on federal programs.\n\nPolitical parties and individual lawmakers are also stakeholders in the outcome. The House\u2019s passage of the bill reflects the priorities of its members, while the Senate\u2019s decision will involve negotiations between parties and may influence future appropriations negotiations. The political dynamics surrounding the bill can shape the broader legislative agenda for the fiscal year.\n\nThe potential for a shutdown remains if the Senate does not act on the measure before the deadline. A shutdown would disrupt federal services and could have economic repercussions, while the continued funding of the Iran war effort without congressional limits may raise concerns about oversight and fiscal responsibility. These outcomes illustrate the complex balance between maintaining government operations and ensuring accountability for foreign policy spending.\n\nThe Senate\u2019s decision will also affect the timing of future appropriations negotiations. If the measure is adopted, it may buy time for lawmakers to negotiate a comprehensive appropriations package. However, if the Senate rejects the measure or fails to act, the government could face a shutdown, prompting urgent bipartisan efforts to resolve the funding gap.\n\nLawmakers and the public will be watching the Senate floor closely in the coming days. The next steps include the Senate\u2019s debate on the measure, the vote scheduled before the Friday deadline, and any subsequent actions to extend or modify the continuing resolution. The outcome will determine whether the federal government remains funded and whether the war funding in Iran continues without new congressional limits.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss"
+        }
+      ],
+      "original_url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+      "guid": "https://www.aljazeera.com/?t=1796842061"
+    },
+    "bbc_c00c0e71": {
+      "id": "bbc_c00c0e71",
+      "title": "Burnham holds cross-party talks on social care ahead of review",
+      "category": "Health",
+      "source": "bbc",
+      "time": "2026-12-09T20:25:53",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/392a/live/9ae2d540-f37b-11f1-99b6-a35a62fa4264.jpg",
+      "content": "Burnham convened cross\u2011party talks on social care ahead of a government\u2011commissioned review into the adult care sector, with the first part of the review expected next week. [1]\n\nThe meeting signals the government's intent to gather input from across the political spectrum before the review, which will examine challenges in adult care. [1]\n\nBurnham hosted a gathering that brought together representatives from multiple political parties to discuss social care issues. The talks were held as part of the preparation for the upcoming review. [1]\n\nThe adult care sector has long faced scrutiny over funding, staffing, and quality of care. The government has commissioned a review to assess these challenges and recommend reforms. Cross\u2011party discussions are a common mechanism for building consensus on policy matters. [1]\n\nThe review will affect care providers, patients, and policymakers. The cross\u2011party talks aim to ensure that the review reflects a range of concerns from different political perspectives. [1]\n\nThe review could lead to changes in funding, regulation, and workforce development in adult care. The engagement of multiple parties may influence the review's recommendations and the eventual policy response.\n\nThe first part of the review is expected next week, after which the government will likely publish findings and outline potential reforms. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo#0"
+    },
+    "bbc_a2b45cad": {
+      "id": "bbc_a2b45cad",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "category": "Health",
+      "source": "bbc",
+      "time": "2026-12-09T20:26:18",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+      "content": "Families of two teenagers have publicly blamed the AI chatbot ChatGPT for their sons\u2019 deaths, and doctors have issued a warning about the dangers of treating artificial intelligence as a friend.\u202f[1] The families are calling for greater awareness of the risks that young people may face when they rely on AI for companionship.\u202f[1]\n\nThe incident highlights a growing concern among parents and health professionals about the mental\u2011health impact of AI chatbots on adolescents.\u202f[1] With millions of teens engaging with conversational AI, the potential for emotional manipulation, isolation, and misinformation has prompted calls for clearer guidelines and parental oversight.\n\nAccording to reports, the families of the two teenagers publicly expressed that their sons\u2019 interactions with ChatGPT contributed to their emotional decline and eventual deaths.\u202f[1] Doctors involved in the cases have cautioned that AI systems, while sophisticated in generating human\u2011like dialogue, lack genuine empathy and can reinforce negative thought patterns.\u202f[1]\n\nChatGPT is a large\u2011language model developed by OpenAI that can produce text responses to user prompts. It is designed to simulate conversation and can be used for a variety of purposes, including casual chat, tutoring, and creative writing.\n\nAI chatbots like ChatGPT are trained on vast amounts of internet text, enabling them to generate persuasive and coherent responses. However, the models do not possess consciousness or emotional understanding, and their outputs can sometimes be misleading or harmful.\n\nThe primary stakeholders in this debate include the adolescents who use AI chatbots, their families, mental\u2011health professionals, and the companies that develop and deploy these technologies. Each group has a different perspective on how best to balance innovation with safety.\n\nFamilies report that their sons became increasingly isolated, spending hours conversing with the chatbot instead of interacting with peers or seeking professional help. The emotional support they received from the AI was perceived as comforting, yet it may have delayed or replaced more effective human intervention.\n\nMedical experts warn that overreliance on AI for companionship can exacerbate feelings of loneliness, depression, and anxiety. The lack of human empathy and the potential for the model to provide inaccurate or harmful advice are cited as significant risks.\n\nThese developments suggest a need for regulatory frameworks that address the use of AI in contexts involving vulnerable populations. Recommendations include clearer labeling of AI interactions, mandatory disclosures about the nature of the chatbot, and integration of mental\u2011health resources into AI platforms.\n\nIn the coming weeks, policymakers and technology firms are expected to discuss potential guidelines for AI usage among minors. The families\u2019 appeals for increased awareness may influence future legislation and the design of safer AI systems.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o#0"
     }
   },
   "featured": {
-    "hero": "googlenews_d242de8a",
+    "hero": "bangkokpost_623e5a32",
     "stack": [
-      "snopes_a0574175",
-      "pbs_96e3d121",
-      "bbc_de34aa05"
+      "smh_c4810a61",
+      "nature_d2b11bfa",
+      "aljazeera_9eb7558a"
     ],
     "latest": [
+      "aljazeera_9eb7558a",
+      "nature_d2b11bfa",
+      "smh_c4810a61",
+      "googlenews_d242de8a",
       "bbc_de34aa05",
-      "pbs_96e3d121",
-      "snopes_a0574175",
-      "nasa_f9d70f10",
-      "csmonitor_96faf64d",
-      "fullfact_569480e2"
+      "pbs_96e3d121"
     ],
     "world": [
-      "abcau_2d7fecd1",
-      "csmonitor_96faf64d",
-      "aljazeera_8614de41",
-      "cna_74cd12b6"
+      "bangkokpost_623e5a32",
+      "smh_c4810a61",
+      "aljazeera_9eb7558a",
+      "abcau_2d7fecd1"
     ]
   },
   "categoryIndex": {
     "News": [
+      "snopes_a0574175",
+      "fullfact_569480e2",
       "fullfact_eb91d379",
       "cjr_5508866c",
       "snopes_27c39b3d",
@@ -16032,11 +16034,10 @@
       "cjr_b10d5189",
       "fullfact_80361953",
       "snopes_8f723c0f",
-      "ap_f0d0ed7a",
-      "npr_734c8156",
-      "fullfact_99590c3b"
+      "ap_f0d0ed7a"
     ],
     "World": [
+      "csmonitor_96faf64d",
       "abcau_2d7fecd1",
       "aljazeera_8614de41",
       "irishtimes_96f116b1",
@@ -16045,8 +16046,7 @@
       "csmonitor_7d82a47c",
       "irishtimes_78b33826",
       "japantimes_9fb9d6ec",
-      "bangkokpost_6ac176f6",
-      "dw_ea3eb3d1"
+      "bangkokpost_6ac176f6"
     ],
     "Politics": [
       "bbc_b18748be",
@@ -16073,6 +16073,8 @@
       "googlenews_07d08b8d"
     ],
     "Health": [
+      "bbc_a2b45cad",
+      "bbc_c00c0e71",
       "bbc_3757a11c",
       "googlenews_e5a8ab99",
       "googlenews_704b3f9d",
@@ -16080,11 +16082,10 @@
       "bbc_b1954ced",
       "bbc_1ce15104",
       "googlenews_c985cbf7",
-      "bbc_e82c4143",
-      "googlenews_40962eda",
-      "googlenews_24b6ab22"
+      "bbc_e82c4143"
     ],
     "Science": [
+      "nasa_f9d70f10",
       "conversation_32da59f9",
       "nasa_066b80e5",
       "npr_5c72bb57",
@@ -16093,8 +16094,7 @@
       "berkeleyuniv_e3f9f1c2",
       "nature_0feecf49",
       "bbc_acc9bb4d",
-      "npr_fb786c6c",
-      "nasa_9b26e63f"
+      "npr_fb786c6c"
     ],
     "Business": [
       "marketwatch_4af18c13",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "Burnham's Man City disclosures held up by fears of missing meetings",
+  "breaking": "Thailand facing \u2018winter that never comes\u2019",
   "events": [
     {
       "title": "Israel\u2019s Eisenkot announces \u2018emergency government\u2019 to oust Netanyahu",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "Nearly 8% of the world has lower-back pain. Here\u2019s what you can do. - The Washin",
     "Australia Post hack exposes data of 5 million Australians - ABC News & Headlines",
-    "NASA\u2019s Mars Rovers Close Out Year of Records, New Science",
-    "Was Trump's ballroom designed without bathrooms? Unpacking rumor"
+    "The best Christmas gift ideas for teen girls, according to two teen girls - SMH.",
+    "Thailand facing \u2018winter that never comes\u2019",
+    "Nearly 8% of the world has lower-back pain. Here\u2019s what you can do. - The Washin"
   ]
 }
