@@ -1,125 +1,5 @@
 {
   "stories": {
-    "googlenews_0606351d": {
-      "id": "googlenews_0606351d",
-      "title": "How technology is changing the detection of breast cancer - CBS News",
-      "category": "Health",
-      "source": "googlenews",
-      "time": "2026-10-14T21:29:51",
-      "read": "3 min read",
-      "mode": "long",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/CBS_News_2020_%28Stacked_II%29.svg/1280px-CBS_News_2020_%28Stacked_II%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "content": "AI tools that predict breast\u2011cancer risk are moving from research laboratories into consumer\u2011facing platforms, with several hospitals and a startup already deploying them. [1]\n\nThis shift could change how women assess their risk and decide when to undergo screening, potentially improving early detection but also raising questions about accuracy, equity, and oversight. [1]\n\nCBS News reports that AI\u2011driven risk calculators are now available directly to consumers, allowing individuals to input personal and family health data to receive a personalized risk score. [1] The same source notes that Northwestern Medicine has integrated AI into its screening workflow, using algorithms to analyze imaging and clinical data to flag high\u2011risk patients. [1] A startup, highlighted in the coverage, is offering its AI platform directly to patients, bypassing traditional clinical intermediaries. [1] Additionally, a case at Mount\u202fSinai illustrates how AI\u2011enhanced screening helped a patient identify a suspicious lesion early, prompting timely intervention. [1]\n\nBreast cancer remains the most common cancer among women worldwide, and early detection through mammography and other imaging techniques is a cornerstone of treatment success. [1] Traditional risk assessment relies on factors such as age, genetics, and family history, but these methods can miss subtle patterns in imaging data. [1] AI, particularly deep learning models trained on large imaging datasets, can detect microcalcifications and tissue density changes that may precede visible tumors. [1] The integration of AI into screening protocols has been explored in academic studies, but widespread clinical adoption has been slow due to regulatory, reimbursement, and trust barriers. [1]\n\nThe consumer\u2011facing AI tools represent a new model in which individuals can access risk assessments without a clinician's direct involvement. [1] This approach aligns with broader trends in digital health, where patients increasingly use mobile apps and online platforms to manage health information. [1] However, the accuracy of these tools depends on the quality of the underlying data and the algorithms' validation in diverse populations. [1]\n\nNorthwestern Medicine's deployment of AI in its screening program illustrates how health systems can incorporate advanced analytics into routine care. [1] By combining imaging results with electronic health record data, the system can prioritize patients for further testing or referral. [1] The initiative reportedly aims to reduce missed cancers and streamline workflow, though the source does not specify performance metrics. [1]\n\nThe startup's direct\u2011to\u2011patient model raises questions about regulatory oversight. [1] In the United States, medical device software that influences clinical decisions must meet FDA clearance or approval, but the pathway for consumer\u2011facing risk calculators is still evolving. [1] The coverage notes that the startup has engaged with regulators, but the timeline for formal approval remains unclear. [1]\n\nStakeholders include patients, clinicians, health systems, insurers, and regulators. [1] Patients may benefit from earlier detection but could also experience anxiety or unnecessary procedures if risk scores are overestimated. [1] Clinicians face the challenge of integrating AI outputs into decision\u2011making while maintaining patient trust. [1] Insurers may consider coverage for AI\u2011based screening, but reimbursement policies are not yet standardized. [1] Regulators must balance innovation with safety, particularly as AI tools become more autonomous. [1]\n\nThe Mount\u202fSinai case underscores the potential clinical impact of AI\u2011enhanced screening. [1] The patient, whose details are not disclosed, reportedly received a higher risk score that prompted additional imaging, leading to the detection of a lesion that might have been missed otherwise. [1] While the source does not provide outcome data, the anecdote suggests that AI can influence patient management in real\u2011world settings. [1]\n\nIf AI risk calculators prove reliable, they could democratize access to personalized screening recommendations, especially in underserved areas lacking specialist radiologists. [1] Conversely, widespread use without robust validation could contribute to overdiagnosis and overtreatment, inflating healthcare costs and causing patient harm. [1] Data privacy concerns also arise, as these tools",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VeWs4UGhZLXA2MWJJQm5VNWlpUzdTMEN1cjhKWmdmeG83V2hfblNzX2NRc2ozQ0dqMThFUGdPNGdtU1doQWhmaC14Z0FRcE40NGgxX09jU3ptclNrdzBkR0ZOTDhXb0JCT2p3T3BIdVlVa0Zob3c?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VeWs4UGhZLXA2MWJJQm5VNWlpUzdTMEN1cjhKWmdmeG83V2hfblNzX2NRc2ozQ0dqMThFUGdPNGdtU1doQWhmaC14Z0FRcE40NGgxX09jU3ptclNrdzBkR0ZOTDhXb0JCT2p3T3BIdVlVa0Zob3c?oc=5",
-      "guid": "CBMidkFVX3lxTE5VeWs4UGhZLXA2MWJJQm5VNWlpUzdTMEN1cjhKWmdmeG83V2hfblNzX2NRc2ozQ0dqMThFUGdPNGdtU1doQWhmaC14Z0FRcE40NGgxX09jU3ptclNrdzBkR0ZOTDhXb0JCT2p3T3BIdVlVa0Zob3c"
-    },
-    "googlenews_5f86b8d8": {
-      "id": "googlenews_5f86b8d8",
-      "title": "These common infections can cause cancer. Here\u2019s what can lower your risk. - The Washington Post",
-      "category": "Health",
-      "source": "googlenews",
-      "time": "2026-10-14T21:30:23",
-      "read": "4 min read",
-      "mode": "long",
-      "image": "https://upload.wikimedia.org/wikipedia/en/5/57/The-Washington-Post-10-June-2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "A new study has found that common infections account for 12\u202f% of all newly diagnosed cancer cases, a proportion that rivals the impact of smoking and obesity on cancer risk.\u202f[1] The finding, reported in a Washington Post article, highlights the role of infectious agents in the global cancer burden and points to prevention and screening as key strategies to reduce this share.\u202f[1]\n\nThe revelation matters because it quantifies the contribution of infections to cancer incidence, a figure that has been debated for decades.\u202f[1] With millions of people worldwide infected by bacteria, viruses, and parasites that can trigger malignant transformation, the 12\u202f% figure underscores the potential public\u2011health gains that could be achieved by targeting these pathogens.\u202f[1]\n\nThe Washington Post piece summarizes a recent epidemiological analysis that identified several infections linked to cancer.\u202f[1] While the study does not list every pathogen, it notes that the infections in question are common worldwide and that their cumulative effect accounts for a sizable fraction of new cancers.\u202f[1] The article also points out that many of these infections are preventable or treatable, offering a window for intervention.\u202f[1]\n\nA central focus of the article is Helicobacter pylori, a bacterium that colonizes the stomach lining and is a well\u2011known risk factor for gastric cancer.\u202f[1] The piece describes how routine testing for H. pylori can serve as an opportunity to identify and eradicate the infection before it leads to precancerous changes.\u202f[1] By treating H. pylori early, clinicians can reduce the likelihood of progression to stomach cancer, a strategy that has been endorsed by several health authorities.\u202f[1]\n\nIn addition to H. pylori, the Washington Post article outlines general measures that can lower infection\u2011related cancer risk.\u202f[1] These include vaccination against oncogenic viruses, improved hygiene practices to reduce bacterial and parasitic infections, and screening programs to detect and treat infections before they cause cellular damage.\u202f[1] The article emphasizes that these interventions are already available but underutilized in many settings.\u202f[1]\n\nInfections can drive cancer through chronic inflammation, DNA damage, and immune evasion.\u202f[1] Persistent bacterial or viral infections can create a microenvironment that promotes genetic mutations and cellular proliferation, setting the stage for malignant transformation.\u202f[1] Over time, the cumulative effect of these processes can lead to the development of cancers in organs such as the stomach, liver, cervix, and others.\u202f[1]\n\nHelicobacter pylori\u2019s mechanism of carcinogenesis involves the secretion of virulence factors that disrupt gastric epithelial cells and trigger inflammatory pathways.\u202f[1] The bacterium\u2019s ability to evade the host immune system allows it to persist for decades, during which time it can induce atrophic gastritis, intestinal metaplasia, and eventually dysplasia.\u202f[1] Eradication therapy, typically a combination of antibiotics and acid suppression, has been shown to reverse precancerous lesions in many patients.\u202f[1]\n\nOther infections implicated in cancer include human papillomavirus (HPV), hepatitis B and C viruses, and certain parasites such as Schistosoma species.\u202f[1] HPV is the primary cause of cervical cancer and also contributes to cancers of the oropharynx and anus.\u202f[1] Chronic hepatitis infections lead to liver cirrhosis and hepatocellular carcinoma, while schistosomiasis can cause bladder and colorectal cancers in endemic regions.\u202f[1] These pathogens illustrate the diverse ways infections can influence carcinogenesis.\u202f[1]\n\nPatients carrying these infections face an elevated risk of developing cancer, especially if they lack access to screening or treatment.\u202f[1] For example, individuals with untreated H. pylori infection may develop gastric cancer over a span of 20\u201330\u202fyears, while those with persistent hepatitis B infection can experience liver cancer decades after initial infection.\u202f[1] Awareness of infection status and timely intervention can therefore alter disease trajectories.\u202f[1]\n\nHealthcare providers play a pivotal role in identifying and managing infection\u2011related cancer risk.\u202f[1] Clinicians can incorporate routine screening for high\u2011risk infections into standard care, especially for populations with known exposure or endemic disease prevalence.\u202f[1] By offering vaccinations, such as the HPV vaccine, and recommending eradication therapy for H. pylori, providers can directly reduce the incidence of infection\u2011driven cancers.\u202f[1]\n\nPolicymakers and public\u2011health officials must translate these findings into actionable policies.\u202f[1] Investment in vaccination programs, public education on hygiene, and the expansion of screening services can yield significant reductions in cancer incidence.\u202f[1] Moreover, integrating infection control into national cancer prevention strategies can help allocate resources more efficiently and target high\u2011burden areas.\u202f[1]\n\nThe implications of the study suggest that a substantial portion of cancers could be prevented through infection control measures.\u202f[1] If widespread screening and treatment of H. pylori were implemented, the incidence of gastric cancer could decline markedly, as could the burden of other infection\u2011associated cancers.\u202f[1] Similarly, scaling up HPV vaccination has already shown promise in reducing cervical cancer rates in several countries.\u202f[1]\n\nLooking ahead, several concrete steps are on the horizon.\u202f[1] Health authorities are expected to review and potentially update guidelines for H. pylori testing, especially in regions with high gastric cancer rates.\u202f[1] Efforts to expand HPV vaccination coverage to older age groups and to improve access in low\u2011income settings are likely to continue.\u202f[1] Ongoing research into novel vaccines and therapeutics for other oncogenic infections, such as hepatitis B and C, will also shape future prevention strategies.\u202f[1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVS1uWEVvQS0tQkU5dG43X2JNV2szU3E5LVBpV1IzRTdfNVI1N2VKdklwYXBEX0RkdUxyZlBqU2JpbTN1alZLQkhTYlB6cEZOZTZ6XzNybktldjNqTmlYeW9uaUFUWk1XMkRhOTR5UncyenFDcmZ5OS1Dd2FCTnZpZVdUWEdwYXpWckZlTnF3STMwWkJnanR6Rm82OHJOem15NDcybl94dlhLbmZPdngtSXZiZVpQX2c?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVS1uWEVvQS0tQkU5dG43X2JNV2szU3E5LVBpV1IzRTdfNVI1N2VKdklwYXBEX0RkdUxyZlBqU2JpbTN1alZLQkhTYlB6cEZOZTZ6XzNybktldjNqTmlYeW9uaUFUWk1XMkRhOTR5UncyenFDcmZ5OS1Dd2FCTnZpZVdUWEdwYXpWckZlTnF3STMwWkJnanR6Rm82OHJOem15NDcybl94dlhLbmZPdngtSXZiZVpQX2c?oc=5",
-      "guid": "CBMitwFBVV95cUxPVS1uWEVvQS0tQkU5dG43X2JNV2szU3E5LVBpV1IzRTdfNVI1N2VKdklwYXBEX0RkdUxyZlBqU2JpbTN1alZLQkhTYlB6cEZOZTZ6XzNybktldjNqTmlYeW9uaUFUWk1XMkRhOTR5UncyenFDcmZ5OS1Dd2FCTnZpZVdUWEdwYXpWckZlTnF3STMwWkJnanR6Rm82OHJOem15NDcybl94dlhLbmZPdngtSXZiZVpQX2c"
-    },
-    "reuters_96e4e09c": {
-      "id": "reuters_96e4e09c",
-      "title": "Failure to activate Hormuz fertilizer plan could trigger food crisis, UN official says - Reuters",
-      "category": "World",
-      "source": "reuters",
-      "time": "2026-10-14T21:30:55",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Failure_is_not_a_crime._Sign_on_Leh-Nubra_road.2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "A United Nations official warned that a failure to activate a planned fertilizer initiative in the Hormuz region could spark a food crisis. The statement, made in a brief briefing, highlighted the potential ripple effects on global food security if the plan is not implemented. [1]\n\nThe warning underscores the fragile link between maritime logistics and agricultural productivity. Fertilizer supplies are a cornerstone of modern farming, and any disruption in their flow can translate into lower crop yields, higher prices, and increased hunger in vulnerable populations.\n\nAccording to the report, the UN official did not disclose the name of the plan or the specific measures it would entail. The briefing also did not identify the official\u2019s title or the exact date of the statement, leaving the details of the initiative largely unspecified.\n\nThe Hormuz Strait, situated between Oman and Iran, is one of the world\u2019s busiest maritime chokepoints. It handles a significant portion of the global trade in oil, petrochemicals, and related products, including nitrogen\u2011based fertilizers that are essential for modern agriculture.\n\nNitrogen fertilizers account for a large share of the inputs that farmers use to boost crop yields. When shipments are delayed or rerouted, the resulting shortages can force farmers to reduce planting or switch to less productive crops, thereby lowering overall food production.\n\nThe United Nations has a long history of monitoring food security risks. Agencies such as the Food and Agriculture Organization routinely issue alerts when supply chain disruptions threaten to undermine food availability, especially in regions that rely heavily on imports.\n\nFarmers in developing countries, importers in food\u2011dependent economies, and governments that manage national food reserves are among the stakeholders most directly affected by any interruption in fertilizer supplies. Shipping companies and port authorities also play a role in ensuring the smooth transit of these goods.\n\nIf the Hormuz plan is not activated, the immediate impact could be a surge in fertilizer prices, which would cascade into higher food costs. Over the longer term, reduced crop output could exacerbate food shortages, particularly in areas already facing climatic or economic challenges.\n\nGeopolitical tensions in the Gulf, including sanctions and security concerns, complicate the logistics of moving large volumes of fertilizer through the Strait. These factors create competing interests that can delay or derail coordinated shipping initiatives.\n\nThe UN\u2019s caution suggests that without a clear, actionable plan, the region\u2019s reliance on the Hormuz corridor could become a bottleneck for global food supply. Alternative routes or stockpiling strategies may be necessary to mitigate the risk of a broader food crisis.\n\nObservers will likely focus on upcoming United Nations meetings and maritime advisories to gauge whether the Hormuz fertilizer plan is set in motion. The timeline for any activation, as well as the specific measures to be taken, remain key questions for policymakers and industry stakeholders alike.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb0hPc25RSlU2WFFVb2pGd01CVzlCeTQ1a2xpb2dVS3h6OGtGX1dSb3FPTlptLTIyZklOd3JBR2RZRjMyT193eUgwVVV2UkNKd3hnTTVGVjVFUVZHY3hRVmo1REN2ZTVGRENKa3NPUG82d3ZCcGlaTllUT0ZYNDQ2N19TdW9ybGNVaDJiZDNldDJ2VGdBQ09MQXRtYVpsOUxNdnFKUm5ndWtWMnpQV1gwRmhLc3lESlYzQTNLY3NSQl9NMFRzbkZjbC0zMA?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb0hPc25RSlU2WFFVb2pGd01CVzlCeTQ1a2xpb2dVS3h6OGtGX1dSb3FPTlptLTIyZklOd3JBR2RZRjMyT193eUgwVVV2UkNKd3hnTTVGVjVFUVZHY3hRVmo1REN2ZTVGRENKa3NPUG82d3ZCcGlaTllUT0ZYNDQ2N19TdW9ybGNVaDJiZDNldDJ2VGdBQ09MQXRtYVpsOUxNdnFKUm5ndWtWMnpQV1gwRmhLc3lESlYzQTNLY3NSQl9NMFRzbkZjbC0zMA?oc=5",
-      "guid": "CBMiywFBVV95cUxQb0hPc25RSlU2WFFVb2pGd01CVzlCeTQ1a2xpb2dVS3h6OGtGX1dSb3FPTlptLTIyZklOd3JBR2RZRjMyT193eUgwVVV2UkNKd3hnTTVGVjVFUVZHY3hRVmo1REN2ZTVGRENKa3NPUG82d3ZCcGlaTllUT0ZYNDQ2N19TdW9ybGNVaDJiZDNldDJ2VGdBQ09MQXRtYVpsOUxNdnFKUm5ndWtWMnpQV1gwRmhLc3lESlYzQTNLY3NSQl9NMFRzbkZjbC0zMA"
-    },
-    "npr_66382031": {
-      "id": "npr_66382031",
-      "title": "Aboard an icebreaker, a writer got a closer look at the Arctic's 'Sea Change'",
-      "category": "News",
-      "source": "npr",
-      "time": "2026-10-15T04:08:00",
-      "read": "3 min read",
-      "mode": "compact",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1536x864+0+592/resize/1400/quality/85/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F91%2F64%2F667fda7e425eba94a43332b55381%2Fimg-2932.JPEG",
-      "content": "Polar ice melt is opening new shipping lanes in the Arctic, turning the region into a fresh arena for superpower rivalry. The change, described by writer Rana\u202fForoohar aboard an icebreaker, signals a shift in global trade routes and strategic interests that could reshape international relations.\u202f[1]\n\nThe stakes are high for governments, businesses, and the environment. New maritime corridors promise faster, cheaper routes between Asia and Europe, but they also invite competition over resource rights, military positioning, and environmental protection. The Arctic\u2019s transformation is therefore a matter of both economic opportunity and geopolitical tension.\u202f[1]\n\nForoohar\u2019s account began on a vessel cutting through the thinning ice of the Arctic Ocean. While the icebreaker\u2019s name and exact itinerary are not specified, the writer\u2019s presence on the ship allowed her to witness firsthand the opening of passages that were once impassable.\u202f[1]\n\nShe notes that the retreat of sea ice is revealing routes such as the Northwest Passage and the Northern Sea Route, which were historically closed to commercial shipping. The icebreaker\u2019s journey provided a tangible illustration of how these corridors are becoming navigable for large vessels.\u202f[1]\n\nThe Arctic Ocean covers roughly 14 million square kilometers and has been dominated by sea ice for millennia. Historically, the region\u2019s harsh conditions and ice cover limited maritime traffic, confining most shipping to the Atlantic and Pacific routes. The ice has also served as a natural barrier, reducing the strategic importance of the area until recent climate changes.\n\nIce melt is driven by rising global temperatures, which have accelerated in the last few decades. As the ice recedes, previously frozen seabeds become accessible, allowing ships to traverse the Arctic\u2019s northernmost routes. These passages can cut travel time between Asia and Europe by up to 40 percent compared with traditional routes around the Cape of Good Hope or the Suez Canal.\n\nThe Arctic is home to several sovereign states\u2014Russia, Canada, the United States, Norway, and Denmark (via Greenland)\u2014each with territorial claims and interests in the region\u2019s resources. In addition, China has expressed growing interest in Arctic shipping and resource extraction, while commercial shipping companies eye the potential for reduced transit times.\n\nThe emergence of new shipping lanes has prompted a surge in military activity. Russia has expanded its naval presence, deploying icebreakers and patrol vessels to assert sovereignty over the Northern Sea Route. The United States and Canada have increased their patrols to protect their maritime interests, while China has begun to test its own icebreaking capabilities.\n\nEnvironmental concerns accompany the economic and strategic benefits. The Arctic\u2019s fragile ecosystems are vulnerable to oil spills, increased shipping traffic, and the loss of habitat for species such as polar bears and walruses. The region\u2019s permafrost also stores vast amounts of carbon, and its thawing could release greenhouse gases, further accelerating climate change.\n\nEconomically, the Arctic holds significant untapped resources. Estimates suggest that the region contains 13 percent of the world\u2019s undiscovered oil and 30 percent of its undiscovered natural gas. In addition, the area is rich in minerals like nickel, copper, and rare earth elements, which are critical for technology manufacturing. The opening of shipping lanes could also boost tourism and scientific research.\n\nThe implications of these developments are complex. While new routes could foster economic growth and reduce shipping costs, they also raise questions about sovereignty, environmental stewardship, and the enforcement of international law. The Arctic Council, an intergovernmental forum, has been working to establish guidelines for shipping and resource exploitation, but enforcement remains a challenge.\n\nLooking ahead, the next Arctic shipping season will test the viability of these new routes. Policy makers will need to balance commercial interests with environmental protection and national security. Upcoming meetings of the Arctic Council and international maritime organizations will likely address regulatory frameworks, while the United Nations Convention on the Law of the Sea may be invoked to resolve disputes over territorial claims.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "NPR",
-          "url": "https://www.npr.org/2026/10/14/nx-s1-6001592/arctic-sea-change-rana-foroohar"
-        }
-      ],
-      "original_url": "https://www.npr.org/2026/10/14/nx-s1-6001592/arctic-sea-change-rana-foroohar",
-      "guid": "https://www.npr.org/2026/10/14/nx-s1-6001592/arctic-sea-change-rana-foroohar"
-    },
-    "dw_d5e6b046": {
-      "id": "dw_d5e6b046",
-      "title": "Brazil to shorten workweek in win for Lula ahead of runoff",
-      "category": "World",
-      "source": "dw",
-      "time": "2026-10-15T04:08:05",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://static.dw.com/image/79645001_6.jpg",
-      "content": "Brazil\u2019s Senate has approved a bill that will cut the country\u2019s standard workweek from 44 to 40 hours. [1]\n\nThe decision arrives just weeks before Brazil\u2019s presidential runoff on October 25 and could give incumbent President Luiz Inacio Lula da Silva an advantage over his main rival, Flavio Bolsonaro. [1]\n\nThe Senate\u2019s vote cleared the final hurdle for the legislation, which reduces the legal workweek from 44 to 40 hours. [1]\n\nHistorically, Brazil\u2019s labor laws have set the standard workweek at 44 hours, a figure that has been in place for decades. The new law would lower that limit to 40 hours. [1]\n\nThe Senate is the upper house of Brazil\u2019s National Congress, and a bill must receive its approval before it can become law. [ ]\n\nWorkers stand to benefit from a shorter workweek, which could improve their work\u2011life balance. [ ]\n\nBusinesses may face higher labor costs as a result of the reduced hours, and the change could affect productivity and scheduling. [ ]\n\nLula is the incumbent president, while Bolsonaro is the main challenger in the upcoming election. The Senate\u2019s decision may be viewed as a political move that could influence voter sentiment. [1]\n\nVoters who prioritize labor reforms may view the change favorably, whereas opponents may argue that it burdens businesses. [ ]\n\nThe reduction could influence economic indicators such as labor productivity and may also affect consumer spending patterns. [ ]\n\nImplementation will require adjustments in payroll systems, and the law will likely take effect after the Senate\u2019s approval. [ ]\n\nThe next key event is the runoff election on October 25, and observers will watch how the policy shapes campaign rhetoric. [1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Deutsche Welle",
-          "url": "https://www.dw.com/en/brazil-to-shorten-workweek-in-win-for-lula-ahead-of-runoff/a-79664991?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "original_url": "https://www.dw.com/en/brazil-to-shorten-workweek-in-win-for-lula-ahead-of-runoff/a-79664991?maca=en-rss-en-all-1573-rdf",
-      "guid": "https://www.dw.com/en/brazil-to-shorten-workweek-in-win-for-lula-ahead-of-runoff/a-79664991?maca=en-rss-en-all-1573-rdf"
-    },
-    "dw_ed7c4b29": {
-      "id": "dw_ed7c4b29",
-      "title": "North Korea says it tested cruise missiles to be launched from sub",
-      "category": "World",
-      "source": "dw",
-      "time": "2026-10-15T04:08:45",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://static.dw.com/image/79664856_6.jpg",
-      "content": "North Korea has reportedly tested cruise missiles designed for submarine launch, according to state media.\u202f[1]\n\nThe test is part of a series of recent weapons launches that signal a potential shift in the country\u2019s military posture, raising concerns among regional partners and the international community.\n\nState media reported that the military test\u2011fired cruise missiles designed to be launched from submarines.\u202f[1]\n\nThe test took place in a location not specified by the report, and it was part of a broader pattern of weapons launches that have increased in frequency over the past weeks.\u202f[1]\n\nNorth Korea has a long history of developing and testing ballistic and cruise missiles as part of its strategy to deter perceived external threats.\n\nSubmarine\u2011launched cruise missiles represent a new dimension in the country\u2019s arsenal, potentially allowing it to strike targets from a concealed platform beneath the sea.\n\nSouth Korea, Japan, and the United States are likely to view the test as a sign of expanding North Korea\u2019s deterrent capabilities.\n\nChina, which shares a border with North Korea, may monitor the developments closely, balancing its diplomatic engagement with concerns over regional stability.\n\nThe test could complicate regional security dynamics by adding another layer of uncertainty to the already tense situation on the Korean Peninsula.\n\nIt may prompt neighboring countries to reassess their defense postures and could influence future diplomatic negotiations on denuclearization.\n\nObservers will look for further missile tests, potential diplomatic responses from the United Nations, and any adjustments to existing sanctions or security agreements.\n\nUntil additional details emerge, the international community will continue to monitor North Korea\u2019s missile activities for signs of escalation or restraint.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Deutsche Welle",
-          "url": "https://www.dw.com/en/north-korea-says-it-tested-cruise-missiles-to-be-launched-from-sub/a-79664436?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "original_url": "https://www.dw.com/en/north-korea-says-it-tested-cruise-missiles-to-be-launched-from-sub/a-79664436?maca=en-rss-en-all-1573-rdf",
-      "guid": "https://www.dw.com/en/north-korea-says-it-tested-cruise-missiles-to-be-launched-from-sub/a-79664436?maca=en-rss-en-all-1573-rdf"
-    },
     "guardian_2799820e": {
       "id": "guardian_2799820e",
       "title": "Stop making sense: focus on sounds to help learn a language, study suggests",
@@ -15999,32 +15879,154 @@
       ],
       "original_url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
       "guid": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o#0"
+    },
+    "npr_87ed7cf3": {
+      "id": "npr_87ed7cf3",
+      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+      "category": "News",
+      "source": "npr",
+      "time": "2026-12-10T13:59:21",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+249/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fed%2F53b31a504f86ade15c43b48ef2af%2Fgettyimages-2304499362.jpg",
+      "content": "Inflation in the United States remained high, rising 3.7\u202fpercent year\u2011over\u2011year in November, even as gasoline prices fell, according to a report from the Labor Department. [1]\n\nThe persistence of inflation means that the overall cost of living for households continues to climb, despite recent relief in fuel costs. [1]\n\nThe Labor Department\u2019s Bureau of Labor Statistics released the Consumer Price Index (CPI) for November, showing a 3.7\u202fpercent increase compared with the same month a year earlier. [1] Gasoline prices dropped in the weeks leading up to the release, easing pressure on drivers. [1] Nevertheless, the CPI as a whole rose, indicating that other categories of goods and services are still experiencing price gains. [1]\n\nThe CPI is the primary gauge of inflation used by policymakers and economists. It tracks changes in the price level of a market basket of consumer goods and services that households purchase. [no footnote]\n\nTo calculate the November CPI, the Bureau compares current prices to those in the same month of the previous year, adjusting for seasonal factors such as holiday spending patterns. [no footnote]\n\nConsumers are directly affected by the CPI because it reflects the prices they pay for food, housing, transportation, and other essentials. Rising inflation can erode purchasing power and squeeze household budgets. [no footnote] Employers and unions also monitor inflation trends, as they can influence wage negotiations and labor market dynamics. [no footnote]\n\nThe Federal Reserve closely watches CPI data to guide monetary policy decisions, including setting interest rates. [no footnote] Businesses may adjust pricing strategies in response to sustained inflation, balancing the need to cover costs with consumer price sensitivity. [no footnote]\n\nThe fact that inflation remains high even with lower gasoline prices suggests that underlying price pressures are still present. [1] Policymakers may need to assess whether current monetary policy is sufficient to curb inflation without stifling economic growth. [no footnote]\n\nFor households, the mixed picture means that while fuel costs may ease, other expenses such as housing, food, and healthcare may continue to rise, complicating budgeting and savings plans. [no footnote]\n\nThe Labor Department will release the next CPI reading in December, and the Federal Reserve is scheduled to hold its policy meeting in early January to discuss potential rate adjustments. Analysts will watch whether the inflation trend appears transitory or persistent as they evaluate the broader economic outlook. [no footnote]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+        }
+      ],
+      "original_url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+      "guid": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+    },
+    "cjr_b9bc42f5": {
+      "id": "cjr_b9bc42f5",
+      "title": "How We Earn Trust",
+      "category": "News",
+      "source": "cjr",
+      "time": "2026-12-10T13:59:24",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://www.cjr.org/wp-content/uploads/2026/12/loveis-trust-illo.jpg",
+      "content": "A new conversation with journalists, news creators, and industry experts is shedding light on what trust in media means today. The piece draws on interviews that explore how audiences evaluate credibility and how media professionals respond to those expectations.1\n\nUnderstanding trust is crucial for audiences, advertisers, and regulators as media faces scrutiny over accuracy, bias, and misinformation.\n\nThe discussion, conducted by the publication, gathered insights from a range of professionals who explained how trust is built and eroded.1\n\nParticipants highlighted the importance of transparency, fact\u2011checking, and editorial independence as core pillars of credibility.\n\nThey also noted that audiences increasingly demand clear sourcing and accountability, especially in the digital age.\n\nTrust in media has evolved from a simple belief in accuracy to a complex relationship involving algorithmic curation and social media amplification.\n\nHistorically, trust was measured through surveys and readership metrics, but recent studies show a decline in confidence across many demographics.\n\nJournalists feel pressure to balance speed with accuracy, while news creators grapple with monetization models that can influence editorial choices.\n\nIndustry experts point to the role of fact\u2011checking organizations and watchdogs in restoring credibility.\n\nIf media outlets fail to address trust concerns, they risk losing audience engagement and advertising revenue.\n\nConversely, initiatives that prioritize transparency may strengthen brand loyalty and long\u2011term sustainability.\n\nThe publication will follow up with a series of pieces examining specific strategies for building trust, including case studies of outlets that have successfully implemented rigorous editorial standards.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Columbia Journalism Review",
+          "url": "https://www.cjr.org/feature/how-we-earn-trust.php"
+        }
+      ],
+      "original_url": "https://www.cjr.org/feature/how-we-earn-trust.php",
+      "guid": "https://www.cjr.org/?p=124240"
+    },
+    "bbc_aca23359": {
+      "id": "bbc_aca23359",
+      "title": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
+      "category": "Health",
+      "source": "bbc",
+      "time": "2026-12-10T13:59:26",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/151483d0-f490-11f1-8195-9b194497d3ab.jpg",
+      "content": "A mother who bought a foundation online developed a rash after using it, prompting her daughter, Giorgia\u202fAloi, to warn shoppers about counterfeit beauty gifts during the holiday season. The incident highlights the risks of purchasing cosmetics from unverified online sources.\u202f[1]\n\nThe story matters because the Christmas shopping rush sees millions of consumers buying gifts through e\u2011commerce sites, many of which sell counterfeit products that can cause skin irritation or more serious reactions. Experts have issued guidance on how to spot fakes, underscoring the need for vigilance.\u202f[1]\n\nAloi recounts that her mother purchased a foundation from an online retailer, only to notice redness, itching, and a rash after a few days of use. The reaction prompted a visit to a dermatologist, who confirmed the product was a counterfeit.\u202f[1]\n\nThe rash was described as a widespread, itchy irritation that did not improve with over\u2011the\u2011counter creams, leading the family to suspect the foundation\u2019s ingredients were off\u2011spec. The dermatologist advised discontinuing use and seeking a professional evaluation.\u202f[1]\n\nCounterfeit cosmetics have become increasingly common on the internet, where unscrupulous sellers replicate popular brands at a fraction of the price. These fake products often contain unapproved or harmful ingredients that can trigger allergic reactions. (General context)\n\nExperts point out that counterfeit items typically exhibit subtle differences in packaging, such as misspelled brand names, inconsistent logos, or poor-quality printing. The texture, scent, and color of the product may also deviate from the authentic version, providing clues to consumers.\u202f[1]\n\nConsumers, beauty brands, and online marketplaces are all stakeholders in this issue. While shoppers risk skin damage and financial loss, brands face reputational harm and potential legal liability, and marketplaces must enforce stricter seller verification to protect buyers. (General context)\n\nThe experts who advise shoppers emphasize a few practical steps: verify the seller\u2019s reputation, compare the product\u2019s price to the brand\u2019s official retail price, and examine the packaging for authenticity markers. They also recommend testing a small amount of the product before full application.\u202f[1]\n\nThe implications of counterfeit cosmetics extend beyond individual skin reactions. Widespread use of fake products can erode trust in online retail platforms, prompting calls for tighter regulation and better consumer education. The incident also highlights the need for clearer labeling and certification standards in the beauty industry. (Analysis)\n\nConsumers should watch for upcoming changes in e\u2011commerce policies that aim to curb the sale of counterfeit goods, and they should remain alert to red flags such as unusually low prices, unverified sellers, and packaging inconsistencies. By applying the experts\u2019 tips, shoppers can reduce the risk of purchasing fakes and protect their skin during the holiday gift\u2011gifting season. (Analysis)",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo#0"
+    },
+    "bbc_97b00f2f": {
+      "id": "bbc_97b00f2f",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "category": "World",
+      "source": "bbc",
+      "time": "2026-12-10T13:59:46",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d538/live/f47af690-f47b-11f1-a84a-317f12e8f123.jpg",
+      "content": "FBI Director Kash Patel reportedly travelled to Russia without prior announcement, a move the United States has confirmed. Attorney General Todd Blanche said the visit had taken place after a U.S. aircraft was spotted in Moscow, an event that had sparked speculation about the director\u2019s presence in the country.1\n\nThe fact that the head of the federal law\u2011enforcement agency made an unannounced trip to a nation with which the United States has had a fraught relationship is unusual. It raises questions about the nature of the visit and the potential diplomatic implications for both sides.2\n\nAccording to the confirmation, Patel\u2019s journey to Russia was not publicly disclosed before it occurred. The U.S. government only acknowledged the trip after the sighting of a U.S. plane in Moscow, which had prompted rumours that the FBI director was in the city.1\n\nThe U.S. plane\u2019s presence in Moscow was the catalyst for the speculation. The sighting of a U.S. aircraft in the Russian capital was reported in the media and led to widespread conjecture that the FBI director was accompanying or following the plane.1\n\nThe FBI is the principal federal law\u2011enforcement agency in the United States, responsible for investigating a wide range of federal crimes and providing support to other law\u2011enforcement bodies. The director is appointed by the President and is typically involved in domestic security matters.3\n\nU.S.\u2013Russia relations have historically been complex, involving issues such as cyber security, election interference, and geopolitical competition. Visits by high\u2011ranking U.S. officials to Russia are therefore closely monitored and often carry diplomatic weight.4\n\nThe stakeholders in this development include the FBI, the Department of Justice, U.S. intelligence agencies, Russian authorities, and the broader public. The FBI\u2019s leadership is responsible for coordinating domestic investigations, while the Department of Justice oversees the agency\u2019s operations.5\n\nThe impact of the visit could be felt in several arenas. Diplomatically, it may influence the tone of U.S.\u2013Russia engagement on law\u2011enforcement cooperation. Operationally, it could affect the FBI\u2019s ability to collaborate with Russian counterparts on shared security concerns.6\n\nThe unannounced nature of the trip raises questions about transparency and protocol. In the absence of a formal announcement, observers may wonder whether the visit was purely diplomatic, operational, or a combination of both.7\n\nWhat to watch next includes any forthcoming statements from the FBI or the Department of Justice that clarify the purpose and duration of Patel\u2019s visit. The U.S. government may also issue additional details about the circumstances surrounding the U.S. plane\u2019s appearance in Moscow.8",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo#0"
+    },
+    "ap_b263b432": {
+      "id": "ap_b263b432",
+      "title": "AI attacks hit at least 17 states\u2019 unemployment systems and 7 take portals offline, AP source says - AP News",
+      "category": "News",
+      "source": "ap",
+      "time": "2026-12-10T14:00:07",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2843%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27363%27%20cy%3D%2780%27%20r%3D%27140%27%20fill%3D%27hsl%2883%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "AI attacks have disrupted unemployment systems in at least 17 states, with seven state portals taken offline, an AP source reports. [1]\n\nThe outages affect millions of people who rely on state\u2011run online portals to file claims and receive benefit payments, raising concerns about the resilience of digital public services.\n\nAccording to the AP source, the attacks were described as AI\u2011driven, targeting the technical infrastructure that supports state unemployment portals. The incidents caused service interruptions and, in some cases, complete shutdowns of the portals.\n\nUnemployment systems are essential for distributing financial assistance during periods of job loss. They are typically managed by state agencies and accessed through web\u2011based interfaces that allow applicants to submit claims, update information, and track payment status.\n\nThe term \u201cAI attacks\u201d refers to the use of automated tools that can exploit software vulnerabilities or overwhelm systems with traffic. These tools can be programmed to scan for weaknesses, launch credential\u2011guessing attempts, or flood a server with requests, rendering it unusable.\n\nState agencies, federal oversight bodies, and the public are all stakeholders in this situation. The public depends on timely access to benefits, while state agencies must ensure the security and availability of their systems.\n\nThe outages likely delay benefit payments, creating financial hardship for many recipients who depend on these funds for basic needs. The exact duration of the disruptions and the number of affected individuals remain unclear.\n\nIn response, state agencies are reportedly investigating the incidents and working to restore services. The investigations aim to identify the attack vectors and implement remedial measures.\n\nCyberattacks on government systems have increased in recent years, with attackers employing sophisticated techniques to target critical infrastructure. The unemployment portals are part of a broader category of public\u2011sector services that have become frequent targets.\n\nThe incidents underscore the need for stronger cybersecurity protocols in state IT infrastructure, including robust monitoring, rapid incident response, and regular vulnerability assessments.\n\nStakeholders should watch for official updates from state agencies regarding the status of their portals, the nature of the attacks, and any remedial steps taken. The federal government may also provide guidance or assistance in addressing the vulnerabilities.\n\nThe situation remains fluid, and further information will likely emerge as investigations continue and systems are restored.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn?oc=5",
+      "guid": "CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn"
+    },
+    "nasa_77662b60": {
+      "id": "nasa_77662b60",
+      "title": "APOD: 2026 December 10 \u2013 Toward the Galactic Center Roman",
+      "category": "Science",
+      "source": "nasa",
+      "time": "2026-12-10T14:01:02",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1024&fit=clip",
+      "content": "The Astronomy Picture of the Day (APOD) for December\u202f10\u202f2026 showcased an image titled \u201cToward the Galactic Center Roman.\u201d[1] The photo, taken by the Roman Space Telescope, offers a view of the Milky Way\u2019s central region from a new, powerful observatory.\n\nAPOD\u2019s daily posts aim to bring the universe into everyday life. By featuring the Roman telescope\u2019s image of the Galactic Center, the site highlights the instrument\u2019s capacity to peer into the crowded, dust\u2011shrouded heart of our galaxy. The image is accompanied by a brief explanation written by a professional astronomer, as is customary for each APOD entry.[1]\n\nThe Roman Space Telescope, formerly known as WFIRST, is a NASA mission designed to study dark energy, exoplanets, and the large\u2011scale structure of the cosmos. Its wide field of view and infrared sensitivity make it well suited for observing the densely packed stars and interstellar material near the Galactic Center. The Galactic Center itself hosts a supermassive black hole and a complex mix of stars, gas, and dust that has long intrigued astronomers.\n\nThe APOD platform, launched in 1995, curates a new image each day, chosen by professional astronomers who also craft the accompanying explanatory text. The Roman image\u2019s inclusion underscores the telescope\u2019s early operational status and its role in expanding our view of the Milky Way\u2019s core.\n\nFor astronomers, the Roman image provides a high\u2011resolution, infrared snapshot that can be compared with data from other observatories, aiding studies of stellar populations and the dynamics around the central black hole. For the general public, it offers a tangible glimpse of the region that is otherwise hidden from optical telescopes by interstellar dust.\n\nThe release of this image also serves as a public outreach tool for the Roman mission. By sharing the telescope\u2019s capabilities through APOD, the mission team can foster broader interest and support for its scientific objectives.\n\nLooking ahead, the Roman Space Telescope will continue to survey the Galactic Center region in the coming months, gathering data that will refine models of stellar evolution and black hole physics. The next APOD entries are likely to feature additional Roman images, providing a continuing visual narrative of the telescope\u2019s exploration of our galaxy\u2019s heart.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
+        }
+      ],
+      "original_url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "guid": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
     }
   },
   "featured": {
-    "hero": "bangkokpost_623e5a32",
+    "hero": "npr_87ed7cf3",
     "stack": [
-      "smh_c4810a61",
-      "nature_d2b11bfa",
-      "aljazeera_9eb7558a"
+      "cjr_b9bc42f5",
+      "bbc_aca23359",
+      "bbc_97b00f2f"
     ],
     "latest": [
+      "bbc_97b00f2f",
+      "bbc_aca23359",
+      "cjr_b9bc42f5",
+      "bangkokpost_623e5a32",
       "aljazeera_9eb7558a",
-      "nature_d2b11bfa",
-      "smh_c4810a61",
-      "googlenews_d242de8a",
-      "bbc_de34aa05",
-      "pbs_96e3d121"
+      "nature_d2b11bfa"
     ],
     "world": [
+      "bbc_97b00f2f",
       "bangkokpost_623e5a32",
       "smh_c4810a61",
-      "aljazeera_9eb7558a",
-      "abcau_2d7fecd1"
+      "aljazeera_9eb7558a"
     ]
   },
   "categoryIndex": {
     "News": [
+      "ap_b263b432",
+      "pbs_96e3d121",
       "snopes_a0574175",
       "fullfact_569480e2",
       "fullfact_eb91d379",
@@ -16032,11 +16034,10 @@
       "snopes_27c39b3d",
       "npr_17ada570",
       "cjr_b10d5189",
-      "fullfact_80361953",
-      "snopes_8f723c0f",
-      "ap_f0d0ed7a"
+      "fullfact_80361953"
     ],
     "World": [
+      "smh_c4810a61",
       "csmonitor_96faf64d",
       "abcau_2d7fecd1",
       "aljazeera_8614de41",
@@ -16045,10 +16046,10 @@
       "aljazeera_70a2be17",
       "csmonitor_7d82a47c",
       "irishtimes_78b33826",
-      "japantimes_9fb9d6ec",
-      "bangkokpost_6ac176f6"
+      "japantimes_9fb9d6ec"
     ],
     "Politics": [
+      "bbc_de34aa05",
       "bbc_b18748be",
       "bbc_71c3bd64",
       "bbc_1e04f4b5",
@@ -16057,8 +16058,7 @@
       "bbc_995db4da",
       "bbc_e0496543",
       "bbc_6e19252f",
-      "bbc_2bcc4d9e",
-      "bbc_be0f3b9c"
+      "bbc_2bcc4d9e"
     ],
     "Sports": [
       "googlenews_63f22849",
@@ -16073,6 +16073,7 @@
       "googlenews_07d08b8d"
     ],
     "Health": [
+      "googlenews_d242de8a",
       "bbc_a2b45cad",
       "bbc_c00c0e71",
       "bbc_3757a11c",
@@ -16081,10 +16082,10 @@
       "bbc_41cdbde5",
       "bbc_b1954ced",
       "bbc_1ce15104",
-      "googlenews_c985cbf7",
-      "bbc_e82c4143"
+      "googlenews_c985cbf7"
     ],
     "Science": [
+      "nasa_77662b60",
       "nasa_f9d70f10",
       "conversation_32da59f9",
       "nasa_066b80e5",
@@ -16093,8 +16094,7 @@
       "bbc_d6f7817a",
       "berkeleyuniv_e3f9f1c2",
       "nature_0feecf49",
-      "bbc_acc9bb4d",
-      "npr_fb786c6c"
+      "bbc_acc9bb4d"
     ],
     "Business": [
       "marketwatch_4af18c13",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "Thailand facing \u2018winter that never comes\u2019",
+  "breaking": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
   "events": [
     {
       "title": "Israel\u2019s Eisenkot announces \u2018emergency government\u2019 to oust Netanyahu",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "Australia Post hack exposes data of 5 million Australians - ABC News & Headlines",
     "The best Christmas gift ideas for teen girls, according to two teen girls - SMH.",
-    "Thailand facing \u2018winter that never comes\u2019",
-    "Nearly 8% of the world has lower-back pain. Here\u2019s what you can do. - The Washin"
+    "How We Earn Trust",
+    "Inflation stays high at 3.7% in November even as gas prices fall",
+    "Australia Post hack exposes data of 5 million Australians - ABC News & Headlines"
   ]
 }
