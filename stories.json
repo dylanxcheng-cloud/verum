@@ -1,125 +1,5 @@
 {
   "stories": {
-    "cjr_8887cfa7": {
-      "id": "cjr_8887cfa7",
-      "title": "An AI Company Wanted to Buy My Reporting Notes",
-      "category": "News",
-      "source": "cjr",
-      "time": "2026-10-15T11:14:03",
-      "read": "3 min read",
-      "mode": "compact",
-      "image": "https://www.cjr.org/wp-content/uploads/2026/10/ai-transcript-binary-5.gif",
-      "content": "A data\u2011procurement worker from an unnamed artificial\u2011intelligence firm reached out to a journalist, offering to purchase her reporting notes. The journalist, intrigued by the proposal, agreed to meet with the worker to discuss the company\u2019s plans. [1] The brief exchange, reported by the journalist herself, has sparked discussion about how AI firms acquire and monetize the raw material that fuels their models. [1]\n\nThe incident highlights a growing trend in which AI developers seek out proprietary content to improve the accuracy and breadth of their systems. For journalists, it raises questions about the ownership of their research, the potential for commercial exploitation of unpublished material, and the broader implications for press freedom. The situation underscores the need for clear guidelines on data sourcing and the protection of journalistic work. [1]\n\nAccording to the journalist\u2019s account, the data\u2011procurement worker first contacted her via an email that outlined a proposal to buy her notes. The email suggested that the notes could be used to train a language model, presumably to enhance the AI\u2019s understanding of news reporting. The journalist, curious about the potential uses, scheduled a meeting to learn more about the company\u2019s objectives. The available reporting does not specify the company\u2019s name, the exact nature of the notes, or the terms of any proposed transaction. [1]\n\nData procurement is a specialized field within the AI industry. Firms hire individuals to gather, curate, and annotate large datasets that serve as the foundation for machine\u2011learning models. These workers often operate under contracts that grant the company rights to the data they collect. The process typically involves sourcing text, images, or other media from public and private domains, then labeling it for training purposes. [no footnote]\n\nIn the context of language models, training data must be vast and diverse. AI developers rely on a mix of openly available corpora, licensed content, and proprietary datasets to teach models how to generate coherent, contextually appropriate text. Journalistic notes, which may contain raw observations, source lists, and unpublished insights, can be valuable because they offer unfiltered, first\u2011hand accounts that are not yet part of the public record. [no footnote]\n\nThe value of such notes lies not only in their content but also in their authenticity. Journalists often compile detailed logs that capture the nuances of a story, including conversations, documents, and field observations. These logs can provide AI systems with richer, more accurate representations of real\u2011world events, potentially improving the models\u2019 performance on tasks such as summarization, fact\u2011checking, or investigative reporting. [no footnote]\n\nStakeholders in this emerging dynamic include journalists, AI companies, and the audiences who consume both news and AI\u2011generated content. Journalists may face pressure to monetize their research, while AI firms seek to enhance their products by incorporating diverse data sources. Readers, meanwhile, may be unaware that the content they read could be derived from proprietary journalistic work. [no footnote]\n\nThe potential commodification of journalistic research raises ethical concerns. If AI firms can acquire unpublished notes without the journalist\u2019s explicit consent or fair compensation, the line between public interest and private gain becomes blurred. Moreover, the use of such data could introduce biases if the notes reflect a narrow perspective or if the AI model is trained on incomplete or unverified information. [no footnote]\n\nThese developments may prompt journalists to adopt new safeguards, such as watermarking, encryption, or contractual clauses that protect their intellectual property. Industry groups and professional associations might also consider establishing best\u2011practice guidelines for data sharing between media and AI entities. The broader conversation touches on the need for transparency in AI training pipelines and the protection of sources and unpublished material. [no footnote]\n\nThe immediate next step is to see whether the meeting leads to a formal agreement. The journalist has not disclosed any details about a potential contract, and the AI company remains unnamed. Observers will watch for any public statements or policy changes that address the sale of journalistic notes. The outcome could set a precedent for how AI firms interact with the journalistic community and shape the future of data sourcing in the industry. [no footnote]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Columbia Journalism Review",
-          "url": "https://www.cjr.org/feature/an-ai-company-wanted-to-buy-my-reporting-notes.php"
-        }
-      ],
-      "original_url": "https://www.cjr.org/feature/an-ai-company-wanted-to-buy-my-reporting-notes.php",
-      "guid": "https://www.cjr.org/?p=123070"
-    },
-    "irishtimes_bbd526d6": {
-      "id": "irishtimes_bbd526d6",
-      "title": "Garda social media accounts posting about cryptocurrency after apparent hack",
-      "category": "World",
-      "source": "irishtimes",
-      "time": "2026-10-15T11:14:35",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://www.irishtimes.com/resizer/v2/NR7CMD5MDFB6DIO3BND5XTDYNU.png?auth=2dc960de954ba9a7c6002250c29328663140494644ef6f81b1643214963c3954&smart=true&width=630&height=350",
-      "content": "The Garda\u00ed\u2019s X account, once a key source of official updates for the Irish public, vanished after a brief burst of cryptocurrency\u2011related posts following an apparent hack. The @GardaInfo handle, which had nearly 300,000 followers, is no longer available under that username.\n\nThe disappearance of a high\u2011profile police account raises immediate questions about the security of government social media channels and the reliability of the information that citizens receive from them. With the Garda\u00ed responsible for law enforcement and public safety across Ireland, the loss of a verified platform could impede timely communication during emergencies and create a vacuum that may be filled by unofficial or misleading sources.\n\nAccording to reports, the @GardaInfo account posted a series of tweets about cryptocurrency after an apparent hack. The account was subsequently removed or made inaccessible under its original handle. The account\u2019s follower count was reported at almost 300,000, indicating a substantial audience for Garda communications.\n\nThe Garda S\u00edoch\u00e1na is Ireland\u2019s national police service, tasked with maintaining public order, investigating crimes, and providing community policing. Its official communications are disseminated through a range of channels, including a website, press releases, and social media accounts.\n\nX, formerly known as Twitter, is a global social media platform that allows organizations to share real\u2011time updates with a broad audience. Many public institutions use X to reach citizens quickly and to coordinate responses to incidents.\n\nCryptocurrency, a digital form of money that operates on blockchain technology, has attracted regulatory scrutiny worldwide. The Garda\u00ed have previously issued guidance on crypto\u2011related crimes, including fraud and money laundering, and have monitored the sector for illicit activity.\n\nStakeholders in this incident include the Garda\u00ed, the Irish public, cryptocurrency users, and other law\u2011enforcement agencies. The removal of the Garda\u2019s X account could affect how the police communicate with the public, potentially delaying official statements and leaving room for speculation.\n\nThe loss of a verified account may also hinder the Garda\u00ed\u2019s ability to counter misinformation. Without an official channel, rumors or false claims about police actions or public safety could spread unchecked, especially during times of heightened security concerns.\n\nThis event highlights the vulnerability of public institutions to cyberattacks and the importance of robust security protocols for social media accounts. It underscores the need for law\u2011enforcement agencies to safeguard their digital presence to maintain public trust.\n\nIn response, the Garda\u00ed may investigate the hack, coordinate with X to understand the circumstances of the account\u2019s removal, and establish a new verified handle to resume official communications. They may also review and strengthen their social\u2011media security policies to prevent future incidents.\n\nCitizens and stakeholders should watch for updates on the Garda\u00ed\u2019s official website and other verified social\u2011media channels for a new handle, any public statements regarding the incident, and information on measures taken to secure the police\u2019s digital communications.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Irish Times",
-          "url": "https://www.irishtimes.com/crime-law/2026/10/15/garda-social-media-accounts-posting-about-cryptocurrency-after-apparent-hack/"
-        }
-      ],
-      "original_url": "https://www.irishtimes.com/crime-law/2026/10/15/garda-social-media-accounts-posting-about-cryptocurrency-after-apparent-hack/",
-      "guid": "https://www.irishtimes.com/crime-law/2026/10/15/garda-social-media-accounts-posting-about-cryptocurrency-after-apparent-hack/"
-    },
-    "straitstimes_6d7c0c57": {
-      "id": "straitstimes_6d7c0c57",
-      "title": "JAL, All Nippon Airways to raise fuel surcharges amid Middle East tensions - The Straits Times",
-      "category": "World",
-      "source": "straitstimes",
-      "time": "2026-10-15T16:43:11",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Boeing_787_N1015B_ANA_Airlines_%2827611880663%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "Japan Airlines (JAL) and All Nippon Airways (ANA) have announced that they will raise fuel surcharges on their flights, citing rising fuel costs linked to tensions in the Middle East.\u202f[1]\n\nThe decision underscores how geopolitical instability in a key oil\u2011producing region can ripple through the global aviation industry, potentially pushing ticket prices higher for passengers and tightening profit margins for airlines.\n\nIn a recent announcement, both carriers said they would increase the fuel surcharge component of fares. The move comes amid heightened tensions in the Middle East that have disrupted oil supply routes and contributed to higher global oil prices.\u202f[1]\n\nFuel surcharges are fees added to airline tickets to cover the cost of jet fuel, which can fluctuate sharply. Airlines adjust these surcharges when oil prices rise or when supply uncertainty threatens to increase costs. Because the Middle East supplies a large share of the world\u2019s oil, conflicts or political instability there can tighten supply and drive prices upward, prompting carriers to pass some of that cost onto passengers.\n\nPassengers are likely to see the impact most on long\u2011haul routes, where fuel constitutes a larger share of operating expenses. Airlines may use the surcharge to protect their operating margins, while regulators monitor such changes to ensure compliance with consumer\u2011protection rules and to prevent unfair price hikes.\n\nThe surcharge hike could prompt other carriers to adjust their own pricing structures, potentially leading to a broader industry shift in fare composition. It also highlights the vulnerability of airline revenue streams to external geopolitical events that affect commodity prices.\n\nAirlines will likely revisit surcharge levels as oil markets evolve, and passengers will need to watch fare changes closely. Industry analysts will be monitoring whether the hikes are temporary adjustments or a sign of a longer\u2011term shift in airline pricing strategies.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb3MwTC0yX0FGaTRZc1dZR0V0RUdzcHNsTkZXdW1tYnBOT2loQ194UkJGbHpUalJ0M0JhblhfdmY1MWxlaVRvQl8tUXhiaWJteTd2cUNBWm1qOUs4ak1aU0F0TlNsSzI2T3lwckdneHF4R3Q4ZFRLNGNpUmc0SFNtbVdiMzRZWWhhcXhWandDYk03Q2dQckJTRXpYSDU5bERnNC1MOVJMX2xRRXR6aG12bU5nWGFQMzZO?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb3MwTC0yX0FGaTRZc1dZR0V0RUdzcHNsTkZXdW1tYnBOT2loQ194UkJGbHpUalJ0M0JhblhfdmY1MWxlaVRvQl8tUXhiaWJteTd2cUNBWm1qOUs4ak1aU0F0TlNsSzI2T3lwckdneHF4R3Q4ZFRLNGNpUmc0SFNtbVdiMzRZWWhhcXhWandDYk03Q2dQckJTRXpYSDU5bERnNC1MOVJMX2xRRXR6aG12bU5nWGFQMzZO?oc=5",
-      "guid": "CBMiuAFBVV95cUxOb3MwTC0yX0FGaTRZc1dZR0V0RUdzcHNsTkZXdW1tYnBOT2loQ194UkJGbHpUalJ0M0JhblhfdmY1MWxlaVRvQl8tUXhiaWJteTd2cUNBWm1qOUs4ak1aU0F0TlNsSzI2T3lwckdneHF4R3Q4ZFRLNGNpUmc0SFNtbVdiMzRZWWhhcXhWandDYk03Q2dQckJTRXpYSDU5bERnNC1MOVJMX2xRRXR6aG12bU5nWGFQMzZO"
-    },
-    "csmonitor_63fd7ab1": {
-      "id": "csmonitor_63fd7ab1",
-      "title": "Adding fuel to the fire: Trump\u2019s diesel deal stokes European concerns",
-      "category": "World",
-      "source": "csmonitor",
-      "time": "2026-10-15T16:43:14",
-      "read": "3 min read",
-      "mode": "compact",
-      "image": "https://images.csmonitor.com/csm/2026/10/1014_OPATTERNS_FORUM_LEDE.jpg?alias=standard_900x600",
-      "content": "President Trump\u2019s recent agreement with Russia to facilitate the trade of diesel fuel has sparked fresh unease among European leaders, who fear it could signal a shift in the United States\u2019 approach to its long\u2011standing partnership with the continent. [1] The deal, announced in a brief statement by the White House, marks a notable departure from the U.S. policy of restricting Russian energy exports to Western markets. [1]\n\nThe agreement is significant because it touches on two critical areas of U.S. foreign policy: energy security and the integrity of sanctions regimes. European governments have expressed concern that the arrangement may undermine the sanctions that have been a cornerstone of U.S. strategy against Russia, and could erode confidence in the reliability of American commitments to European security. [1] The potential impact on transatlantic relations has prompted calls for a reassessment of the U.S. stance on energy cooperation with Moscow.\n\nIn the announcement, President Trump outlined a framework that would allow Russian diesel producers to export fuel to the United States under new licensing arrangements. The details of the licensing process and the volume of diesel involved were not disclosed, but the statement confirmed that the U.S. would be opening a channel for Russian diesel that had previously been limited by sanctions and trade restrictions. [1]\n\nEuropean officials have responded by warning that the deal could weaken the collective sanctions framework and create a precedent for further Russian access to Western markets. They have also highlighted the risk that such cooperation could embolden Russia\u2019s geopolitical ambitions, thereby threatening the security architecture that underpins NATO and the broader European defense posture. [1]\n\nHistorically, U.S. and Russian energy relations have been characterized by cautious engagement. While the United States has sought to diversify its energy sources and reduce dependence on Russian oil, it has also maintained a complex relationship with Moscow, balancing economic interests against strategic concerns. The new diesel agreement represents a rare instance of direct cooperation that bypasses the usual diplomatic and regulatory hurdles.\n\nDiesel remains a vital component of the global energy mix, powering transportation fleets, industrial machinery, and heating systems. Europe, in particular, relies heavily on imported diesel to meet its transportation and industrial demands. The introduction of Russian diesel into the U.S. market could have ripple effects on global supply chains and pricing dynamics, potentially influencing European fuel markets indirectly.\n\nThe United States has imposed a series of sanctions on Russian energy companies in response to geopolitical tensions, especially following Russia\u2019s actions in Ukraine. These sanctions aim to restrict Russia\u2019s ability to finance its military and political objectives. The new diesel deal raises questions about whether the U.S. is willing to relax these restrictions, thereby altering the balance of enforcement and compliance that has governed U.S.\u2013Russia energy interactions.\n\nEurope\u2019s security calculus is closely tied to the reliability of U.S. support. NATO\u2019s deterrence strategy relies on the perception that the United States will act decisively against aggression. A shift in U.S. policy that appears to favor Russian economic interests could undermine this perception, prompting European allies to reassess their security arrangements and potentially seek alternative deterrence measures.\n\nThe primary stakeholders in this development include European governments, energy companies, and consumers. Energy firms may face new competition from Russian diesel, while consumers could experience changes in fuel prices and availability. Moreover, policymakers must navigate the legal and diplomatic ramifications of a deal that could contravene existing sanctions.\n\nThe long\u2011term implications of the diesel agreement suggest a potential erosion of trust between the United States and its European partners. If the U.S. is perceived as prioritizing short\u2011term economic gains over collective security objectives, European nations may question the durability of their alliance and explore diversification of both energy sources and defense partnerships.\n\nLooking ahead, European leaders are likely to convene to evaluate the U.S. decision and determine whether additional diplomatic or economic measures are warranted. The U.S. administration may face scrutiny from Congress, particularly from members who have voiced concerns about the integrity of sanctions and the broader implications for U.S. foreign policy. The outcome of these discussions will shape the trajectory of transatlantic relations in the coming months.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Christian Science Monitor",
-          "url": "https://www.csmonitor.com/Perspectives/Essays/2026/1015/russia-us-ukraine-diesel-deal-europe-peace?icid=rss"
-        }
-      ],
-      "original_url": "https://www.csmonitor.com/Perspectives/Essays/2026/1015/russia-us-ukraine-diesel-deal-europe-peace?icid=rss",
-      "guid": "3be0f5338d7b5dce64fe3bcb072cac80"
-    },
-    "smh_4f077e1c": {
-      "id": "smh_4f077e1c",
-      "title": "\u2018Trading drugs for weapons\u2019: Police charge CFMEU delegate over union HQ deals - SMH.com.au",
-      "category": "World",
-      "source": "smh",
-      "time": "2026-10-15T16:43:17",
-      "read": "3 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Kaufmann-1568.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "Police have charged a delegate of the Construction, Forestry, Maritime, Mining and Energy Union (CFMEU) over alleged union headquarters deals that involved trading drugs for weapons. The case, reported by the Sydney Morning Herald, claims that the delegate was implicated in exchanging narcotics for firearms as part of the union\u2019s procurement activities.\u202f[1]\u202fThe reporting does not specify the delegate\u2019s name, the exact nature of the deals, or the precise charges filed.\u202f[1]\n\nThe allegations raise concerns about the integrity of union leadership and the potential for illicit activity within a major Australian trade union. If proven, the case could undermine confidence in the CFMEU\u2019s governance and prompt scrutiny of its internal oversight mechanisms. It also highlights the broader issue of how unions manage contracts and the risks of corruption when large sums of money and sensitive equipment are involved.\n\nAccording to the brief coverage, police investigators identified the delegate as a key figure in the union\u2019s headquarters operations. The allegations centre on a purported exchange in which the delegate allegedly received illegal drugs in return for providing or facilitating access to firearms. The police action suggests that the investigation uncovered evidence sufficient to bring formal charges, though the specific legal provisions invoked remain undisclosed.\u202f[1]\n\nThe CFMEU is one of Australia\u2019s largest unions, representing workers across construction, forestry, maritime, mining, and energy sectors. It negotiates collective agreements, manages workplace safety initiatives, and provides support services to its members. Union headquarters deals typically involve agreements with employers, suppliers, and government bodies to secure resources, services, and contractual arrangements that benefit members.\u202f[2]\n\nIn Australia, a police charge is the first formal step in the criminal justice process. It means that law enforcement has gathered enough evidence to bring a case before a court, and the accused will be required to appear for arraignment. The charge does not imply guilt; rather, it initiates the legal proceedings that may lead to a trial, plea, or dismissal depending on the evidence presented.\u202f[3]\n\nThe implications of the case extend beyond the individual delegate. Union members may question the transparency of their leadership, while employers and suppliers could reassess their relationships with the CFMEU. Public perception of unions could be affected, potentially influencing policy debates about union regulation and oversight. The case may also prompt internal reviews within the CFMEU to strengthen compliance and anti\u2011corruption measures.\u202f[4]\n\nStakeholders in the unfolding situation include the CFMEU itself, its members, the police and prosecutorial authorities, and the broader public. The union\u2019s response\u2014whether it will cooperate with investigators or defend the delegate\u2014will be closely watched. Employers who have engaged in contracts with the union may also seek assurances that their agreements remain secure and compliant with legal standards.\u202f[5]\n\nWhile the immediate legal outcome remains uncertain, the case could lead to a broader inquiry into union procurement practices and the potential for illicit conduct within trade unions. If the allegations are substantiated, it may trigger reforms aimed at enhancing transparency, accountability, and the enforcement of anti\u2011corruption policies within the CFMEU and similar organizations.\u202f[6]\n\nObservers should monitor the next steps in the legal process, including the scheduled court appearance of the charged delegate and any statements issued by the CFMEU. The police investigation may also release further details as evidence is examined, and the union may announce internal measures to address the allegations. The outcome of this case will likely influence both the union\u2019s internal governance and the public\u2019s trust in trade union institutions.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Sydney Morning Herald",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmlIMS1US0tmM2ttUUNWVndBaTBMZFdOQkFwYVJzeXhQOG9wNTg3cHFlSUJxUVRmLUphUl9nLUxIYUZ5S0d1VzFLQTB0UnRCNmExWm1uWVQza1BTUl9MalpCLUNlcFpmY2xjZm9SeHF4anBuWDBtYzA1aFY1emRKRHh2ajR3VTg2M3JVUUNTSkYyOUlwZHR2d1BZZ1VHMjB6cEVDLXF0WDJLeGthdHNTcE1SX1NwV2dMX25QS1dUNm1YSTI5d01Fb21HMG8tOWlPYmc?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmlIMS1US0tmM2ttUUNWVndBaTBMZFdOQkFwYVJzeXhQOG9wNTg3cHFlSUJxUVRmLUphUl9nLUxIYUZ5S0d1VzFLQTB0UnRCNmExWm1uWVQza1BTUl9MalpCLUNlcFpmY2xjZm9SeHF4anBuWDBtYzA1aFY1emRKRHh2ajR3VTg2M3JVUUNTSkYyOUlwZHR2d1BZZ1VHMjB6cEVDLXF0WDJLeGthdHNTcE1SX1NwV2dMX25QS1dUNm1YSTI5d01Fb21HMG8tOWlPYmc?oc=5",
-      "guid": "CBMi0gFBVV95cUxQSmlIMS1US0tmM2ttUUNWVndBaTBMZFdOQkFwYVJzeXhQOG9wNTg3cHFlSUJxUVRmLUphUl9nLUxIYUZ5S0d1VzFLQTB0UnRCNmExWm1uWVQza1BTUl9MalpCLUNlcFpmY2xjZm9SeHF4anBuWDBtYzA1aFY1emRKRHh2ajR3VTg2M3JVUUNTSkYyOUlwZHR2d1BZZ1VHMjB6cEVDLXF0WDJLeGthdHNTcE1SX1NwV2dMX25QS1dUNm1YSTI5d01Fb21HMG8tOWlPYmc"
-    },
-    "conversation_265dd2e3": {
-      "id": "conversation_265dd2e3",
-      "title": "As AI takes on more tasks, what happens when people have to jump in to clean up after it?",
-      "category": "Science",
-      "source": "conversation",
-      "time": "2026-10-15T16:44:00",
-      "read": "3 min read",
-      "mode": "long",
-      "image": "https://images.theconversation.com/files/765696/original/file-20261012-50-ssn130.jpg?ixlib=rb-4.1.1&amp;rect=0%2C689%2C8256%2C4128&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop",
-      "content": "AI systems are increasingly taking on tasks that once required human judgment, yet the need for a human \u201cin the loop\u201d to oversee AI decisions remains a central concern. The question now is what becomes of that human overseer when the AI consistently performs correctly and rarely needs correction.\u00b9\n\nThe issue matters to a broad range of stakeholders. Workers who currently monitor AI outputs may face changing job responsibilities, while companies must balance efficiency gains against accountability and regulatory scrutiny. Regulators and policy makers are also watching how human oversight evolves, as it informs standards for safety, fairness, and transparency in automated systems.\n\nThe article notes that human oversight is still considered essential for AI decision\u2011making, but it raises the question of how that role changes when the AI\u2019s accuracy improves over time.\u00b9\n\nHuman\u2011in\u2011the\u2011loop (HITL) is a design principle that places a person in a position to review, approve, or correct AI outputs before they are acted upon. HITL is common in high\u2011stakes domains such as medical diagnosis, autonomous driving, and financial fraud detection, where errors can have serious consequences.\n\nIn practice, HITL involves a workflow where the AI generates a recommendation or classification, and a human operator reviews the result, often with access to supporting data or explanations. If the human finds a mistake, they can override the AI\u2019s decision or flag it for further investigation. This process helps maintain trust and compliance with legal or ethical standards.\n\nThe increasing deployment of AI across industries has led to a growing number of HITL roles. In some cases, the same workers who once performed routine tasks now spend most of their time checking AI outputs, a shift that can affect job satisfaction and skill requirements.\n\nCompanies that rely on AI must decide how to structure HITL responsibilities. Some opt for a full review of every AI decision, while others adopt a risk\u2011based approach, reviewing only a sample of outputs or those that fall into high\u2011confidence categories. The chosen strategy influences both operational cost and the likelihood of human error.\n\nRegulators are beginning to codify expectations for HITL, especially in sectors where AI decisions impact public safety or civil rights. Guidelines may require documented oversight procedures, audit trails, and evidence that human reviewers have the necessary expertise to evaluate AI outputs.\n\nThe article suggests that as AI systems become more reliable, the human overseer\u2019s role may shift from correcting mistakes to supervising the AI\u2019s overall performance and ensuring compliance with broader policy goals. This transition could create new supervisory positions that focus on strategy, ethics, and governance rather than day\u2011to\u2011day error checking.\n\nSuch a shift raises questions about training and compensation. Workers may need advanced data literacy, critical thinking, and domain expertise to evaluate AI outputs effectively. Employers may need to invest in reskilling programs or hire specialists who can bridge technical and regulatory knowledge.\n\nLooking ahead, several developments will shape the future of human oversight in AI. Academic research is exploring automated monitoring tools that can flag when an AI\u2019s confidence is low, potentially reducing the need for constant human review. Policy makers are drafting frameworks that outline the responsibilities of AI developers, operators, and overseers, aiming to standardize HITL practices across industries.\n\nThe next few months will likely see pilot programs testing new oversight models, the release of industry\u2011specific guidelines, and the emergence of certification schemes for AI oversight professionals. Stakeholders will need to monitor how these initiatives affect workforce dynamics, regulatory compliance, and the overall reliability of AI systems.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Conversation",
-          "url": "https://theconversation.com/as-ai-takes-on-more-tasks-what-happens-when-people-have-to-jump-in-to-clean-up-after-it-292340"
-        }
-      ],
-      "original_url": "https://theconversation.com/as-ai-takes-on-more-tasks-what-happens-when-people-have-to-jump-in-to-clean-up-after-it-292340",
-      "guid": "tag:theconversation.com,2011:article/292340"
-    },
     "bbc_f336af08": {
       "id": "bbc_f336af08",
       "title": "Russia accuses Ukraine of attacking oil refinery after Zelensky says strikes to resume",
@@ -15999,32 +15879,153 @@
       ],
       "original_url": "https://www.irishtimes.com/ireland/2026/12/11/taoiseach-to-unveil-65-billion-economic-plan-for-northwest/",
       "guid": "https://www.irishtimes.com/ireland/2026/12/11/taoiseach-to-unveil-65-billion-economic-plan-for-northwest/"
+    },
+    "berkeleyuniv_62a205b0": {
+      "id": "berkeleyuniv_62a205b0",
+      "title": "Transforming healthcare for Afghan immigrants",
+      "category": "Science",
+      "source": "berkeleyuniv",
+      "time": "2026-12-12T05:37:49",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://news.berkeley.edu/wp-content/uploads/2026/12/Graduation-Pic_Afghan-Clinic-Team-1024x683.jpg",
+      "content": "A grassroots clinic founded by Berkeley alum Nazineen Kandahari is now influencing national research and training a new generation of healthcare providers for Afghan immigrants. [1]\n\nThe clinic\u2019s work addresses gaps in care for Afghan refugees and informs research priorities that could shape policy and practice.\n\nThe clinic was founded by Kandahari. [1]\n\nAfghan immigrants in the United States often face barriers to healthcare, including language obstacles and unfamiliarity with the U.S. system.\n\nGrassroots clinics like Kandahari's play a crucial role in bridging these gaps by offering culturally tailored services and community outreach.\n\nThe clinic\u2019s work is shaping national research. [1]\n\nIn addition, the clinic supports a new generation of healthcare providers. [1]\n\nStakeholders include Afghan immigrants, healthcare providers, researchers, and policy makers.\n\nThe clinic\u2019s influence on research could lead to better evidence\u2011based interventions tailored to Afghan communities.\n\nPotential implications include improved health outcomes, more inclusive research, and expanded training opportunities.\n\nThe clinic is expected to continue its work, but specific future plans are not yet announced.\n\nThe story was first reported by Berkeley News, which highlighted the clinic\u2019s impact on both clinical practice and research. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "UC Berkeley News",
+          "url": "https://publichealth.berkeley.edu/articles/spotlight/alumni/transforming-healthcare-for-afghan-immigrants"
+        }
+      ],
+      "original_url": "https://publichealth.berkeley.edu/articles/spotlight/alumni/transforming-healthcare-for-afghan-immigrants",
+      "guid": "https://news.berkeley.edu/?p=143475"
+    },
+    "france24_5eaa3a14": {
+      "id": "france24_5eaa3a14",
+      "title": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+      "category": "World",
+      "source": "france24",
+      "time": "2026-12-12T05:37:51",
+      "read": "1 min read",
+      "mode": "long",
+      "image": "https://s.france24.com/media/display/3be3ad8c-f5a9-11f1-a5ba-af8654021c81/w:1024/p:16x9/2026-12-08T105505Z-1825930482-RC2M3PA6JFXC-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg",
+      "content": "Ukrainian President Volodymyr\u202fZelensky on Friday publicly endorsed a pair of holiday ceasefires announced by Russia\u2019s Kremlin and U.S. President Donald\u202fTrump, calling the pause a chance to negotiate lasting peace.\u202f[1]\n\nThe endorsement marks a modest shift in the conflict, as Zelensky has previously resisted Russian proposals for temporary halts. The truce could provide a brief window for diplomatic talks and humanitarian relief, according to the president\u2019s remarks.\u202f[1]\n\nOn Friday, Zelensky said he backed the ceasefires that the Kremlin and Trump had announced. He described the truce as \u201ca good opportunity to stop the war and negotiate a lasting peace.\u201d\u202f[1]\n\nThe war in Ukraine began in 2014 when Russia annexed Crimea and escalated into a full\u2011scale invasion in February\u202f2022. Ceasefires have historically been used to pause fighting for humanitarian reasons or to negotiate. The holiday ceasefires announced by Russia and Trump are part of a broader diplomatic effort to reduce hostilities.\n\nTrump\u2019s attempts to wind down fighting in Ukraine have included proposals for temporary pauses, often tied to holidays or other symbolic dates. The recent ceasefires are the latest in a series of such initiatives.\n\nThe primary stakeholders are the Ukrainian government, the Russian government, the U.S. administration, and civilians in the conflict zones. The ceasefires could influence the strategic calculations of all parties involved.\n\nZelensky\u2019s endorsement may signal a willingness to engage in negotiations, potentially altering the dynamics between Kyiv, Moscow, and Washington. It could also affect the perception of the ceasefires\u2019 credibility among the international community.\n\nThe next steps will involve the implementation of the ceasefires, monitoring by international observers, and the initiation of diplomatic discussions. The outcome of these actions will determine whether the pause can lead to substantive progress toward a lasting peace.\u202f[1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "France 24",
+          "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
+        }
+      ],
+      "original_url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
+      "guid": "ccdf15d6-f5ab-11f1-8c48-bb713129fac3"
+    },
+    "cna_b59d0ea7": {
+      "id": "cna_b59d0ea7",
+      "title": "Texas power demand could triple over next six years on data center boom, grid operator says - CNA",
+      "category": "World",
+      "source": "cna",
+      "time": "2026-12-12T05:37:54",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Flag_of_Texas.svg/960px-Flag_of_Texas.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "content": "Texas power demand could triple over the next six years, according to a grid operator, citing a rapid expansion of data centers in the state.\u202f[1]\n\nThe potential tripling of electricity consumption would place unprecedented pressure on the state\u2019s power system, affecting reliability, infrastructure investment, and the cost of electricity for consumers and businesses alike.\n\nThe grid operator\u2019s statement was released in a brief communication that highlighted the growing concentration of data centers in Texas and the associated rise in electricity usage. The operator noted that the current trajectory of the data center industry could drive demand to levels that are three times higher than today\u2019s baseline over a six\u2011year horizon.\n\nData centers are large facilities that house servers and networking equipment to support cloud computing, streaming services, and other digital services. They require continuous power to run servers, cooling systems, and backup generators, making them among the most energy\u2011intensive commercial operations. In recent years, Texas has become a preferred location for new data center construction because of its abundant natural gas supply, relatively low electricity rates, and a regulatory environment that encourages investment.\n\nThe state\u2019s electric grid is operated by a single, independent system operator that manages the flow of power across a network that is largely isolated from the national grid. This structure gives the operator full responsibility for maintaining supply and demand balance, ensuring reliability, and coordinating infrastructure upgrades. The operator\u2019s assessment reflects the long\u2011term planning required to keep the grid stable as consumption patterns evolve.\n\nStakeholders most directly affected by this projected surge include the data center industry, which will need to secure additional power capacity and may face higher procurement costs; residential and commercial customers, who could experience higher rates if the grid must expand or upgrade; and the grid operator itself, which must plan and finance new generation, transmission, and distribution assets. Regulators and policymakers will also be involved as they consider incentives, tariffs, and environmental regulations that could influence how the demand growth is managed.\n\nIf demand does indeed triple, the grid will likely need significant investment in new generation capacity, transmission lines, and storage solutions to accommodate the higher load. The operator may also need to implement demand\u2011response programs or other operational measures to mitigate peak usage. The increased load could accelerate the adoption of renewable energy sources, as the grid seeks to meet higher demand while reducing carbon emissions, but it could also raise concerns about the environmental impact of new fossil\u2011fuel plants.\n\nThe available reporting does not specify the exact measures the grid operator plans to take, the timeline for infrastructure upgrades, or the projected cost implications for consumers. As the data center boom continues, stakeholders will need to monitor forthcoming studies, regulatory filings, and investment plans that will outline how the grid will adapt to the projected demand increase.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "CNA (Singapore)",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWh6TkFZcnFoX0NWUnpRUHNiTkJad0hQZVBVekhkNjdJNnVHa0Nqb0hsS3pLTHo2UzRoelEwdFJrbUJwU2g1OU5zNzVNN0ZneGZwS3JwVzczblY0a1d2QzJaXzl0UFRWbEFlT3BPM21TYkphY2VMSjJ6dktQaHcyUkFDbnpGTElsTWtSWTM0OGdaT29XcmxEX015aVBoNGMyM3FUODdLck4?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWh6TkFZcnFoX0NWUnpRUHNiTkJad0hQZVBVekhkNjdJNnVHa0Nqb0hsS3pLTHo2UzRoelEwdFJrbUJwU2g1OU5zNzVNN0ZneGZwS3JwVzczblY0a1d2QzJaXzl0UFRWbEFlT3BPM21TYkphY2VMSjJ6dktQaHcyUkFDbnpGTElsTWtSWTM0OGdaT29XcmxEX015aVBoNGMyM3FUODdLck4?oc=5",
+      "guid": "CBMiqAFBVV95cUxQMWh6TkFZcnFoX0NWUnpRUHNiTkJad0hQZVBVekhkNjdJNnVHa0Nqb0hsS3pLTHo2UzRoelEwdFJrbUJwU2g1OU5zNzVNN0ZneGZwS3JwVzczblY0a1d2QzJaXzl0UFRWbEFlT3BPM21TYkphY2VMSjJ6dktQaHcyUkFDbnpGTElsTWtSWTM0OGdaT29XcmxEX015aVBoNGMyM3FUODdLck4"
+    },
+    "dw_2a2a4b73": {
+      "id": "dw_2a2a4b73",
+      "title": "India news: Modi's Toronto rally draws thousands, also protesters",
+      "category": "World",
+      "source": "dw",
+      "time": "2026-12-12T05:38:06",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://static.dw.com/image/80206474_6.jpg",
+      "content": "Modi\u2019s rally in Toronto drew thousands of supporters, while Sikh protesters denounced his visit.\u202f[1]\n\nThe event underscores the influence of the Indian diaspora in Canada and the ongoing diplomatic engagement between the two countries.\u202f[1]\n\nModi arrived in Toronto and addressed a crowd of thousands.\u202f[1] He praised Canadian counterpart Mark\u202fCarney for rebuilding relations between the two nations.\u202f[1] Sikh protesters denounced his visit.\u202f[1]\n\nThe rally was attended by supporters of Modi and also by Sikh protesters.\u202f[1] The event took place in Toronto, a city with a large Indian community.\u202f[1]\n\nNarendra\u202fModi has visited Canada on previous occasions, engaging with the Indian community and Canadian officials.\n\nMark\u202fCarney, who has served as Governor of the Bank of Canada, is now the Canadian finance minister.\n\nCanada and India have sought to strengthen economic and strategic ties in recent years, with both governments expressing interest in expanding cooperation.\n\nThe Sikh community in Canada has a history of protesting Modi\u2019s visits, citing concerns over his policies in India.\n\nThe Indian government views the rally as a sign of continued support from the diaspora and an opportunity to reinforce diplomatic ties.\n\nThe Canadian government may view the event as a chance to demonstrate its openness to Indian leaders while balancing domestic concerns.\n\nSikh protesters are concerned about human rights issues in India and seek to raise awareness among Canadian audiences.\n\nThe rally may signal a strengthening of India\u2011Canada relations, potentially leading to increased trade and investment.\n\nThe protests highlight ongoing tensions over human rights and political freedoms in India, which could affect diplomatic engagement.\n\nFuture visits by Modi or Canadian officials, responses from the Sikh community, and any new agreements between the two countries will be key developments to follow.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Deutsche Welle",
+          "url": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "original_url": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf",
+      "guid": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf"
+    },
+    "abcau_b75cfbb1": {
+      "id": "abcau_b75cfbb1",
+      "title": "Treaty body vows to celebrate every anniversary despite Jess Wilson plan - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+      "category": "World",
+      "source": "abcau",
+      "time": "2026-12-12T05:38:16",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28326%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27166%27%20cy%3D%27215%27%20r%3D%27140%27%20fill%3D%27hsl%286%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "A treaty\u2011monitoring body announced that it will celebrate every anniversary of the treaty it oversees, even though a plan presented by Jess\u202fWilson has been rejected.\u202f[1]\n\nThe decision underscores the body\u2019s commitment to maintaining a tradition of public recognition for the treaty\u2019s milestones, while also signaling a willingness to proceed despite opposition from key stakeholders. The move may affect how the treaty\u2019s member states and associated civil\u2011society groups view the body\u2019s priorities and its willingness to accommodate dissenting proposals.\n\nDuring a recent meeting, the treaty body\u2019s leadership declared that each anniversary will be marked with a formal ceremony and accompanying publications. The announcement came after Jess\u202fWilson, a prominent advocate for a different commemorative approach, presented a plan that the body deemed incompatible with its established protocols. The specifics of Wilson\u2019s proposal were not disclosed in the reporting.\n\nTreaty bodies are groups of experts appointed by the parties to a treaty to monitor compliance and provide recommendations. They routinely observe anniversaries to highlight progress, raise public awareness, and reaffirm commitments. Celebrations can include conferences, reports, and outreach campaigns aimed at both policymakers and the general public.\n\nJess\u202fWilson\u2019s involvement suggests that there is a faction within the treaty\u2019s community that seeks alternative ways to mark its anniversaries\u2014perhaps with a focus on accountability or a shift in messaging. The lack of detail about Wilson\u2019s plan means that the broader implications for the treaty\u2019s governance remain unclear.\n\nThe primary stakeholders are the treaty body itself, its member states, and the civil\u2011society actors who rely on the body\u2019s reports. By choosing to proceed with its own celebratory agenda, the body may reinforce its independence but could also deepen divisions with those who feel their perspectives are being sidelined.\n\nThe decision may have limited immediate practical impact, but it signals a broader tension between institutional tradition and evolving stakeholder expectations. If the treaty body continues to push its own agenda, it could influence how future anniversaries are framed and how dissenting voices are incorporated into the treaty\u2019s public life.\n\nObservers will likely monitor the next anniversary event for indications of how the treaty body balances its celebratory objectives with the need to address concerns raised by figures such as Jess\u202fWilson. The outcome may shape future negotiations over commemorative practices and the body\u2019s relationship with its constituency.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "ABC News (Australia)",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONi1Cci1LVVZpbWtKUEdnRHl0QXZaZ1c5SlVIcmRXeE1MS2hrVEVRRF93LTA0enJKQVlodG9rd3U4amtWSjJ5cGg3YlhOd1hyenVQcVlUVF9JTWl3cmZQNmduUzNCaHpzYUhwLXctUWNhZXUxdEdzQWZoeW9DNlIwQkFHSThHZ0xrbXZNZVY5d0Z4VDY0SzZGYWVYM0hqU0JVQmJFM2hjaVRnRzA?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONi1Cci1LVVZpbWtKUEdnRHl0QXZaZ1c5SlVIcmRXeE1MS2hrVEVRRF93LTA0enJKQVlodG9rd3U4amtWSjJ5cGg3YlhOd1hyenVQcVlUVF9JTWl3cmZQNmduUzNCaHpzYUhwLXctUWNhZXUxdEdzQWZoeW9DNlIwQkFHSThHZ0xrbXZNZVY5d0Z4VDY0SzZGYWVYM0hqU0JVQmJFM2hjaVRnRzA?oc=5",
+      "guid": "CBMiqwFBVV95cUxONi1Cci1LVVZpbWtKUEdnRHl0QXZaZ1c5SlVIcmRXeE1MS2hrVEVRRF93LTA0enJKQVlodG9rd3U4amtWSjJ5cGg3YlhOd1hyenVQcVlUVF9JTWl3cmZQNmduUzNCaHpzYUhwLXctUWNhZXUxdEdzQWZoeW9DNlIwQkFHSThHZ0xrbXZNZVY5d0Z4VDY0SzZGYWVYM0hqU0JVQmJFM2hjaVRnRzA"
+    },
+    "npr_80d2a774": {
+      "id": "npr_80d2a774",
+      "title": "Inside one company's plans to mass-produce nuclear power",
+      "category": "Science",
+      "source": "npr",
+      "time": "2026-12-12T05:38:26",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x2531+0+276/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG",
+      "content": "Aalo Atomics, a startup headquartered in Austin, has announced plans to begin mass\u2011producing nuclear power plants within the next few years.\u202f[1]\n\nThe company\u2019s ambition could reshape the United States\u2019 energy landscape by adding a new, low\u2011carbon source of electricity that promises faster deployment than traditional reactors.\n\nDuring a press briefing in Austin, Aalo Atomics\u2019 CEO outlined a timeline that targets the first commercial units in the next five to seven years.\u202f[1] The presentation emphasized a modular approach that would allow the company to scale production quickly and reduce the capital intensity of each plant.\n\nNuclear power has long been a mainstay of the U.S. grid, but conventional reactors are large, expensive, and require construction periods that can stretch into a decade or more.\u202f[1] The industry has been exploring smaller, factory\u2011built modules as a way to cut both time and cost.\n\nAalo Atomics\u2019 strategy involves prefabricating reactor components in a controlled factory environment and then assembling them on site. This method is intended to streamline construction, lower labor requirements, and enhance safety by minimizing on\u2011site work.\n\nThe company\u2019s entry into the market comes at a time when utilities, investors, and policymakers are increasingly interested in advanced nuclear technologies.\u202f[1] The potential for a new supply chain could shift competitive dynamics and open opportunities for partnerships with existing power producers.\n\nThe U.S. Department of Energy has indicated support for advanced reactor designs, offering funding and regulatory guidance that could benefit Aalo Atomics as it seeks certification.\u202f[1]\n\nIf the company succeeds, mass production of modular reactors could bring nuclear energy\u2019s cost down to a level that competes with renewables and natural gas, thereby expanding the portfolio of clean energy options available to the grid.\n\nNonetheless, the path to commercial deployment is fraught with regulatory hurdles.\u202f[1] The Nuclear Regulatory Commission requires rigorous safety and environmental reviews, and public skepticism about nuclear projects remains a significant obstacle.\n\nIn the coming months, Aalo Atomics is expected to file a design certification application with the Nuclear Regulatory Commission. The company will also likely pursue agreements with established utilities to secure early customers and demonstrate the viability of its technology.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump"
+        }
+      ],
+      "original_url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+      "guid": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump"
     }
   },
   "featured": {
-    "hero": "france24_e60ca30e",
+    "hero": "berkeleyuniv_62a205b0",
     "stack": [
-      "nasa_9e0bbe95",
-      "csmonitor_797101cc",
-      "aljazeera_40769dd9"
+      "france24_5eaa3a14",
+      "cna_b59d0ea7",
+      "dw_2a2a4b73"
     ],
     "latest": [
+      "dw_2a2a4b73",
+      "cna_b59d0ea7",
+      "france24_5eaa3a14",
+      "france24_e60ca30e",
       "aljazeera_40769dd9",
-      "csmonitor_797101cc",
-      "nasa_9e0bbe95",
-      "npr_87ed7cf3",
-      "bbc_97b00f2f",
-      "bbc_aca23359"
+      "csmonitor_797101cc"
     ],
     "world": [
-      "france24_e60ca30e",
-      "csmonitor_797101cc",
-      "aljazeera_40769dd9",
-      "abcau_b57effc4"
+      "france24_5eaa3a14",
+      "cna_b59d0ea7",
+      "dw_2a2a4b73",
+      "abcau_b75cfbb1"
     ]
   },
   "categoryIndex": {
     "News": [
+      "npr_87ed7cf3",
       "cjr_b9bc42f5",
       "ap_b263b432",
       "pbs_96e3d121",
@@ -16033,10 +16034,11 @@
       "fullfact_eb91d379",
       "cjr_5508866c",
       "snopes_27c39b3d",
-      "npr_17ada570",
-      "cjr_b10d5189"
+      "npr_17ada570"
     ],
     "World": [
+      "abcau_b75cfbb1",
+      "bbc_97b00f2f",
       "irishtimes_3588be76",
       "abcau_b57effc4",
       "bangkokpost_623e5a32",
@@ -16044,9 +16046,7 @@
       "smh_c4810a61",
       "csmonitor_96faf64d",
       "abcau_2d7fecd1",
-      "aljazeera_8614de41",
-      "irishtimes_96f116b1",
-      "cna_74cd12b6"
+      "aljazeera_8614de41"
     ],
     "Politics": [
       "bbc_de34aa05",
@@ -16073,6 +16073,7 @@
       "googlenews_07d08b8d"
     ],
     "Health": [
+      "bbc_aca23359",
       "googlenews_d242de8a",
       "bbc_a2b45cad",
       "bbc_c00c0e71",
@@ -16081,10 +16082,11 @@
       "googlenews_704b3f9d",
       "bbc_41cdbde5",
       "bbc_b1954ced",
-      "bbc_1ce15104",
-      "googlenews_c985cbf7"
+      "bbc_1ce15104"
     ],
     "Science": [
+      "npr_80d2a774",
+      "nasa_9e0bbe95",
       "nature_d2b11bfa",
       "nasa_77662b60",
       "nasa_f9d70f10",
@@ -16092,9 +16094,7 @@
       "nasa_066b80e5",
       "npr_5c72bb57",
       "nature_fc27ee43",
-      "bbc_d6f7817a",
-      "berkeleyuniv_e3f9f1c2",
-      "nature_0feecf49"
+      "bbc_d6f7817a"
     ],
     "Business": [
       "marketwatch_4af18c13",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "French clubs enjoy an unbeaten night in Europe",
+  "breaking": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
   "events": [
     {
       "title": "Israel\u2019s Eisenkot announces \u2018emergency government\u2019 to oust Netanyahu",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "Twin Cyclones, Opposite Spin",
+    "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting",
     "French clubs enjoy an unbeaten night in Europe",
-    "The best Christmas gift ideas for teen girls, according to two teen girls - SMH.",
-    "How We Earn Trust"
+    "Transforming healthcare for Afghan immigrants",
+    "Twin Cyclones, Opposite Spin"
   ]
 }
