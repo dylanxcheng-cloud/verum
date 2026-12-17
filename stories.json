@@ -1,105 +1,5 @@
 {
   "stories": {
-    "guardian_2b431447": {
-      "id": "guardian_2b431447",
-      "title": "No action to be taken against wife of PM\u2019s aide over Palestine Action post",
-      "category": "Politics",
-      "source": "guardian",
-      "time": "2026-10-18T04:03:23",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/d4ab1c134c4c8f31bad2e66b87319575193984da/1256_787_1826_1461/master/1826.jpg?width=140&quality=85&auto=format&fit=max&s=2abb77454d54086035cd503990bf8f54",
-      "content": "Sarah Helm, the wife of the prime minister\u2019s national security adviser, will face no legal action after a tweet praising the banned protest group Palestine Action was found not to meet the criminal threshold. [1]\n\nThe decision, announced by the relevant authorities, underscores the limits of criminal liability for political commentary and highlights the scrutiny faced by public figures and their families. [1]\n\nOn Thursday, Helm posted on X: \u201cGod help us authors who support Palestine and Palestine Action.\u201d The tweet was flagged for potential support of the banned protest group Palestine Action. [1]\n\nAuthorities reviewed the content and concluded that the tweet did not meet the legal definition of criminal support for an extremist organization. [1]\n\nAs a result, no further action will be taken against Helm, who is a journalist and author married to Jonathan Powell, the prime minister\u2019s national security adviser. [1]\n\nPalestine Action is a protest group that has been banned in the UK for organising demonstrations that the government deems extremist.\n\nThe national security adviser, Jonathan Powell, is a senior official responsible for advising the prime minister on security matters.\n\nThe criminal threshold for supporting extremist groups in the UK requires evidence of intent to facilitate the group's activities, which was not found in Helm\u2019s tweet.\n\nThe case draws attention to the intersection of free speech, political activism, and national security. Journalists, activists, and the public may view the decision as a reaffirmation of legal boundaries.\n\nThe decision may also influence how future social media posts by relatives of government officials are monitored and assessed.\n\nThe ruling suggests that brief expressions of support for a banned group may not automatically trigger criminal proceedings, provided they lack actionable intent.\n\nThe authorities will likely continue to monitor social media for content that could cross the criminal threshold, and any future allegations will be evaluated on a case\u2011by\u2011case basis.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/politics/2026/oct/17/sarah-helm-jonathan-powell-palestine-action"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/politics/2026/oct/17/sarah-helm-jonathan-powell-palestine-action",
-      "guid": "https://www.theguardian.com/politics/2026/oct/17/sarah-helm-jonathan-powell-palestine-action"
-    },
-    "googlenews_6c926ebd": {
-      "id": "googlenews_6c926ebd",
-      "title": "Ohio State's gritty road win came with a great cost. Now the Buckeyes have to try to survive without star QB Julian Sayin - Yahoo Sports",
-      "category": "Sports",
-      "source": "googlenews",
-      "time": "2026-10-18T04:03:31",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2846%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27406%27%20cy%3D%27305%27%20r%3D%27140%27%20fill%3D%27hsl%2886%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
-      "content": "Ohio State\u2019s narrow road victory over Indiana came at a steep price: star quarterback Julian\u202fSayin is out for several weeks with a shoulder injury. [1]\n\nThe loss of Sayin threatens to derail the Buckeyes\u2019 season and forces head coach Ryan\u202fDay to confront his toughest challenge yet. [1]\n\nIn the game, Ohio State edged Indiana on the road, but Sayin sustained a shoulder injury that will sideline him for weeks. [1]\n\nSayin\u2019s shoulder injury is expected to keep him out for several weeks, according to reports. [1]\n\nIndiana\u2019s defeat marked the Hoosiers\u2019 first loss in almost two years, a rare setback for the program. [1]\n\nOhio State has long relied on a strong quarterback to drive its offense; Day has built his reputation on QB excellence. [1]\n\nWithout Sayin, the Buckeyes\u2019 offense will have to adjust, and the coaching staff faces pressure to find a suitable replacement. [1]\n\nThe injury could reduce Ohio State\u2019s offensive production, forcing the team to rely on backup quarterbacks and altering game plans. [1]\n\nOhio State\u2019s standing in the Big\u202fTen and its bowl prospects may be affected by the loss of its starting quarterback. [1]\n\nThe team will announce a recovery timeline for Sayin, and the next game will test the backup quarterback\u2019s readiness while the coaching staff decides on a replacement strategy. [1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdW1xOGl1OG9EdzFvY2RFZjlXRUEwamFrRVl3TFNCcm4xaHdsY1djUEExSEs1Vlp5cGd3RTB6ZFIxbVdUNDc2WkRWckQ4Z19kR1J3RnVUZ0dOMEdqb196V2xKdWd4bDlaZ09neXdYWFBPUGpNdnhEZ3NhbE9JRDlvd0xxQnNtOEtOOHFuNzliUzN2TXhKckFDNnB6VmsxMXQySUdXSGlhcEJvSXAtSUZPTWhBeFRMTWl4Ynd4QllpalNqWm81VDREbTBKUE10aGZuZnV0NVlRdmhjOGJVUWt5TGlGTUg3blNLTUt2TGFjSDhTNFdSZzBCYXFlRHVGdGtFNFY4YVBuVzhaMTRS?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdW1xOGl1OG9EdzFvY2RFZjlXRUEwamFrRVl3TFNCcm4xaHdsY1djUEExSEs1Vlp5cGd3RTB6ZFIxbVdUNDc2WkRWckQ4Z19kR1J3RnVUZ0dOMEdqb196V2xKdWd4bDlaZ09neXdYWFBPUGpNdnhEZ3NhbE9JRDlvd0xxQnNtOEtOOHFuNzliUzN2TXhKckFDNnB6VmsxMXQySUdXSGlhcEJvSXAtSUZPTWhBeFRMTWl4Ynd4QllpalNqWm81VDREbTBKUE10aGZuZnV0NVlRdmhjOGJVUWt5TGlGTUg3blNLTUt2TGFjSDhTNFdSZzBCYXFlRHVGdGtFNFY4YVBuVzhaMTRS?oc=5",
-      "guid": "CBMijAJBVV95cUxNdW1xOGl1OG9EdzFvY2RFZjlXRUEwamFrRVl3TFNCcm4xaHdsY1djUEExSEs1Vlp5cGd3RTB6ZFIxbVdUNDc2WkRWckQ4Z19kR1J3RnVUZ0dOMEdqb196V2xKdWd4bDlaZ09neXdYWFBPUGpNdnhEZ3NhbE9JRDlvd0xxQnNtOEtOOHFuNzliUzN2TXhKckFDNnB6VmsxMXQySUdXSGlhcEJvSXAtSUZPTWhBeFRMTWl4Ynd4QllpalNqWm81VDREbTBKUE10aGZuZnV0NVlRdmhjOGJVUWt5TGlGTUg3blNLTUt2TGFjSDhTNFdSZzBCYXFlRHVGdGtFNFY4YVBuVzhaMTRS"
-    },
-    "bbc_71f3a56d": {
-      "id": "bbc_71f3a56d",
-      "title": "European diplomats attacked by Israeli settlers in West Bank",
-      "category": "World",
-      "source": "bbc",
-      "time": "2026-10-18T04:04:08",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/15c7/live/4f318350-ca52-11f1-852c-2b93a8fc4799.jpg",
-      "content": "European diplomats were attacked by Israeli settlers in the West Bank, according to reports. [1]\n\nThe incident has drawn a sharp response from the Israeli military, which condemned the violence, while the prime minister's office has dismissed the allegations as part of a smear campaign. [2][3]\n\nThe attack involved European diplomats who were reportedly targeted by Israeli settlers in the West Bank. The specifics of the assault, including the number of attackers and the nature of the injuries, have not been fully disclosed. [1]\n\nThe Israeli military issued a statement condemning the violence and reaffirming its commitment to protecting diplomatic personnel in the region. [2]\n\nIn contrast, the prime minister's office responded by labeling the incident as a smear campaign, implying that the allegations may be politically motivated or fabricated. [3]\n\nThe West Bank has long been a flashpoint for tensions between Israeli settlers and Palestinian residents, with occasional clashes involving security forces.\n\nDiplomatic missions in the West Bank are typically protected under international law, and attacks on diplomats are considered violations of the Vienna Convention on Diplomatic Relations.\n\nThe Israeli military, responsible for security in the West Bank, routinely issues statements on incidents involving foreign personnel.\n\nEuropean diplomats, the Israeli military, the prime minister's office, and the broader European diplomatic community are all directly affected by the incident.\n\nIf the attack is confirmed, it could strain Israel's relations with European partners and raise questions about the safety of diplomatic staff in contested areas.\n\nThe incident may influence diplomatic relations between Israel and European states, potentially prompting calls for increased security measures or diplomatic protests.\n\nThe Israeli military and the prime minister's office are expected to release further details, and European diplomatic missions may issue statements or seek additional security. The outcome of any investigations will likely shape future diplomatic engagement.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c962ydpmjm3zo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/c962ydpmjm3zo?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/c962ydpmjm3zo#0"
-    },
-    "dw_f031668e": {
-      "id": "dw_f031668e",
-      "title": "Is Germany's eight-hour workday under threat?",
-      "category": "World",
-      "source": "dw",
-      "time": "2026-10-18T10:45:30",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://static.dw.com/image/76403942_6.jpg",
-      "content": "Germany\u2019s long\u2011standing eight\u2011hour workday may be under threat as the CDU/CSU and SPD clash over reforms to the Working Hours Act.\u202f[1]\n\nThe debate centers on whether to allow longer workdays, alter collective bargaining, and change worker protection rules.\u202f[1]\n\nThe CDU/CSU and SPD are locked in a dispute over reforms to the Working Hours Act.\u202f[1] The core of the disagreement involves workplace flexibility, collective bargaining agreements, and worker protection rules.\u202f[1]\n\nThe Working Hours Act has historically set limits on daily and weekly working hours in Germany, ensuring an eight\u2011hour standard.\n\nThe act also governs overtime, rest periods, and collective bargaining frameworks, forming the backbone of German labor law.\n\nThe current political coalition includes the CDU/CSU and SPD, making the reform debate a central issue in the government's agenda.\n\nEmployers may seek greater flexibility to adjust hours, while unions and workers worry about erosion of protections.\n\nCollective bargaining agreements, which set sector\u2011specific terms, could be altered under the proposed reforms.\n\nIf reforms pass, workers could face longer daily hours, potentially up to 12 hours straight, raising concerns about health and work\u2011life balance.\u202f[1]\n\nThe debate reflects broader tensions between economic competitiveness and labor rights in Germany.\n\nThe next parliamentary session will decide the fate of the reforms, with deadlines and public consultations pending.\n\nThe reforms will need to pass through both houses of parliament and may be subject to judicial review, ensuring that any changes align with constitutional labor protections.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Deutsche Welle",
-          "url": "https://www.dw.com/en/is-germany-s-eight-hour-workday-under-threat/a-79680984?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "original_url": "https://www.dw.com/en/is-germany-s-eight-hour-workday-under-threat/a-79680984?maca=en-rss-en-all-1573-rdf",
-      "guid": "https://www.dw.com/en/is-germany-s-eight-hour-workday-under-threat/a-79680984?maca=en-rss-en-all-1573-rdf"
-    },
-    "pbs_8afc88ad": {
-      "id": "pbs_8afc88ad",
-      "title": "Houthi strikes on Saudi Arabia show the Yemeni rebels' growing strength",
-      "category": "News",
-      "source": "pbs",
-      "time": "2026-10-18T10:45:34",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/2026-10-15T212527Z_1085631897_RC2X3OAGPSOC_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1024x632.jpg",
-      "content": "Houthi rebels in Yemen have continued to grow stronger despite repeated punitive air raids by a coalition that includes Saudi Arabia, the United Arab Emirates, the United States, Britain, and Israel over the past decade.\u202f[1]\n\nThe pattern of air strikes, intended to weaken the rebels, has instead coincided with their increasing resilience, raising questions about the coalition\u2019s approach to ending the conflict.\u202f[1]\n\nThroughout the last decade, the coalition has carried out numerous air raids targeting Houthi positions and infrastructure.\u202f[1] The rebels, however, have not been subdued; reports indicate they have expanded their operational capacity.\u202f[1]\n\nThe Houthi movement, also known as Ansar Allah, emerged in the 1990s and has controlled large parts of Yemen since 2014. The coalition was formed in 2015 to support the internationally recognized government of President Hadi.\n\nThe coalition\u2019s air campaign has been described as \u201cpunishing\u201d and aimed at crippling the rebels\u2019 ability to wage war.\u202f[1] The strategy relies on sustained aerial bombardment to degrade the rebels\u2019 infrastructure and supply lines.\n\nYemen\u2019s civilian population bears the brunt of the air raids, suffering casualties and displacement. The coalition countries justify their actions as necessary to restore stability and protect their borders. The Houthi rebels claim they are defending their homeland against foreign aggression.\n\nThe continued escalation suggests that heavy aerial bombardment may not achieve its intended deterrent effect and could instead reinforce the rebels\u2019 resolve. Analysts argue that without addressing the underlying political grievances, the conflict may persist.\n\nThe coalition\u2019s strategy may be reassessed in light of the rebels\u2019 growing strength, and diplomatic efforts could seek new avenues for a political settlement.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/houthi-strikes-on-saudi-arabia-show-the-yemeni-rebels-growing-strength"
-        }
-      ],
-      "original_url": "https://www.pbs.org/newshour/world/houthi-strikes-on-saudi-arabia-show-the-yemeni-rebels-growing-strength",
-      "guid": "https://www.pbs.org/newshour/world/houthi-strikes-on-saudi-arabia-show-the-yemeni-rebels-growing-strength"
-    },
     "bangkokpost_c5b44598": {
       "id": "bangkokpost_c5b44598",
       "title": "France counts cost of violent protests, 1,800 arrested",
@@ -15999,32 +15899,133 @@
       ],
       "original_url": "https://www.japantimes.co.jp/news/2026/12/17/world/saudi-nuclear-deal-trump/",
       "guid": "https://www.japantimes.co.jp/article/650475/"
+    },
+    "irishtimes_ff96e9cf": {
+      "id": "irishtimes_ff96e9cf",
+      "title": "New law may deprive homeless people of access to emergency shelter, Minister warned",
+      "category": "World",
+      "source": "irishtimes",
+      "time": "2026-12-17T21:56:49",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://www.irishtimes.com/resizer/v2/SWPLBAEQ3JBKTPFXXG2PK4NUCQ.jpg?auth=d30d0af63da74dd82e54568f39473bddc7e8c305bb421577f876f353cdb08749&smart=true&width=630&height=350",
+      "content": "New law may deprive homeless people of access to emergency shelter, Minister warned. [1]\n\nThe proposed legislation has raised concerns among legal aid providers, who argue that cutting emergency shelter access could leave vulnerable populations without safe housing during the coldest months.\n\nJames Browne, the Minister responsible for the draft bill, announced the proposal, and law centres responded by urging him not to proceed or to postpone the legislation until after the winter period. [1]\n\nLaw centres are community-based legal services that offer free advice and representation to disadvantaged groups.\n\nEmergency shelters provide temporary accommodation for people who lack permanent housing.\n\nHomeless individuals, shelter operators, and the broader community could be affected by changes to shelter availability.\n\nIf the bill is enacted without safeguards, the reduction in emergency shelter capacity could exacerbate the challenges faced by homeless people during winter, potentially increasing exposure to cold and related health risks.\n\nThe Minister may consider the advice from law centres, and the draft legislation could be delayed until after the winter season. The next steps will likely involve further consultation and potential amendments to the bill.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Irish Times",
+          "url": "https://www.irishtimes.com/ireland/2026/12/17/new-law-may-deprive-homeless-people-of-access-to-emergency-shelter-minister-warned/"
+        }
+      ],
+      "original_url": "https://www.irishtimes.com/ireland/2026/12/17/new-law-may-deprive-homeless-people-of-access-to-emergency-shelter-minister-warned/",
+      "guid": "https://www.irishtimes.com/ireland/2026/12/17/new-law-may-deprive-homeless-people-of-access-to-emergency-shelter-minister-warned/"
+    },
+    "bbc_6f69bc7e": {
+      "id": "bbc_6f69bc7e",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "category": "Science",
+      "source": "bbc",
+      "time": "2026-12-17T21:57:57",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg",
+      "content": "At least 13 people were killed when a mudslide in the Peruvian Andes buried houses in a three\u2011storey torrent of mud and rocks [1].\n\nThe incident highlights the vulnerability of Andean communities to extreme weather, especially during El\u202fNi\u00f1o years, and underscores the need for stronger disaster preparedness and response.\n\nThe landslip occurred in the Peruvian Andes in recent days, when heavy rainfall triggered a sudden collapse of a slope. The torrent of mud and rocks, described as a three\u2011storey wall, swept through a cluster of homes, burying them and killing at least 13 residents [1].\n\nThe source notes that the landslip was caused by excessive rain exacerbated by El\u202fNi\u00f1o, which has historically increased precipitation in the region [1].\n\nThe Andes are the world\u2019s longest continental mountain range, with steep slopes that can become unstable when saturated with water. Peru\u2019s climate is strongly influenced by the El\u202fNi\u00f1o\u2013Southern Oscillation, a periodic warming of the Pacific Ocean that brings heavy rains to the coast and highlands.\n\nOver the past decades, El\u202fNi\u00f1o events have triggered floods and landslides in Peru, causing significant loss of life and property. The 1998 and 2009 El\u202fNi\u00f1o episodes were among the most destructive, prompting national and international efforts to improve early warning systems.\n\nThe families who lost homes and loved ones are the most directly affected. Local authorities and emergency responders are tasked with search and rescue, medical care, and shelter provision. The national government and international aid agencies may also become involved in relief and reconstruction.\n\nThe immediate loss of life and destruction of housing will displace residents and strain local resources. The event may also raise concerns about the long\u2011term safety of settlements on vulnerable slopes and the adequacy of existing infrastructure.\n\nThe disaster underscores the importance of integrating climate risk assessments into land\u2011use planning and building codes. It also highlights the need for robust early warning systems that can detect rapid slope failures and alert communities in time.\n\nAuthorities are expected to continue rescue operations, assess the extent of damage, and coordinate with national and international partners for relief. The government may also review its disaster risk reduction strategies in light of the recent event.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o#0"
+    },
+    "csmonitor_565215b4": {
+      "id": "csmonitor_565215b4",
+      "title": "A disarming way to unify Lebanon",
+      "category": "World",
+      "source": "csmonitor",
+      "time": "2026-12-17T21:58:22",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://images.csmonitor.com/csm/2026/12/1224274_1_hiz_standard.jpg?alias=standard_900x600",
+      "content": "The Lebanese president urged war\u2011weary citizens to look to a biblical story for a model of national resurrection, saying it would help clear the country of Israeli forces and Hezbollah\u2019s weapons.\u202f[1]\n\nThe remarks come amid ongoing tensions in Lebanon, where Israeli troops and Hezbollah\u2019s arsenal have long been sources of instability. The president\u2019s call for a biblical model signals an attempt to rally the nation toward unity and a fresh start.\u202f[1]\n\nIn a recent statement, the president addressed the Lebanese people, urging them to find inspiration in a biblical narrative to guide the nation\u2019s recovery. He linked this approach to the removal of Israeli forces and the dismantling of Hezbollah\u2019s weapon stockpiles.\u202f[1]\n\nLebanon has endured decades of conflict with Israel, including the 2006 war, and has a significant Hezbollah presence that has been accused of storing weapons. The presence of foreign troops and militant arsenals has been a persistent source of tension.\n\nThe biblical story referenced by the president likely draws on themes of exile and return, common in religious texts, which have historically been used to inspire collective resilience.\n\nLebanese citizens, especially those in border regions, are directly affected by the presence of Israeli forces and Hezbollah\u2019s weapons. The president\u2019s call for a unified national resurrection could influence public sentiment and political discourse.\n\nThe president\u2019s rhetoric may aim to consolidate support for a policy shift toward removing foreign military presence and reducing Hezbollah\u2019s influence. However, the feasibility of such a transformation remains uncertain given regional dynamics.\n\nObservers will look for official policy proposals or diplomatic initiatives that follow the president\u2019s statement, as well as any changes in the deployment of Israeli troops or Hezbollah\u2019s armaments.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Christian Science Monitor",
+          "url": "https://www.csmonitor.com/Editorials/the-monitors-view/2026/1217/A-disarming-way-to-unify-Lebanon?icid=rss"
+        }
+      ],
+      "original_url": "https://www.csmonitor.com/Editorials/the-monitors-view/2026/1217/A-disarming-way-to-unify-Lebanon?icid=rss",
+      "guid": "5bff04ce1b3ec410ea5484ec15357c73"
+    },
+    "france24_ef685130": {
+      "id": "france24_ef685130",
+      "title": "The publishing industry's next chapter: How AI is transforming the sector",
+      "category": "World",
+      "source": "france24",
+      "time": "2026-12-17T21:59:12",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "https://s.france24.com/media/display/b7e9ac96-fa14-11f1-8cc7-dda51d11c6f2/w:1024/p:16x9/PEOPLE-AND-PROFIT-16-12-2026-15-03-ING34-CLEAN-B.png",
+      "content": "In 2026, accusations that artificial intelligence was being used to write books shook the literary world. [1]\n\nThe controversy highlights a growing tension between technology and authorship, affecting authors, publishers, and readers alike. [1]\n\nIn the spring of 2026, claims surfaced that AI had been employed to produce entire books, sparking a wave of debate across the industry. [1] The allegations prompted publishers and authors to scrutinize the role of machine\u2011generated content in the creative pipeline. [1]\n\nReports indicated that publishers were increasingly adopting AI tools for operational and administrative tasks, such as editing, formatting, and metadata generation. [1] These applications were largely behind the scenes, aimed at streamlining workflows rather than replacing human writers. [1]\n\nDespite the operational focus, many stakeholders expressed concern that AI could eventually influence the creative process itself, potentially altering how stories are conceived and told. [1]\n\nArtificial intelligence refers to computer systems that can perform tasks normally requiring human intelligence, such as language understanding and generation. The technology has advanced rapidly in recent years, enabling machines to produce text that can mimic human writing styles.\n\nThe publishing industry has traditionally depended on a network of authors, editors, and marketing teams to create, refine, and distribute books. Each role contributes to the final product that reaches readers.\n\nAI tools can automate routine tasks\u2014proofreading, formatting, and cataloguing\u2014that previously required manual labor. By handling these functions, publishers can reduce costs and accelerate production timelines.\n\nThe act of writing, however, has long been regarded as a uniquely human endeavor, rooted in personal experience, imagination, and cultural context. Many argue that this creative core cannot be fully replicated by algorithms.\n\nAuthors may feel threatened by the possibility that AI\u2011generated content could compete for shelf space and market share, potentially diluting the value of human authorship.\n\nPublishers, on the other hand, could benefit from cost savings and faster turnaround times, especially for high\u2011volume or low\u2011margin titles where efficiency is paramount.\n\nReaders might encounter a blend of human and AI\u2011authored works, raising questions about authenticity, authorship credit, and the integrity of literary art.\n\nThe debate could influence industry standards and regulatory discussions about authorship and copyright, prompting publishers to consider new guidelines for AI use.\n\nIf AI becomes more prevalent in creative production, the definition of creative ownership may shift, challenging existing legal frameworks that assume a single human author.\n\nIndustry bodies may soon issue guidelines on the ethical use of AI in publishing, and courts could hear cases that set precedents for AI\u2011authored works, shaping the future of the literary marketplace.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "France 24",
+          "url": "https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector"
+        }
+      ],
+      "original_url": "https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector",
+      "guid": "79cfefb6-fa13-11f1-9995-1f1be6103289"
+    },
+    "aljazeera_8e88dc8d": {
+      "id": "aljazeera_8e88dc8d",
+      "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+      "category": "World",
+      "source": "aljazeera",
+      "time": "2026-12-17T21:59:26",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b243721-1797535521.jpg?resize=1920%2C1440",
+      "content": "Bruce\u2019s removal from the United States\u2019 deputy ambassadorial post at the United Nations leaves a leadership vacuum at the UN. [1]\n\nThe United States has long maintained a robust presence at the UN, with the deputy ambassador playing a pivotal role in day\u2011to\u2011day operations and in representing Washington when the ambassador is unavailable. The departure of Bruce coincides with Mike Waltz\u2019s impending appointment as White House press secretary, a move that creates a gap in the U.S. diplomatic team at the UN. [1][1]\n\nBruce was removed from his position as deputy ambassador to the UN, and Mike Waltz is set to become the White House press secretary. The timing of these changes leaves the U.S. without a deputy at the UN, a role that is essential for coordinating policy and engaging with other member states. [1][1][1]\n\nThe United States maintains a permanent mission to the UN in New\u202fYork, headed by an ambassador and supported by a deputy ambassador who assists in day\u2011to\u2011day operations and represents the U.S. in the ambassador\u2019s absence. The deputy ambassador often negotiates on behalf of the U.S., attends Security Council meetings, and coordinates policy across the UN system.\n\nMike Waltz, a former congressional staffer and communications specialist, has been identified as the next White House press secretary. The role involves briefing the president and managing media relations, and Waltz\u2019s appointment signals a shift in the White House\u2019s communication priorities.\n\nU.S. diplomats and staff at the UN mission will need to fill the gap; senior officials will likely step in temporarily. Other UN member states may adjust their engagement strategies in light of the vacancy, and the U.S. delegation\u2019s reduced presence could affect negotiations on key issues.\n\nThe absence of a deputy ambassador could slow the U.S. response to urgent UN matters and reduce its influence in Security Council deliberations. The appointment of Waltz as press secretary may shift the White House\u2019s communication priorities, potentially affecting how U.S. positions are conveyed to the UN.\n\nThe leadership vacuum may open opportunities for other countries to assert greater influence in UN proceedings, especially if the U.S. delegation is perceived as less coordinated. The gap also underscores the importance of succession planning within U.S. diplomatic missions; delays in filling the role could hamper the U.S.\u2019s ability to shape global agendas.\n\nThe White House will confirm Waltz\u2019s appointment; the State Department will announce a successor for the deputy ambassador; upcoming UN General Assembly sessions will test the U.S. delegation\u2019s readiness.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss"
+        }
+      ],
+      "original_url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+      "guid": "https://www.aljazeera.com/?t=1797535361"
     }
   },
   "featured": {
-    "hero": "berkeleyuniv_fdf819b3",
+    "hero": "irishtimes_ff96e9cf",
     "stack": [
-      "csmonitor_e30c4c68",
-      "france24_675cd8c2",
-      "npr_d2e8680e"
+      "bbc_6f69bc7e",
+      "csmonitor_565215b4",
+      "france24_ef685130"
     ],
     "latest": [
+      "france24_ef685130",
+      "csmonitor_565215b4",
+      "bbc_6f69bc7e",
+      "berkeleyuniv_fdf819b3",
       "npr_d2e8680e",
-      "france24_675cd8c2",
-      "csmonitor_e30c4c68",
-      "googlenews_b13a494e",
-      "pbs_1db8c6c6",
-      "bbc_5e0f568b"
+      "france24_675cd8c2"
     ],
     "world": [
-      "csmonitor_e30c4c68",
-      "france24_675cd8c2",
-      "japantimes_c72db8a9",
-      "smh_b7da5580"
+      "irishtimes_ff96e9cf",
+      "csmonitor_565215b4",
+      "france24_ef685130",
+      "aljazeera_8e88dc8d"
     ]
   },
   "categoryIndex": {
     "News": [
+      "pbs_1db8c6c6",
       "fullfact_0731aae8",
       "snopes_eb494429",
       "cjr_0e1bbe29",
@@ -16033,10 +16034,11 @@
       "snopes_3270b78f",
       "npr_3ac0491b",
       "pbs_a9987d94",
-      "npr_87ed7cf3",
-      "cjr_b9bc42f5"
+      "npr_87ed7cf3"
     ],
     "World": [
+      "aljazeera_8e88dc8d",
+      "csmonitor_e30c4c68",
       "japantimes_c72db8a9",
       "smh_b7da5580",
       "dw_1d1e16f4",
@@ -16044,9 +16046,7 @@
       "aljazeera_8032e316",
       "smh_ff34a780",
       "bbc_4faa5de4",
-      "irishtimes_53949a2d",
-      "reuters_1c02a62a",
-      "bbc_484755b7"
+      "irishtimes_53949a2d"
     ],
     "Politics": [
       "bbc_de34aa05",
@@ -16061,6 +16061,7 @@
       "bbc_2bcc4d9e"
     ],
     "Sports": [
+      "googlenews_b13a494e",
       "googlenews_775a6cdd",
       "googlenews_72e80a87",
       "googlenews_7da45089",
@@ -16069,10 +16070,10 @@
       "googlenews_76be946b",
       "googlenews_168cea97",
       "googlenews_51ab62bb",
-      "googlenews_010ac543",
-      "googlenews_890ac4fb"
+      "googlenews_010ac543"
     ],
     "Health": [
+      "bbc_5e0f568b",
       "googlenews_2e6d1121",
       "bbc_0812064a",
       "googlenews_74d2662c",
@@ -16081,8 +16082,7 @@
       "bbc_aca23359",
       "googlenews_d242de8a",
       "bbc_a2b45cad",
-      "bbc_c00c0e71",
-      "bbc_3757a11c"
+      "bbc_c00c0e71"
     ],
     "Science": [
       "conversation_2789348a",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "Great movies for the whole family? They arrive once in a blue moon.",
+  "breaking": "New law may deprive homeless people of access to emergency shelter, Minister warned",
   "events": [
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
+    "At least 13 killed by mudslide in Peruvian Andes",
+    "New law may deprive homeless people of access to emergency shelter, Minister war",
     "France's top court rejects Marine Le Pen appeal in embezzlement case",
-    "Gov. Newsom\u2019s office praises a UC Berkeley librarian\u2019s book on California execut",
-    "Great movies for the whole family? They arrive once in a blue moon.",
-    "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn - ESPN"
+    "Gov. Newsom\u2019s office praises a UC Berkeley librarian\u2019s book on California execut"
   ]
 }
