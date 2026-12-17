@@ -1,125 +1,5 @@
 {
   "stories": {
-    "aljazeera_2863afed": {
-      "id": "aljazeera_2863afed",
-      "title": "Why adults are going back to summer camp",
-      "category": "World",
-      "source": "aljazeera",
-      "time": "2026-10-17T15:20:41",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/Camp-Grounded-3-1791745279.png?resize=1920%2C1333",
-      "content": "Adults are returning to summer camps, a trend that has been observed worldwide as people seek relief from loneliness and burnout.\u202f[1]\n\nThe shift reflects growing mental\u2011health challenges and a desire for community and adventure, with many adults looking for a break from the isolation of remote work and the constant demands of modern life.\u202f[1]\n\nIn recent months, reports indicate that adults are booking summer camp experiences, moving back into bunk beds and gathering around bonfires.\u202f[1] The trend spans multiple countries, though specific numbers are not disclosed.\u202f[1]\n\nSummer camps have traditionally catered to children, offering structured activities and social interaction. The adult resurgence is a reversal of the usual pattern, with camps adapting to a new demographic.\n\nThe source notes that feelings of isolation and exhaustion are key drivers of the trend.\u202f[1] Many adults report that the routine of work and digital connectivity leaves little time for face\u2011to\u2011face connection, prompting them to seek communal experiences.\n\nCamp operators are adjusting offerings to accommodate adult guests, adding amenities such as Wi\u2011Fi and adult\u2011focused programming. The trend may affect local economies and the camp industry\u2019s staffing needs.\n\nThe move could signal a broader shift toward experiential wellness and a reevaluation of work\u2011life balance. It also raises questions about the sustainability of camps that have historically served children.\n\nCamp operators are likely to announce new adult\u2011centric packages in the coming months, and policymakers may consider support for mental\u2011health initiatives that encourage community engagement. The trend\u2019s trajectory will become clearer as more data emerges.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Al Jazeera",
-          "url": "https://www.aljazeera.com/features/longform/2026/10/17/why-adults-are-going-back-to-summer-camp?traffic_source=rss"
-        }
-      ],
-      "original_url": "https://www.aljazeera.com/features/longform/2026/10/17/why-adults-are-going-back-to-summer-camp?traffic_source=rss",
-      "guid": "https://www.aljazeera.com/?t=1791745156"
-    },
-    "conversation_fa5cdf59": {
-      "id": "conversation_fa5cdf59",
-      "title": "Young voters fear mass shootings like the one in Oregon, but that fear divides them on gun control",
-      "category": "Science",
-      "source": "conversation",
-      "time": "2026-10-17T15:22:13",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://images.theconversation.com/files/766762/original/file-20261016-50-fzfgcm.jpg?ixlib=rb-4.1.1&amp;rect=0%2C260%2C3977%2C1988&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop",
-      "content": "A school shooting in Oregon occurred weeks before the 2024 U.S. midterm elections, a timing that coincides with a period when young voters are expected to turn out in record numbers, yet a recent study shows that shared fear of such violence does not translate into unified positions on gun control. [1]\n\nThe finding matters because the 2024 midterms could see the highest youth participation in decades, and how that demographic responds to gun policy could shape legislative priorities and party platforms. [1]\n\nThe incident in Oregon involved a shooting at a school, resulting in casualties and heightened public concern. [1]\n\nThe shooting took place only weeks before the midterm election cycle, a timing that has drawn attention to the potential influence of the tragedy on voter attitudes. [1]\n\nResearchers surveyed young voters nationwide and found that while many expressed fear of mass shootings, their views on gun control measures varied widely. Young voters fear mass shootings like the one in Oregon. Research shows shared fear doesn\u2019t mean shared views on guns. [1]\n\nMidterm elections in the United States are held every two years and determine the composition of Congress. Young voters, typically defined as those aged 18 to 29, historically have lower turnout rates than older cohorts, but recent polls suggest a surge in engagement for the 2024 cycle. School shootings have become a persistent issue in the U.S., prompting ongoing debates over gun legislation. The gun control debate includes measures such as expanded background checks, restrictions on certain firearms, and changes to the interpretation of the Second Amendment.\n\nYoung voters are a key demographic for both major parties, and their attitudes toward gun policy could influence campaign strategies and candidate messaging. Political parties differ in their positions on gun control, with some candidates advocating for stricter regulations and others emphasizing Second Amendment rights. Gun rights advocacy groups and gun control organizations also monitor youth sentiment, as it can affect lobbying efforts and public opinion.\n\nThe study suggests that fear of gun violence alone may not be sufficient to unify young voters around a single policy approach, indicating that other factors such as ideology, party affiliation, and personal experiences also play significant roles. As the midterm election approaches, parties will likely refine their platforms on gun policy, and upcoming polls will track how youth attitudes evolve in the wake of the Oregon shooting.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Conversation",
-          "url": "https://theconversation.com/young-voters-fear-mass-shootings-like-the-one-in-oregon-but-that-fear-divides-them-on-gun-control-294620"
-        }
-      ],
-      "original_url": "https://theconversation.com/young-voters-fear-mass-shootings-like-the-one-in-oregon-but-that-fear-divides-them-on-gun-control-294620",
-      "guid": "tag:theconversation.com,2011:article/294620"
-    },
-    "guardian_d0e1c371": {
-      "id": "guardian_d0e1c371",
-      "title": "Is your boss watching you? The rise of AI surveillance at work - video",
-      "category": "Science",
-      "source": "guardian",
-      "time": "2026-10-17T15:22:19",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/36b9a50411e1fa12be05e3f9ba7330007bc42a3a/410_0_4104_3282/master/4104.jpg?width=140&quality=85&auto=format&fit=max&s=d210842e65612ea22ba581557d19269d",
-      "content": "AI\u2011driven monitoring tools are now being deployed in workplaces to deliver minute\u2011by\u2011minute accounts of employee activity, a development that signals a new phase in workplace surveillance. [1]\n\nThe trend raises questions about employee privacy, the balance between oversight and trust, and the overall impact on productivity and workplace culture.\n\nWorkers have always been monitored by their bosses, first through output targets, and then via computer software labelled \u201cbossware.\u201d [1]\n\nNow AI is transforming the capabilities of these systems, processing huge volumes of data to provide minute\u2011by\u2011minute accounts of activity and productivity. [1]\n\nIn a recent video, journalist Ian Sample interviews UK technology editor Robert Booth. [1]\n\nBooth explains which sectors are adopting this approach. [1]\n\nBooth also discusses why these sectors are turning to AI\u2011based monitoring. [1]\n\nFinally, Booth warns that the technology could end up being counterproductive. [1]\n\nThe term \u201cbossware\u201d refers to software that tracks employee activity, such as keystrokes, screen time, and other metrics, and has been used for years to enforce productivity standards.\n\nAI can process vast amounts of data, applying machine learning to identify patterns and predict performance, thereby offering a more granular view of work habits than earlier tools.\n\nEmployees, employers, and regulators are the primary stakeholders in AI surveillance, each with distinct concerns and objectives.\n\nPotential productivity gains may be offset by privacy concerns and reduced morale, especially if employees feel constantly watched.\n\nIf surveillance is perceived as intrusive, it could erode trust and reduce collaboration, undermining the very productivity gains the tools aim to achieve.\n\nFuture developments will likely involve regulatory scrutiny, employee pushback, and the need for clear guidelines to balance oversight with respect for individual privacy.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/science/video/2026/oct/15/is-your-boss-watching-you-the-rise-of-ai-surveillance-at-work-video"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/science/video/2026/oct/15/is-your-boss-watching-you-the-rise-of-ai-surveillance-at-work-video",
-      "guid": "https://www.theguardian.com/science/video/2026/oct/15/is-your-boss-watching-you-the-rise-of-ai-surveillance-at-work-video"
-    },
-    "googlenews_24206602": {
-      "id": "googlenews_24206602",
-      "title": "The Iran war has cost the average U.S. household the equivalent of almost $2,000, top economist says - Fortune",
-      "category": "Business",
-      "source": "googlenews",
-      "time": "2026-10-17T20:24:05",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Google_News_icon.svg/960px-Google_News_icon.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "content": "The Iran war has cost the average U.S. household the equivalent of almost $2,000, according to a top economist cited in a Fortune article.\u202f[1]\u202fThe figure reflects the cumulative financial impact of U.S. involvement in the region since the 1979 Iranian Revolution.\n\nThe estimate matters because it quantifies how foreign conflicts translate into everyday expenses for Americans. If the war\u2019s costs are borne by taxpayers, the figure underscores the long\u2011term fiscal burden of overseas military engagements.\n\nFortune reported that the economist\u2019s analysis shows the average U.S. household has paid nearly $2,000 in the war\u2019s cost.\u202f[1]\u202fThe source does not disclose the economist\u2019s name, the specific methodology, or the period over which the calculation was made.\n\nThe Iran war refers to the series of conflicts that began with the 1979 revolution, the Iran\u2013Iraq War of the 1980s, and ongoing U.S. military and diplomatic involvement in the Middle East.\u202fThe war\u2019s costs have accumulated through defense spending, aid, and related economic activities.\n\nIn general, war costs households through higher taxes, increased defense budgets, and inflationary pressures.\u202fThe calculation likely incorporates these factors, though the report does not detail the exact components.\n\nU.S. taxpayers are the primary stakeholders, as defense spending is funded through federal revenue.\u202fDefense contractors, military personnel, and foreign policy actors also play roles in the war\u2019s economic footprint.\n\nThe $2,000 figure suggests that ordinary households have indirectly subsidized the conflict.\u202fIt raises questions about how defense spending is allocated and how it affects household budgets.\n\nThe implication is that long\u2011term military engagements can have measurable, tangible costs for citizens.\u202fThe figure may influence public debate over defense spending priorities.\n\nThe next steps for observers include examining the methodology behind the estimate and comparing it to other studies of war costs.\u202fThe report\u2019s release may prompt further scrutiny of U.S. defense budgets and their impact on the average household.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX3FaOUhvc3NETDNHNTJ1TS1STUVOT09LeGFtdFh0eG5IUG05blVqTHJnMjdVTk1tV3puRUYtcTZqLS1GQzBIX3psdnZSOG9aOVIxMGpNdGZsbnRYbVMxdjdEcFhxaWpMM0VweVlUSWJCRGx2TXZhd3JBcGZ0RjZuQ2NLNDhCUGZHWHBRVU9RTFg5Sm01Zzd3TzVxSjJCTTdEcE1xeXBaVUljY2RleHBv?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX3FaOUhvc3NETDNHNTJ1TS1STUVOT09LeGFtdFh0eG5IUG05blVqTHJnMjdVTk1tV3puRUYtcTZqLS1GQzBIX3psdnZSOG9aOVIxMGpNdGZsbnRYbVMxdjdEcFhxaWpMM0VweVlUSWJCRGx2TXZhd3JBcGZ0RjZuQ2NLNDhCUGZHWHBRVU9RTFg5Sm01Zzd3TzVxSjJCTTdEcE1xeXBaVUljY2RleHBv?oc=5",
-      "guid": "CBMirwFBVV95cUxNX3FaOUhvc3NETDNHNTJ1TS1STUVOT09LeGFtdFh0eG5IUG05blVqTHJnMjdVTk1tV3puRUYtcTZqLS1GQzBIX3psdnZSOG9aOVIxMGpNdGZsbnRYbVMxdjdEcFhxaWpMM0VweVlUSWJCRGx2TXZhd3JBcGZ0RjZuQ2NLNDhCUGZHWHBRVU9RTFg5Sm01Zzd3TzVxSjJCTTdEcE1xeXBaVUljY2RleHBv"
-    },
-    "ap_7a52357a": {
-      "id": "ap_7a52357a",
-      "title": "Zelenskyy urges support for new US sanctions on Russia put on hold by Trump - AP News",
-      "category": "News",
-      "source": "ap",
-      "time": "2026-10-17T20:24:10",
-      "read": "3 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "President Volodymyr\u202fZelenskyy has called on Washington to back a new set of sanctions against Russia, a measure that President Donald\u202fTrump had stalled. The Ukrainian leader\u2019s appeal comes amid the ongoing conflict in eastern Ukraine and the broader U.S. effort to pressure Moscow over its actions in the region.\u202f[1]\n\nThe development is significant because sanctions are one of the few tools the United States has to influence Russian policy without resorting to direct military intervention. Ukraine\u2019s survival in the face of continued Russian aggression depends in part on the economic and political pressure that U.S. sanctions can exert. The pause imposed by Trump has left Ukrainian officials and U.S. allies uncertain about the timing and scope of any new punitive measures.\n\nAccording to the reporting, Zelenskyy urged the United States to support the new sanctions, which had been put on hold by President Trump. The article does not provide details about the specific sanctions or the reasons for the delay. It also does not indicate a date for when the sanctions might be re\u2011activated.\n\nUkraine\u2019s war with Russia began in 2014 with the annexation of Crimea and has escalated into a full\u2011scale invasion in 2022. Since then, the United States has imposed a series of sanctions targeting Russian individuals, businesses, and sectors, including finance, energy, and defense. These measures aim to limit Russia\u2019s access to capital, technology, and international markets.\n\nU.S. sanctions are typically authorized by Congress through legislation or executive orders issued by the President. Once approved, the Office of Foreign Assets Control (OFAC) enforces the sanctions, freezing assets and restricting transactions with designated entities. The process involves coordination between the executive branch, Congress, and international partners to ensure consistency and effectiveness.\n\nPresident Trump\u2019s administration has historically taken a cautious approach to sanctions, often weighing the economic impact on U.S. businesses and the potential for diplomatic fallout. The decision to put the new sanctions on hold reflects that broader strategy, although the specific motivations were not disclosed in the reporting.\n\nFor Ukraine, the pause in sanctions represents a tangible setback. The country relies on U.S. support not only for military aid but also for economic assistance that can help mitigate the impact of Russian aggression. Zelenskyy\u2019s appeal underscores the urgency felt by Ukrainian leaders to secure a robust U.S. response.\n\nThe stakeholders in this situation include Ukraine, which seeks to strengthen its defense and economic resilience; Russia, which faces the threat of further isolation and financial strain; U.S. Congress, which holds the power to approve or reject sanctions; and the broader U.S. public, whose businesses and taxpayers may be affected by the costs of sanctions.\n\nIf the sanctions are re\u2011implemented, they could restrict Russia\u2019s ability to access Western financial systems, limit its export of strategic goods, and reduce its capacity to fund military operations. For Ukraine, such measures could translate into reduced Russian military effectiveness and increased leverage in diplomatic negotiations.\n\nThe pause by Trump raises questions about the consistency of U.S. policy toward Russia and the role of executive discretion in foreign policy. Analysts suggest that the decision may be influenced by domestic political considerations, including concerns about the impact on U.S. industries that do business with Russia. The outcome will likely depend on the political climate in Washington and the pressure from allies and Congress.\n\nObservers will be watching for congressional hearings on the sanctions issue, as well as any statements from the Trump administration regarding its future stance. The timing of a potential re\u2011implementation will also be critical, as delays can affect the strategic calculations of both Russia and Ukraine. The next few weeks may see renewed lobbying efforts by Ukrainian officials and U.S. allies to push for a decisive action.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGNSbDZNbm5wY2VNaTRTRDZiMHFqMW9rbnpvNk1tU0JBdjlTQng0YXhGQTN4bWtRaUNPUUdxY0dHVEhOajRFem5jUFdSVm5QYnkyU1QtcGZuM3BBQnBqTnFYdlBrTHYyampsUEtDMDB5RUdIYVpJZVY5eHBlank0T1BhLW1OSWo5bnNNVUdCR0FJQjRRLVEtNVFqeHlZQjc2Mm1n?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGNSbDZNbm5wY2VNaTRTRDZiMHFqMW9rbnpvNk1tU0JBdjlTQng0YXhGQTN4bWtRaUNPUUdxY0dHVEhOajRFem5jUFdSVm5QYnkyU1QtcGZuM3BBQnBqTnFYdlBrTHYyampsUEtDMDB5RUdIYVpJZVY5eHBlank0T1BhLW1OSWo5bnNNVUdCR0FJQjRRLVEtNVFqeHlZQjc2Mm1n?oc=5",
-      "guid": "CBMiowFBVV95cUxOUGNSbDZNbm5wY2VNaTRTRDZiMHFqMW9rbnpvNk1tU0JBdjlTQng0YXhGQTN4bWtRaUNPUUdxY0dHVEhOajRFem5jUFdSVm5QYnkyU1QtcGZuM3BBQnBqTnFYdlBrTHYyampsUEtDMDB5RUdIYVpJZVY5eHBlank0T1BhLW1OSWo5bnNNVUdCR0FJQjRRLVEtNVFqeHlZQjc2Mm1n"
-    },
-    "dw_5cb91836": {
-      "id": "dw_5cb91836",
-      "title": "Ilhan Omar: The US Democrat targeted by Donald Trump",
-      "category": "World",
-      "source": "dw",
-      "time": "2026-10-17T20:24:15",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://static.dw.com/image/75686930_6.jpg",
-      "content": "Donald Trump has repeatedly called Representative Ilhan Omar \u201cgarbage,\u201d a \u201ccriminal,\u201d and a \u201cbitch,\u201d continuing a pattern of harsh language toward her.\u202f[1]\n\nThe remarks illustrate the ongoing hostility Trump has directed at certain members of Congress, raising questions about the impact on political discourse and the treatment of minority politicians.\u202f[1]\n\nIn recent statements, Trump used the slurs to describe Omar, a Democratic congresswoman from Minnesota, who has been a frequent target of the former president\u2019s verbal attacks.\u202f[1]\n\nOmar, elected in 2018, is the first Muslim woman to serve in the U.S. Congress.\n\nTrump has a history of using inflammatory language toward political opponents, often focusing on those who differ on policy or identity.\n\nOmar\u2019s constituents, the broader Muslim community, and Democratic colleagues are directly affected by the president\u2019s remarks, which can influence public perception and political engagement.\n\nThe repeated insults may contribute to a hostile environment for minority lawmakers and could affect voter attitudes toward representation and diversity in Congress.\n\nWhile the president\u2019s statements are protected by free speech, they may erode norms of respectful debate and could prompt calls for accountability or policy changes within the political sphere.\n\nThe president\u2019s remarks have prompted criticism from civil rights groups, who argue that such language can normalize harassment of minority politicians.\n\nNo formal complaint has been filed against Trump for these remarks, and the statements remain within the bounds of protected speech under the First Amendment.\n\nObservers will note whether Trump\u2019s rhetoric leads to any formal complaints, congressional investigations, or shifts in public opinion ahead of the next election cycle.\n\nThe next major event to watch is the upcoming midterm elections, where the rhetoric may influence voter turnout among communities represented by Omar.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Deutsche Welle",
-          "url": "https://www.dw.com/en/ilhan-omar-the-us-democrat-targeted-by-donald-trump/a-79688445?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "original_url": "https://www.dw.com/en/ilhan-omar-the-us-democrat-targeted-by-donald-trump/a-79688445?maca=en-rss-en-all-1573-rdf",
-      "guid": "https://www.dw.com/en/ilhan-omar-the-us-democrat-targeted-by-donald-trump/a-79688445?maca=en-rss-en-all-1573-rdf"
-    },
     "irishtimes_212e06a1": {
       "id": "irishtimes_212e06a1",
       "title": "Man and woman charged in connection with fatal Waterford house fire",
@@ -15999,44 +15879,165 @@
       ],
       "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZE8zcWkzWGNIZEZiQjdTWDJrajJKUmR4ZlFNaVczTnhJUmtiR1ZuS1hWZ0Q2a3gyMnVtTkFxRENrSUNVRkJxb0lHdW1naktsVlVlMWd2ekx0SE83VldVVVBERlE5RUt5SnktT0Y1ZTU2dzQxRHJ2SEQ4QkhidWtOTlc2dE9veURNanRqWHNvOTlPZw?oc=5",
       "guid": "CBMikgFBVV95cUxNZE8zcWkzWGNIZEZiQjdTWDJrajJKUmR4ZlFNaVczTnhJUmtiR1ZuS1hWZ0Q2a3gyMnVtTkFxRENrSUNVRkJxb0lHdW1naktsVlVlMWd2ekx0SE83VldVVVBERlE5RUt5SnktT0Y1ZTU2dzQxRHJ2SEQ4QkhidWtOTlc2dE9veURNanRqWHNvOTlPZw"
+    },
+    "googlenews_b13a494e": {
+      "id": "googlenews_b13a494e",
+      "title": "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn - ESPN",
+      "category": "Sports",
+      "source": "googlenews",
+      "time": "2026-12-17T05:25:31",
+      "read": "1 min read",
+      "mode": "long",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2861%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27421%27%20cy%3D%27217%27%20r%3D%27140%27%20fill%3D%27hsl%28101%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Aaron Gordon was traded from the Denver Nuggets to the Los Angeles Clippers in exchange for Rui Hachimura, Derrick\u202fJones\u202fJr., and a draft pick.\u202f[1]\n\nThe move could reshape both franchises, as Gordon has been a key defender for Denver while Hachimura is a young forward with growing potential.\u202f[1]\n\nSources reported that the Nuggets sent Gordon to the Clippers in a deal that also brought Hachimura, Jones, and a draft pick to Denver.\u202f[1]\n\nThe trade was confirmed by multiple outlets\u2014including ESPN, Yahoo Sports, and the New\u202fYork\u202fTimes\u2014indicating that the deal was likely finalized.\u202f[1]\n\nEarlier, the Nuggets had discussed a potential Gordon\u2013Reid swap with the Charlotte Hornets, but the final trade involved Hachimura and Jones instead.\u202f[1]\n\nDerrick\u202fJones\u202fJr. was also part of a five\u2011player trade that moved him to Denver, adding depth to the Nuggets\u2019 frontcourt.\u202f[1]\n\nGordon has been a key component of Denver\u2019s defensive schemes and playoff runs.\u202f[1]\n\nHachimura has emerged as a versatile forward before joining the Clippers.\u202f[1]\n\nJones is a young prospect who brings potential upside to the Nuggets\u2019 frontcourt.\u202f[1]\n\nNBA trades typically involve the exchange of players and draft picks, with teams negotiating to balance talent, salary\u2011cap space, and future assets.\n\nStakeholders: Nuggets fans will miss Gordon\u2019s defensive presence, while Clippers supporters will welcome a veteran defender in his place.\u202f[1]\n\nThe trade also affects the Clippers\u2019 roster composition, as Hachimura\u2019s departure opens a spot for other players to step up.\u202f[1]\n\nImplications: The Nuggets now have a younger forward, which could influence their strategy heading into the playoffs.\u202f[1]\n\nWhat to watch next: The trade is pending finalization, and both teams will need to integrate the new players into their rotations.\u202f[1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLV9UMmpEOHBiQTQ2eWNBVzd2RllZWEluM1NLV1JEYW9jZ1FPNXYzTFdpeGVacnBXS0tBbnpsVkl6S2h2TldKTkVCTG1Yazk2SU55c2lGMFg3cV9XZHJfWlZxVUx5VXRpbmxIWDBqQjZaMU45UTdhRDlOUHVzMzB6aVJ3bnNHcFJsZGJXMTRXQ0IxUENRdExWX2YzbVlXTkE?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLV9UMmpEOHBiQTQ2eWNBVzd2RllZWEluM1NLV1JEYW9jZ1FPNXYzTFdpeGVacnBXS0tBbnpsVkl6S2h2TldKTkVCTG1Yazk2SU55c2lGMFg3cV9XZHJfWlZxVUx5VXRpbmxIWDBqQjZaMU45UTdhRDlOUHVzMzB6aVJ3bnNHcFJsZGJXMTRXQ0IxUENRdExWX2YzbVlXTkE?oc=5",
+      "guid": "CBMinwFBVV95cUxQLV9UMmpEOHBiQTQ2eWNBVzd2RllZWEluM1NLV1JEYW9jZ1FPNXYzTFdpeGVacnBXS0tBbnpsVkl6S2h2TldKTkVCTG1Yazk2SU55c2lGMFg3cV9XZHJfWlZxVUx5VXRpbmxIWDBqQjZaMU45UTdhRDlOUHVzMzB6aVJ3bnNHcFJsZGJXMTRXQ0IxUENRdExWX2YzbVlXTkE"
+    },
+    "smh_b7da5580": {
+      "id": "smh_b7da5580",
+      "title": "Trump is willing to export more chips to China, Beijing says after dinner with Xi - SMH.com.au",
+      "category": "World",
+      "source": "smh",
+      "time": "2026-12-17T05:25:35",
+      "read": "3 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2880%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27360%27%20cy%3D%27350%27%20r%3D%27140%27%20fill%3D%27hsl%28120%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "After a dinner with Chinese President Xi\u202fJinping, Beijing officials said former U.S. President Donald\u202fTrump is willing to export more chips to China.\u202f[1] The remark was reported by Australian media and reflects a potential shift in the United States\u2019 long\u2011standing restrictions on high\u2011technology semiconductor exports to the Chinese market.\n\nThe statement matters because U.S. export controls on advanced chips have been a central element of the broader U.S.\u2013China trade dispute. A relaxation of those controls could alter the competitive landscape for U.S. chipmakers, affect Chinese firms that rely on foreign technology, and reshape global supply chains that depend on semiconductor components.\n\nThe comment emerged in the wake of a private dinner between President Xi and former President Trump, a meeting that was not widely publicized. Beijing officials conveyed that Trump\u2019s willingness to lift or ease export restrictions was a topic of discussion during that gathering. The source does not provide a specific date or location for the dinner.\n\nThe United States has imposed export controls on advanced semiconductor manufacturing equipment and designs since 2018, citing national\u2011security concerns. These controls were tightened during Trump\u2019s administration and have limited the ability of Chinese companies to acquire cutting\u2011edge chip\u2011making technology. The policy has been a point of contention in U.S.\u2013China trade negotiations.\n\nSemiconductors are critical to modern electronics, from smartphones to military systems. The U.S. government views control over the most advanced chips as essential to maintaining technological superiority and safeguarding sensitive information. Consequently, any change in export policy is closely monitored by industry stakeholders and policymakers.\n\nU.S. chipmakers such as Intel, AMD, and Nvidia have long faced uncertainty over access to Chinese markets and the ability to sell high\u2011performance components. A relaxation of export controls could open new revenue streams for these firms but also increase competition from Chinese manufacturers that have been building domestic capabilities.\n\nChinese semiconductor companies, including SMIC and Hua Hong Semiconductor, have been seeking to acquire advanced U.S. technology to reduce reliance on foreign suppliers. The prospect of easier access to U.S. chips could accelerate their development of domestic fabrication facilities and reduce the technology gap.\n\nU.S. policymakers, particularly those in the Commerce Department and the National Security Council, will be key actors in determining whether any policy shift is implemented. Congressional committees that oversee trade and national security will also weigh in on the implications of easing export restrictions.\n\nIf Trump\u2019s willingness translates into policy changes, U.S. companies could see increased sales to Chinese firms, but the move would also raise concerns about technology transfer and intellectual property protection. The balance between economic opportunity and national\u2011security risk will likely remain a contentious debate.\n\nThe global semiconductor supply chain, already strained by chip shortages, could experience further volatility if U.S. export controls are relaxed. Companies that rely on a steady flow of advanced components might face new competition from Chinese firms that can now acquire U.S. technology more readily.\n\nThe broader U.S.\u2013China trade relationship could be affected by any shift in semiconductor policy. A move toward greater openness might ease tensions in some areas but could also provoke retaliatory measures in other sectors, such as technology, agriculture, or services.\n\nLooking ahead, observers will watch for official statements from the U.S. Department of Commerce, potential amendments to export\u2011control regulations, and any legislative proposals that could formalize a change in policy. The next few months will be critical in determining whether Trump\u2019s expressed willingness leads to concrete action or remains a diplomatic signal.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Sydney Morning Herald",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeEpObUJ0SGZQSUE4eXdVVWlHZVpVNTZUSXNEcnlJdzRfWmVKclhOX3VJRzI2aXZLaDlTWlhmZHZ6LTFSZzlveXV2UFh0Y3hxekxVME95WUdFcmc1dVNBUUlCWUFpdGFfU3VJTl9ta3VqZEt0T1ZTRXJmMGJtNlRXYWlHUjNwc3VackV3TkhubFdKUGNSUnZjQkJBSlhYN21udGpuYkRZYURsWFpsbGtwODROeEMxdGdzcjh6c0tmMzhLRWZsS1pTRGt1NA?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeEpObUJ0SGZQSUE4eXdVVWlHZVpVNTZUSXNEcnlJdzRfWmVKclhOX3VJRzI2aXZLaDlTWlhmZHZ6LTFSZzlveXV2UFh0Y3hxekxVME95WUdFcmc1dVNBUUlCWUFpdGFfU3VJTl9ta3VqZEt0T1ZTRXJmMGJtNlRXYWlHUjNwc3VackV3TkhubFdKUGNSUnZjQkJBSlhYN21udGpuYkRZYURsWFpsbGtwODROeEMxdGdzcjh6c0tmMzhLRWZsS1pTRGt1NA?oc=5",
+      "guid": "CBMiywFBVV95cUxQeEpObUJ0SGZQSUE4eXdVVWlHZVpVNTZUSXNEcnlJdzRfWmVKclhOX3VJRzI2aXZLaDlTWlhmZHZ6LTFSZzlveXV2UFh0Y3hxekxVME95WUdFcmc1dVNBUUlCWUFpdGFfU3VJTl9ta3VqZEt0T1ZTRXJmMGJtNlRXYWlHUjNwc3VackV3TkhubFdKUGNSUnZjQkJBSlhYN21udGpuYkRZYURsWFpsbGtwODROeEMxdGdzcjh6c0tmMzhLRWZsS1pTRGt1NA"
+    },
+    "bbc_5e0f568b": {
+      "id": "bbc_5e0f568b",
+      "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+      "category": "Health",
+      "source": "bbc",
+      "time": "2026-12-17T05:25:58",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11d7/live/aeba95e0-f9b0-11f1-83aa-1be806eb3ef7.jpg",
+      "content": "The National Health Service (NHS) has warned that critically low blood stocks could force the cancellation of surgeries across the country.\u202f[1] The alert follows a report that key blood types\u2014O negative, B negative and a type referred to as \u201cRo\u201d\u2014are in short supply, prompting officials to urge donors to book appointments.\u202f[1]\n\nThe warning matters because many elective and emergency procedures rely on a steady supply of compatible blood. A shortage could delay operations, extend hospital stays, and increase the risk of complications for patients awaiting treatment.\u202f[1]\n\nOn Thursday, NHS spokespersons released the notice after reviewing inventory levels at major blood banks. They identified O negative, B negative and \u201cRo\u201d blood types as the most critically low.\u202f[1] In response, the agency called on the public to schedule donation appointments, emphasizing that even a single unit can save a life.\u202f[1]\n\nBlood type O negative is the universal donor for red cells, making it highly valuable for emergency transfusions. B negative is rarer, especially among certain ethnic groups, and \u201cRo\u201d is not a standard designation in the ABO/Rh system; the report did not clarify the exact classification.\u202f[1]\n\nThe NHS collects blood through a network of voluntary donors, which is then tested for infectious diseases, typed, and stored in blood banks. The system is designed to match donors with patients based on blood type compatibility and to maintain a buffer of units for emergencies.\n\nShortages can arise from seasonal dips in donation rates, disruptions caused by public health crises, or logistical challenges in transporting and storing blood. The current deficit reflects a combination of these factors, according to NHS officials.\n\nPatients scheduled for surgeries that require blood transfusion\u2014such as cardiac, orthopedic, and cancer operations\u2014are the most directly affected. Surgeons may need to postpone procedures or seek alternative treatment plans, potentially impacting recovery timelines.\n\nThe NHS is also concerned about the strain on hospital resources if surgeries are delayed. Extended waiting times can increase the burden on operating theatres, staff, and post\u2011operative care units, potentially affecting overall patient throughput.\n\nIn light of the shortage, the NHS has launched a targeted campaign to encourage donations, especially from individuals who carry the scarce blood types. Donors are asked to book appointments through the NHS Blood and Transplant website and to bring a recent blood test if possible.\n\nWhile the call to action is clear, some potential donors may be hesitant due to health concerns or logistical barriers. The NHS is working to address these issues by offering flexible donation times and mobile collection units in underserved areas.\n\nThe situation underscores the importance of maintaining a robust blood supply chain. If the shortage persists, the NHS may need to implement stricter triage protocols for transfusion\u2011dependent patients and consider temporary adjustments to surgical schedules.\n\nNext steps include monitoring blood inventory levels over the coming weeks, coordinating with local blood banks to identify critical gaps, and evaluating the effectiveness of the donation campaign. The NHS will likely release updated guidance as new data become available.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o#0"
+    },
+    "pbs_1db8c6c6": {
+      "id": "pbs_1db8c6c6",
+      "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+      "category": "News",
+      "source": "pbs",
+      "time": "2026-12-17T05:26:05",
+      "read": "3 min read",
+      "mode": "long",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-4-1024x683.jpg",
+      "content": "The Supreme Court is set to hear former President Donald\u202fTrump\u2019s appeal of an $83\u202fmillion defamation judgment he owes writer E.\u202fJean\u202fCarroll, while four U.S. states have filed lawsuits against major technology firms over what they describe as \u201chigh\u2011risk\u201d artificial\u2011intelligence models. In a separate development, Russia and Ukraine completed a prisoner swap that involved more than 2,000 detainees. These three events, reported on Wednesday during the News Hour, touch on legal precedent, emerging technology regulation, and the ongoing conflict in Ukraine. [1]\n\nThe convergence of a high\u2011profile defamation case, state\u2011level AI litigation, and a large\u2011scale prisoner exchange illustrates how domestic legal battles and international diplomacy can unfold simultaneously, each carrying implications for policy, industry, and public trust. The Supreme Court\u2019s decision could shape the future of defamation law, the AI lawsuits may influence how tech companies develop and deploy machine learning systems, and the prisoner swap could affect the humanitarian and strategic dynamics of the Russia\u2011Ukraine war. [1]\n\nOn Wednesday, the News Hour announced that the Supreme Court will hear Trump\u2019s appeal of the $83\u202fmillion judgment. The case centers on a defamation claim brought by E.\u202fJean\u202fCarroll, who alleges that Trump made false statements about her. Trump is appealing the judgment, which was originally awarded in a federal court. The Supreme Court\u2019s review will focus on whether the lower court\u2019s ruling was legally sound. [1]\n\nDefamation law protects individuals from false statements that harm their reputation. In civil cases, the plaintiff must prove that the defendant made a false statement, that it was communicated to a third party, and that it caused damage. The amount awarded in this case reflects the court\u2019s assessment of the harm suffered by Carroll. (General context)\n\nThe Supreme Court\u2019s appellate process allows parties to challenge decisions from lower courts on legal grounds. A ruling in this case could set a precedent for how defamation claims involving public figures are evaluated, particularly regarding the burden of proof and the scope of permissible speech. (General context)\n\nThe lawsuits filed by four states target some of the world\u2019s largest tech companies, alleging that their AI models pose \u201chigh\u2011risk\u201d threats. The states claim that these systems can produce harmful or biased outcomes, and they seek regulatory oversight or liability. The specific companies and the nature of the AI models were not detailed in the brief summary. [1]\n\nArtificial\u2011intelligence models, especially large language models, learn from vast datasets and can generate text, images, or other outputs. Regulators and policymakers are increasingly concerned about potential misuse, bias, and lack of transparency in these systems. State\u2011level lawsuits represent one avenue for addressing these concerns outside of federal oversight. (General context)\n\nThe stakeholders in the AI litigation include the states, which seek to protect consumers and public safety; the tech companies, which argue that their models are innovative tools; and the broader public, whose data and interactions may be affected by AI deployment. The outcome could influence how companies design, test, and disclose AI capabilities. (General context)\n\nRussia and Ukraine completed a prisoner swap that involved more than 2,000 detainees, according to the News Hour. The exchange was conducted between the two governments, though the summary does not specify the identities or conditions of the prisoners. [1]\n\nPrisoner swaps are diplomatic tools used to release individuals held by opposing sides, often to mitigate humanitarian concerns or as part of broader negotiations. In the context of the Russia\u2011Ukraine conflict, such exchanges can provide relief to families and may signal a willingness to engage in limited dialogue. (General context)\n\nThe primary stakeholders in the swap are the Russian and Ukrainian governments, the prisoners themselves, and their families. The exchange may also impact public perception of each side\u2019s commitment to humanitarian norms and could influence future negotiations or ceasefire agreements. (General context)\n\nThe Supreme Court\u2019s hearing could clarify the limits of defamation law when applied to former presidents, potentially affecting future litigation involving public figures. The AI lawsuits may prompt stricter regulatory frameworks or new industry standards for machine\u2011learning systems, especially those deemed high risk. The prisoner swap, while a humanitarian gesture, could alter the strategic calculus of the conflict, possibly affecting troop deployments or diplomatic engagement. (Analysis)\n\nObservers should note the exact date and time of the Supreme Court\u2019s hearing, as the decision will be announced after oral arguments. The states filing the AI lawsuits may file additional motions or seek injunctive relief, while the Russian and Ukrainian governments may release further details about the terms of the prisoner exchange. These developments will shape the next chapters of legal, technological, and geopolitical discourse. (What to watch next)",
+      "sources": [
+        {
+          "n": 1,
+          "label": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment"
+        }
+      ],
+      "original_url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
+      "guid": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment"
+    },
+    "conversation_2789348a": {
+      "id": "conversation_2789348a",
+      "title": "\u2018Strict liability\u2019: The legal standard several states are using to try to rein in AI",
+      "category": "Science",
+      "source": "conversation",
+      "time": "2026-12-17T05:26:41",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://images.theconversation.com/files/779190/original/file-20261216-62-s1diol.jpg?ixlib=rb-4.1.1&amp;rect=0%2C400%2C4800%2C2400&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop",
+      "content": "A growing number of states are adopting strict liability as a legal standard to hold AI developers and users accountable, a move that could shift the burden of risk from the public to the companies behind the technology.[1]\n\nThe shift reflects concerns that AI systems can cause harm without clear fault, and that traditional negligence frameworks may be inadequate. By imposing strict liability, regulators aim to incentivize safer AI design and deployment.[1]\n\nIn recent months, state legislatures and courts have begun to codify strict liability rules that apply to AI\u2011related incidents. The new rules would require companies to bear responsibility for damages regardless of intent or negligence.[1]\n\nUnder the proposed framework, a company that deploys an AI system that causes injury or property damage could be held liable even if it had taken all reasonable precautions.[1]\n\nStrict liability is a well\u2011established doctrine in product liability law, where manufacturers can be held responsible for defects that cause harm. Applying it to AI extends this principle to software and automated decision systems.\n\nAI systems are increasingly used in high\u2011stakes domains such as autonomous vehicles, medical diagnostics, and financial trading, raising the stakes for potential harm.\n\nTraditional negligence law requires plaintiffs to prove that a defendant failed to exercise reasonable care. Critics argue that this standard is too slow and difficult to apply to complex AI systems.\n\nFor AI companies, strict liability could mean higher compliance costs and a greater incentive to invest in safety testing and risk mitigation.[1]\n\nConsumers and the public may benefit from increased accountability, but they could also face higher prices or reduced access to AI services if companies pass on costs.\n\nRegulators and policymakers are balancing the need to protect the public with the risk of stifling innovation in a rapidly evolving industry.\n\nIf adopted widely, strict liability could reshape the legal landscape for AI, creating a more predictable framework for liability and encouraging proactive safety measures.[1]\n\nCritics warn that the doctrine could lead to defensive practices, such as over\u2011cautious deployment or reluctance to adopt new AI technologies.\n\nThe next steps include pending legislation in several state legislatures, upcoming court rulings on AI\u2011related incidents, and industry responses to the new liability regime.[1]\n\nStakeholders will need to monitor how courts interpret strict liability in AI cases and whether federal guidance follows state initiatives.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Conversation",
+          "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348"
+        }
+      ],
+      "original_url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+      "guid": "tag:theconversation.com,2011:article/299348"
+    },
+    "fullfact_0731aae8": {
+      "id": "fullfact_0731aae8",
+      "title": "Deepfake video of Andy Burnham supposedly saying spare rooms should be used for migrants circulates online",
+      "category": "News",
+      "source": "fullfact",
+      "time": "2026-12-17T05:27:24",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "https://fullfact.org/media/images/andy_burnham_organic_CROP.4bf73317.fill-1200x630.jpg",
+      "content": "A video that appears to show the Prime Minister discussing a plan to house illegal immigrants in spare rooms has been circulating online, but it is a deepfake and does not feature the Prime Minister or Andy Burnham. The footage was identified as a fabricated video that misattributes remarks to a political figure. [1]\n\nThe false clip has fueled confusion about the UK government\u2019s immigration policy and illustrates how quickly synthetic media can spread misinformation. The claims made in the video are unsubstantiated and have no basis in any official statement. [1]\n\nThe clip shows a man speaking about a plan with the Home Secretary to house illegal immigrants in spare rooms. The footage was later confirmed to be a deepfake. [1]\n\nThe video purports that the Prime Minister has devised this scheme with the Home Secretary, but Andy Burnham, a Labour MP, did not make these remarks. The video has been widely shared on social media platforms. [1]\n\nThe rapid spread of the clip demonstrates how easily unverified content can reach large audiences, especially when it involves high\u2011profile political figures. The video\u2019s circulation has prompted concerns about the potential impact on public discourse. [1]\n\nDeepfakes are AI\u2011generated videos that can convincingly alter a person\u2019s appearance or voice. Their increasing sophistication has raised concerns about political manipulation and the spread of false information. This technology can create realistic but entirely fabricated footage that is difficult for the average viewer to detect. [general context]\n\nThe UK has faced scrutiny over its immigration policies, with debates about housing for migrants and the use of spare rooms. While the policy context is complex, the claims in the video are not supported by any official documentation or statements. [general context]\n\nAndy Burnham is a Labour MP for Leigh and former mayor of Manchester. He has not been involved in any policy related to housing illegal immigrants in spare rooms. [general context]\n\nThe Prime Minister, Rishi Sunak, has not announced any such policy, and the Home Secretary, Suella Braverman, has also not made statements about a spare\u2011room scheme. [general context]\n\nThe misinformation could influence public opinion on immigration policy and affect the reputations of the individuals depicted. It also risks undermining trust in official statements and could contribute to polarization around immigration issues. [general context]\n\nThe spread of the video may prompt calls for stricter regulation of synthetic media and for platforms to improve their detection and removal of deepfakes. It also highlights the need for better media literacy among the public. [general context]\n\nThe incident underscores the importance of fact\u2011checking and the role of social media platforms in policing misinformation. It raises questions about the legal and ethical responsibilities of content creators and the mechanisms for holding them accountable. [analysis]\n\nFact\u2011checkers and social media platforms are monitoring the situation, and the UK government may issue a statement clarifying the misinformation. The next steps will involve determining how to prevent similar deepfakes from influencing public debate and ensuring that accurate information is readily available. [general context]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Full Fact",
+          "url": "https://fullfact.org/immigration/deepfake-andy-burnham-video/"
+        }
+      ],
+      "original_url": "https://fullfact.org/immigration/deepfake-andy-burnham-video/",
+      "guid": "https://fullfact.org/immigration/deepfake-andy-burnham-video/"
     }
   },
   "featured": {
-    "hero": "dw_1d1e16f4",
+    "hero": "googlenews_b13a494e",
     "stack": [
-      "googlenews_775a6cdd",
-      "aljazeera_8032e316",
-      "abcau_3de3300c"
+      "smh_b7da5580",
+      "bbc_5e0f568b",
+      "pbs_1db8c6c6"
     ],
     "latest": [
+      "pbs_1db8c6c6",
+      "bbc_5e0f568b",
+      "smh_b7da5580",
+      "dw_1d1e16f4",
       "abcau_3de3300c",
-      "aljazeera_8032e316",
-      "googlenews_775a6cdd",
-      "snopes_eb494429",
-      "cjr_0e1bbe29",
-      "smh_ff34a780"
+      "aljazeera_8032e316"
     ],
     "world": [
+      "smh_b7da5580",
       "dw_1d1e16f4",
       "aljazeera_8032e316",
-      "abcau_3de3300c",
-      "smh_ff34a780"
+      "abcau_3de3300c"
     ]
   },
   "categoryIndex": {
     "News": [
+      "fullfact_0731aae8",
+      "snopes_eb494429",
+      "cjr_0e1bbe29",
       "ap_333ef153",
       "cjr_9b42fe5d",
       "snopes_3270b78f",
       "npr_3ac0491b",
       "pbs_a9987d94",
       "npr_87ed7cf3",
-      "cjr_b9bc42f5",
-      "ap_b263b432",
-      "pbs_96e3d121",
-      "snopes_a0574175"
+      "cjr_b9bc42f5"
     ],
     "World": [
+      "smh_ff34a780",
       "bbc_4faa5de4",
       "irishtimes_53949a2d",
       "reuters_1c02a62a",
@@ -16045,8 +16046,7 @@
       "abcau_aad60ee2",
       "cna_d5729096",
       "csmonitor_0e3442d7",
-      "france24_720d27fd",
-      "cna_1c983ab3"
+      "france24_720d27fd"
     ],
     "Politics": [
       "bbc_de34aa05",
@@ -16061,6 +16061,7 @@
       "bbc_2bcc4d9e"
     ],
     "Sports": [
+      "googlenews_775a6cdd",
       "googlenews_72e80a87",
       "googlenews_7da45089",
       "googlenews_63f22849",
@@ -16069,8 +16070,7 @@
       "googlenews_168cea97",
       "googlenews_51ab62bb",
       "googlenews_010ac543",
-      "googlenews_890ac4fb",
-      "googlenews_d811e764"
+      "googlenews_890ac4fb"
     ],
     "Health": [
       "googlenews_2e6d1121",
@@ -16085,6 +16085,7 @@
       "bbc_3757a11c"
     ],
     "Science": [
+      "conversation_2789348a",
       "nasa_c55c53bb",
       "npr_c6e38cb9",
       "conversation_c3cbca79",
@@ -16093,8 +16094,7 @@
       "berkeleyuniv_62a205b0",
       "nasa_1983d54c",
       "npr_80d2a774",
-      "nasa_9e0bbe95",
-      "nature_d2b11bfa"
+      "nasa_9e0bbe95"
     ],
     "Business": [
       "marketwatch_4af18c13",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "France's top court rejects Marine Le Pen appeal in embezzlement case",
+  "breaking": "Trump is willing to export more chips to China, Beijing says after dinner with Xi - SMH.com.au",
   "events": [
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
+    "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn - ESPN",
     "France's top court rejects Marine Le Pen appeal in embezzlement case",
-    "Was daily 10,000-step walking goal created to market Japanese pedometer?",
-    "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays - ESPN",
-    "Ohio reports first measles death in decades, bringing U.S. toll this year to 18 "
+    "Trump is willing to export more chips to China, Beijing says after dinner with X",
+    "Was daily 10,000-step walking goal created to market Japanese pedometer?"
   ]
 }
