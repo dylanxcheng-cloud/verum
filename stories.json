@@ -1,125 +1,5 @@
 {
   "stories": {
-    "bangkokpost_c5b44598": {
-      "id": "bangkokpost_c5b44598",
-      "title": "France counts cost of violent protests, 1,800 arrested",
-      "category": "World",
-      "source": "bangkokpost",
-      "time": "2026-10-18T10:45:50",
-      "read": "3 min read",
-      "mode": "compact",
-      "image": "https://static.bangkokpost.com/media/content/20261018/c1_6270643_700.jpg",
-      "content": "France is now tallying the financial fallout from a wave of violent protests that erupted on Saturday, leaving 1,800 people in custody, a historic town hall ablaze, and widespread looting across the capital. The government\u2019s assessment of the damage is expected to reveal the full cost of the unrest. [1]\n\nThe scale of the damage and the number of arrests signal a significant challenge for Parisian authorities and the broader French economy. The protests, which were described as violent, caused extensive property damage and disrupted daily life in several neighborhoods. [1]\n\nOn Saturday, demonstrators clashed with police in multiple districts of Paris, leading to widespread damage to public and private property. The police detained 1,800 individuals in connection with the disturbances. A historic town hall, a key municipal building, was set on fire during the unrest. Reports also indicated that looting occurred in several areas, further compounding the damage. The French government has begun a formal process to calculate the total cost of the incidents. [1]\n\nTown halls in France serve as the administrative heart of local governments, housing municipal offices and often acting as symbolic sites of civic life. The destruction of such a building is therefore both a practical and symbolic blow to the community. [1]\n\nFrance has a long tradition of street protests, from the 1968 May uprisings to more recent movements such as the anti\u2011gilets and labor strikes. These demonstrations have historically drawn large crowds and sometimes escalated into violence, prompting significant police responses. [1]\n\nThe French police force, comprising the National Police and the Gendarmerie, is responsible for maintaining public order during civil unrest. In incidents of widespread violence, both forces coordinate to manage crowds, secure key sites, and arrest participants. [1]\n\nThe municipality of Paris, whose town hall was damaged, will face substantial repair costs and potential disruptions to municipal services. Local businesses in affected neighborhoods have reported losses from property damage and looting, which may affect their operations and revenue. [1]\n\nIndividuals arrested during the protests will undergo legal proceedings that could result in fines, community service, or imprisonment, depending on the severity of their offenses. The large number of arrests raises questions about the capacity of the judicial system to process cases efficiently. [1]\n\nThe financial impact of the protests extends beyond immediate repair costs. It includes the replacement of stolen goods, compensation for victims, and increased security measures to prevent future incidents. These costs will likely be reflected in municipal and national budgets. [1]\n\nPublic perception of safety may be affected by the scale of the unrest, potentially influencing voter sentiment and the political climate ahead of upcoming elections. The protests also highlight tensions between citizens and authorities, which could shape future policy discussions. [1]\n\nThe government\u2019s calculation of the costs of the violent protests will provide a clearer picture of the economic toll of civil unrest in France. This data may inform future decisions on policing strategies, public safety budgets, and community engagement initiatives. [1]\n\nThe large number of arrests could prompt a review of policing tactics and civil liberties, as stakeholders weigh the balance between maintaining order and protecting individual rights. The outcomes of such reviews may influence reforms in law enforcement and judicial procedures. [1]\n\nAuthorities are expected to release a detailed cost estimate in the coming weeks, while courts will begin processing the 1,800 arrests. The timeline for these developments remains uncertain, but they will be closely monitored by policymakers, the public, and the media. [1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3339263/france-counts-cost-of-violent-protests-1800-arrested"
-        }
-      ],
-      "original_url": "https://www.bangkokpost.com/world/3339263/france-counts-cost-of-violent-protests-1800-arrested",
-      "guid": ""
-    },
-    "guardian_ab7c88f1": {
-      "id": "guardian_ab7c88f1",
-      "title": "Japan to launch world-first mission to collect samples from Martian moon",
-      "category": "Science",
-      "source": "guardian",
-      "time": "2026-10-18T10:46:18",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/240753a4b6511a8a20ded060ec9fcddea78639c0/0_114_1280_1024/master/1280.jpg?width=140&quality=85&auto=format&fit=max&s=a692ed1b3cce762c747b5d084b1bf7f4",
-      "content": "JAXA announced a five\u2011year mission to Phobos, the world\u2019s first to bring back samples from the Martian moon. [1]\n\nThe mission could unlock clues about how the two tiny, potato\u2011shaped moons of Mars formed and even reveal whether organic material that might have seeded life on Earth was present there. [1]\n\nThe Japanese space agency said the spacecraft will launch within the next few years and return to Earth after a five\u2011year journey. [1]\n\nPhobos is one of the two small, potato\u2011shaped moons orbiting Mars. [1]\n\nScientists hope the mission will provide clues to how Phobos and its smaller sibling Deimos formed and shed light on the origins of life in the solar system. [1]\n\nJAXA, Japan\u2019s national space agency, has led several interplanetary missions, including the Hayabusa asteroid sample\u2011return missions.\n\nSample\u2011return missions to other bodies, such as the Moon and near\u2011Earth asteroids, have returned material for detailed laboratory study, but no mission has yet targeted a Martian moon.\n\nPhobos and Deimos are irregularly shaped, small moons; Phobos is the larger of the two.\n\nThe origin of the Martian moons is debated, with hypotheses ranging from captured asteroids to co\u2011formation with Mars.\n\nThe mission will involve Japanese scientists, engineers, and funding agencies, and will be of interest to the international planetary science community.\n\nThe returned samples could be studied by laboratories worldwide, offering new data on the composition of the Martian system.\n\nIf the samples contain organic molecules, they could provide evidence that life\u2011building blocks were present in the early solar system.\n\nThe mission\u2019s findings could influence theories about the delivery of organic material to Earth and inform future exploration of Mars and its moons.\n\nJAXA will release further technical details, including launch schedules and spacecraft design, as the project moves from planning toward execution.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/science/2026/oct/18/japan-mission-mars-moon-phobos-samples"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/science/2026/oct/18/japan-mission-mars-moon-phobos-samples",
-      "guid": "https://www.theguardian.com/science/2026/oct/18/japan-mission-mars-moon-phobos-samples"
-    },
-    "csmonitor_73942cf8": {
-      "id": "csmonitor_73942cf8",
-      "title": "Can Democrats win back Christian voters? A Kansas pastor charts a faith-based campaign.",
-      "category": "World",
-      "source": "csmonitor",
-      "time": "2026-10-18T10:46:47",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://images.csmonitor.com/csm/2026/10/1016_NKANSAS_bookstore.jpg?alias=standard_900x600",
-      "content": "Adam Hamilton, a megachurch pastor, is running a surprisingly competitive campaign for the U.S. Senate seat in Kansas, a state that has not elected a Democrat to that office in nearly a century. [1]\n\nThe race could signal a shift in how Christian voters engage with national politics and test the Democratic Party\u2019s outreach strategies in a traditionally Republican stronghold. [1]\n\nHamilton\u2019s campaign is described as faith\u2011based, drawing on his pastoral background to appeal to voters who prioritize religious values. [1] He is challenging incumbent Republican Senator Roger\u202fMarshall, who has held the seat since 2015. [1]\n\nThe campaign\u2019s focus on faith seeks to mobilize Christian voters who have historically leaned Republican, offering an alternative that blends religious messaging with Democratic policy positions. [1]\n\nKansas has been a Republican stronghold in federal elections, with no Democratic Senate representation for almost 100\u202fyears. [1]\n\nThe state\u2019s political landscape has been shaped by conservative values and a strong evangelical presence, which has traditionally aligned with the GOP.\n\nThe Senate seat is up for election in 2024, and the incumbent, Marshall, has maintained a solid base of support among Kansas voters.\n\nThe campaign engages religious communities, the Democratic Party, and the Republican establishment, creating a complex web of interests.\n\nFor voters, the race offers a choice between a faith\u2011based Democratic candidate and a long\u2011serving Republican incumbent, potentially reshaping local political dynamics.\n\nIf Hamilton gains traction, it could demonstrate the viability of faith\u2011based messaging for Democrats in conservative states, challenging assumptions about the limits of religious outreach.\n\nA win would alter the balance of power in the Senate and could shift national policy debates, especially on issues where religious values intersect with legislative priorities.\n\nThe campaign will focus on upcoming primary and general election dates, with key fundraising and outreach milestones ahead, making the next few months critical for both candidates.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Christian Science Monitor",
-          "url": "https://www.csmonitor.com/USA/Politics/2026/1018/kansas-senate-hamilton-christian-marshall?icid=rss"
-        }
-      ],
-      "original_url": "https://www.csmonitor.com/USA/Politics/2026/1018/kansas-senate-hamilton-christian-marshall?icid=rss",
-      "guid": "fd1e81ee5e9bf989a6d88d08616cc10b"
-    },
-    "npr_590b3164": {
-      "id": "npr_590b3164",
-      "title": "Hot flashes, night sweats, insomnia \u2013 OB-GYNS set new rules for menopause treatment",
-      "category": "Science",
-      "source": "npr",
-      "time": "2026-10-18T10:47:53",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3630x2042+0+83/resize/1400/quality/85/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb6%2F34%2Fd9c3bde94f53b06e88c7599041d1%2Fgettyimages-151055685.jpg",
-      "content": "The American College of Obstetricians and Gynecologists (ACOG) has updated its guidelines for the treatment of symptoms commonly associated with menopause, including hot flashes, night sweats, and insomnia, for the first time since 2014.\u202f[1]\n\nThe revision comes at a time when millions of women worldwide experience menopausal symptoms that can interfere with daily life. By revising its recommendations, ACOG aims to provide clinicians with clearer, evidence\u2011based guidance on how to manage these complaints, potentially influencing prescribing practices, patient counseling, and insurance coverage.\n\nACOG released the new guidelines in a statement that did not specify a particular date. The update is part of the organization\u2019s ongoing effort to keep its practice bulletins current with the latest research. The guidelines now address the most common menopausal complaints\u2014hot flashes, night sweats, and insomnia\u2014highlighting the need for individualized treatment plans.\n\nMenopause marks the end of a woman\u2019s reproductive years, typically occurring between ages 45 and 55. The hormonal changes that accompany this transition can trigger a range of symptoms, from vasomotor disturbances like hot flashes to sleep disruptions and mood swings. Historically, clinicians have relied on a mix of hormone therapy, lifestyle modifications, and non\u2011hormonal medications to alleviate these issues.\n\nClinical guidelines such as those issued by ACOG are developed through systematic reviews of the medical literature, expert consensus, and consideration of patient preferences. They serve as a roadmap for practitioners, helping to standardize care and ensure that treatment decisions are grounded in the best available evidence.\n\nThe primary stakeholders in this update are obstetricians, gynecologists, and primary\u2011care physicians who treat menopausal patients, as well as the patients themselves. Insurers and health\u2011policy makers also monitor guideline changes, as they can affect coverage decisions and reimbursement rates.\n\nFor clinicians, the new guidelines may prompt a reassessment of current prescribing habits, especially regarding hormone therapy and its alternatives. Patients may benefit from more tailored recommendations that consider their individual risk profiles and symptom severity. Insurance providers may adjust coverage policies to align with the updated recommendations, potentially affecting out\u2011of\u2011pocket costs for women seeking treatment.\n\nWhile the guidelines do not detail specific therapeutic regimens, they likely incorporate recent research findings that have emerged since the last update in 2014. The emphasis on a broader range of symptoms suggests a move toward a more comprehensive approach to menopausal care, acknowledging that hot flashes, night sweats, and insomnia often coexist and can amplify each other\u2019s impact.\n\nGoing forward, clinicians will need to familiarize themselves with the revised recommendations and integrate them into practice. Professional societies may offer continuing\u2011education modules to aid in the transition. Patients will likely encounter updated counseling materials, and insurers may revise policy documents to reflect the new guidance. The next few months will see the practical implementation of these guidelines, with ongoing monitoring to assess their effect on treatment patterns and patient outcomes.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "NPR",
-          "url": "https://www.npr.org/2026/10/16/nx-s1-6005201/health-treatment-menopause-hot-flash-night-sweats-insomnia"
-        }
-      ],
-      "original_url": "https://www.npr.org/2026/10/16/nx-s1-6005201/health-treatment-menopause-hot-flash-night-sweats-insomnia",
-      "guid": "https://www.npr.org/2026/10/16/nx-s1-6005201/health-treatment-menopause-hot-flash-night-sweats-insomnia"
-    },
-    "aljazeera_bf235b88": {
-      "id": "aljazeera_bf235b88",
-      "title": "EU condemns Israeli settler attack on diplomats in occupied West Bank",
-      "category": "World",
-      "source": "aljazeera",
-      "time": "2026-10-18T15:41:37",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20261018__D3MD4UD__v1__HighRes__IsraelPalestinianConflictProtestSettlement-1792333258.jpg?resize=1920%2C1440",
-      "content": "The European Union has formally condemned an attack by Israeli settlers on European diplomats in the occupied West Bank, demanding accountability for the incident. [1] The condemnation follows reports that the diplomats were assaulted amid a broader wave of violence targeting Palestinian olive farmers in the region. [1]\n\nThe EU\u2019s statement underscores the seriousness with which it views violations of diplomatic immunity and the protection of civilians in conflict zones. The incident raises concerns about the safety of foreign officials and the stability of the fragile security situation that surrounds Palestinian agricultural communities.\n\nAccording to the EU\u2019s brief, the attack took place in the occupied West Bank, where European diplomats were present. [1] The assault occurred in the context of ongoing violence against Palestinian olive farmers, who have long faced threats to their livelihoods from settler activity. [1] The EU\u2019s demand for accountability signals that it expects Israeli authorities to investigate the perpetrators and take appropriate measures. [1]\n\nEuropean diplomatic missions operate under the Vienna Convention on Diplomatic Relations, which grants diplomats immunity from local jurisdiction. This legal framework is designed to protect foreign officials from harassment and violence, ensuring they can carry out their duties without fear.\n\nIsraeli settlements in the West Bank have been a point of contention since the 1967 occupation. International law, as interpreted by the United Nations, considers these settlements illegal, though Israel disputes this assessment. The presence of settlers in contested areas often leads to clashes with Palestinian residents, especially in agricultural zones.\n\nOlive farming is a cornerstone of the Palestinian economy in the West Bank, with many families relying on olive trees for both income and cultural identity. Over the years, Palestinian farmers have reported repeated incidents of vandalism, theft, and intimidation by settler groups, which hampers their ability to cultivate and harvest their crops.\n\nThe stakeholders in this situation include EU member states, whose diplomats were directly affected; the Israeli government, which is responsible for maintaining order and protecting foreign missions; Palestinian farmers, who face ongoing threats to their livelihoods; and settler organizations, whose actions have sparked international criticism.\n\nThe attack could strain diplomatic relations between the EU and Israel, potentially prompting calls for sanctions or other punitive measures. It may also lead to legal proceedings against the individuals involved, should Israeli authorities comply with the EU\u2019s demand for accountability.\n\nFrom an international law perspective, the incident highlights the challenges of enforcing diplomatic immunity in conflict zones and the difficulties of protecting civilian populations in disputed territories. The EU\u2019s response may influence future diplomatic engagements and the broader discourse on settlement policy.\n\nLooking ahead, the EU is expected to convene a meeting of its foreign affairs ministers to discuss the incident and determine further action. Israeli authorities are likely to launch an investigation into the attackers, with a deadline set by the EU for a preliminary report. The outcome of these steps will shape the trajectory of EU\u2011Israel relations and the protection of Palestinian agricultural communities.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/10/18/eu-condemns-israeli-settler-attack-on-diplomats-in-occupied-west-bank?traffic_source=rss"
-        }
-      ],
-      "original_url": "https://www.aljazeera.com/news/2026/10/18/eu-condemns-israeli-settler-attack-on-diplomats-in-occupied-west-bank?traffic_source=rss",
-      "guid": "https://www.aljazeera.com/?t=1792332543"
-    },
-    "bbc_ccbdd2f6": {
-      "id": "bbc_ccbdd2f6",
-      "title": "Ending corridor care in hospitals for children a priority, says health secretary",
-      "category": "Health",
-      "source": "bbc",
-      "time": "2026-10-18T15:41:42",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/072c/live/c5368950-cad0-11f1-b5ff-6fb710f59c84.jpg",
-      "content": "Health Secretary Yvette Cooper announced that ending corridor care for children is a priority and pledged \u00a3140\u202fmillion to strengthen England\u2019s urgent\u2011care system ahead of the winter season.\u202f[1]\n\nThe move addresses long\u2011standing concerns that children are sometimes left waiting in hospital corridors for assessment or treatment, a practice that can compromise safety and erode confidence in the health system. The investment aims to bolster urgent\u2011care services that will be critical as winter pressures mount.\u202f[1]\n\nIn a statement released by the Department of Health and Social Care, Cooper said the government would work to eliminate corridor care for children and announced the \u00a3140\u202fmillion earmarked for urgent\u2011care expansion. The announcement was made in the context of preparing for the winter season.\u202f[1]\n\nCorridor care occurs when patients, including children, are placed in hospital corridors while awaiting assessment or treatment. The practice has been criticised for exposing vulnerable patients to unsafe environments and for signalling gaps in hospital capacity.\u202f[1]\n\nEngland\u2019s urgent\u2011care system provides rapid access to medical care for non\u2011emergency conditions, often through community\u2011based facilities. The \u00a3140\u202fmillion earmarked by the government will support the expansion and improvement of these services.\u202f[1]\n\nThe issue of corridor care has been highlighted in multiple reports and investigations over the past decade, with several hospitals identified as having high rates of children waiting in corridors. The problem has been linked to staffing shortages, bed shortages, and the increasing demand for emergency services.\n\nThe urgent\u2011care system has evolved over the past twenty years, with a focus on decentralising care and reducing pressure on emergency departments. The system now includes urgent treatment centres, walk\u2011in clinics, and community\u2011based urgent\u2011care teams.\n\nChildren and their families are the most directly affected, as corridor care can delay treatment and increase anxiety. Healthcare professionals, including nurses and doctors, also face challenges when managing patients in non\u2011clinical spaces.\n\nLocal NHS trusts and health authorities will be responsible for implementing the changes required to end corridor care and for deploying the new funding into urgent\u2011care services. The allocation of resources will involve coordination between national and local bodies.\n\nIf successful, the measures could reduce waiting times for children, improve safety, and restore public confidence in hospital care. The additional funding may also allow urgent\u2011care facilities to expand capacity, thereby easing the burden on emergency departments during the winter months.\n\nThe \u00a3140\u202fmillion investment represents a significant financial commitment that will require careful management to ensure that funds are used effectively and that the intended improvements are achieved. The government will likely monitor the use of the money through regular reporting and audits",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kezgd77qlo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/cm2kezgd77qlo?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/cm2kezgd77qlo#0"
-    },
     "straitstimes_9bd4a9da": {
       "id": "straitstimes_9bd4a9da",
       "title": "Palm oil stocks tumble as S\u2019pore looks for firms responsible for haze: Markets this week - The Straits Times",
@@ -15999,32 +15879,154 @@
       ],
       "original_url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
       "guid": "https://www.aljazeera.com/?t=1797535361"
+    },
+    "reuters_c9e80540": {
+      "id": "reuters_c9e80540",
+      "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say - Reuters",
+      "category": "World",
+      "source": "reuters",
+      "time": "2026-12-18T04:51:24",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f3/Flag_of_Russia.svg/960px-Flag_of_Russia.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "content": "A senior U.S. diplomat in Russia is reportedly delaying the designation of wrongful detentions of American citizens, according to sources.\u202f[1]\n\nThe delay could hamper the U.S. government\u2019s ability to provide consular assistance and to apply diplomatic pressure on Moscow to secure the release of detained Americans.\u202f[1]\n\nSources say that the U.S. envoy to Russia, identified as Witkoff, is stalling the process that would formally recognize certain Americans as wrongfully detained.\u202f[1] The designation is a key step that triggers a coordinated response from the State Department and the Office of the Special Envoy for Hostage Affairs.\n\nIn the United States, the designation of a wrongful detention is a formal declaration that a citizen is being held without legal basis, and it activates a range of diplomatic tools. The process typically involves the State Department, the Office of the Inspector General, and the Office of the Special Envoy for Hostage Affairs, which together coordinate consular support, public statements, and negotiations.\n\nThe Americans who are detained, their families, and the U.S. government are directly affected by the delay.\u202f[1] Families may face uncertainty about the status of their loved ones, while the government may find its diplomatic leverage limited.\u202f[1] Russian authorities, who are the host state, also have an interest in how the U.S. responds.\u202f[1]\n\nIf the envoy continues to stall, it could signal a shift in U.S. diplomatic priorities or a reluctance to engage in high\u2011stakes negotiations with Russia.\u202f[1] The delay may also strain relations between Washington and Moscow, as it could be perceived as a lack of urgency on the part of the United States.\u202f[1]\n\nThe next development will be the State Department\u2019s decision on whether to move forward with the wrongful\u2011detention designation.\u202f[1] Congressional oversight committees may also seek to investigate the delay, and any public statement by the envoy could clarify the reasoning behind the stall.\u202f[1] The reporting does not specify a deadline for the designation process.\u202f[1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
+      "guid": "CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA"
+    },
+    "npr_fa2f4a26": {
+      "id": "npr_fa2f4a26",
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "category": "News",
+      "source": "npr",
+      "time": "2026-12-18T04:51:26",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x3949+0+10/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg",
+      "content": "The European Union has imposed a record fine of 1.9\u202fbillion euros ($2\u202fbillion) on TikTok for its \u201caddictive\u201d design, demanding the removal of features such as infinite scroll and autoplay that keep users engaged for extended periods.1\n\nThe sanction marks the most severe penalty ever levied against a social\u2011media platform by the EU, underscoring the bloc\u2019s growing willingness to regulate digital services that may harm user well\u2011being or distort competition.1\n\nEU regulators announced the fine on Thursday, citing evidence that TikTok\u2019s algorithmic feed and autoplay functionality create a highly engaging, potentially addictive experience. The decision also requires the platform to eliminate infinite scroll and autoplay within a specified timeframe, or face further enforcement action.1\n\nThe penalty is grounded in the EU\u2019s Digital Services Act, a comprehensive regulatory framework that imposes obligations on large online platforms to protect users and ensure fair competition. Under the Act, operators must address risks related to content, data protection, and user safety, and can be fined up to 6\u202f% of global turnover for serious breaches.1\n\nTikTok, owned by Chinese company ByteDance, has rapidly become one of the world\u2019s most popular short\u2011form video platforms, attracting millions of users across the EU. The platform\u2019s algorithmic recommendation engine, which curates content in real time, has been a focal point of scrutiny for its potential to foster addictive use patterns.1\n\nThe EU\u2019s regulatory approach has evolved over the past decade, with increasing fines for privacy violations and content\u2011moderation failures. The 1.9\u202fbillion\u2011euro fine is the largest imposed under the Digital Services Act, surpassing previous penalties levied against other tech giants.1\n\nKey stakeholders include TikTok, which must redesign its user interface to comply with the new requirements; EU regulators, who will monitor implementation; advertisers, who may see changes in engagement metrics; and competitors, who could benefit from a more level playing field.1\n\nRemoving infinite scroll and autoplay will likely alter the user experience, potentially reducing the time users spend on the platform and affecting TikTok\u2019s revenue streams tied to advertising and in\u2011app purchases.1\n\nFinancially, the fine represents a significant hit to TikTok\u2019s operations, especially given the platform\u2019s high growth trajectory in the EU market. The company may also face additional penalties if it fails to comply within the stipulated period.1\n\nThe ruling signals a broader regulatory trend toward prioritizing user well\u2011being and transparency in algorithmic design. It may prompt other platforms to preemptively adjust their interfaces to avoid similar sanctions.1\n\nTikTok has indicated it will review the EU\u2019s demands and may seek legal recourse or negotiate a compliance plan. The outcome of any appeal will set precedent for how the Digital Services Act is enforced in future cases.1\n\nGoing forward, the EU will monitor TikTok\u2019s compliance with the removal of infinite scroll and autoplay, and may impose further fines if the platform does not meet the deadline. The case also raises questions about the balance between innovation, user engagement, and regulatory oversight in the digital economy.1",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+        }
+      ],
+      "original_url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+      "guid": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+    },
+    "googlenews_1224a489": {
+      "id": "googlenews_1224a489",
+      "title": "Opinion | Answering your questions about getting another measles vaccine - The Washington Post",
+      "category": "Health",
+      "source": "googlenews",
+      "time": "2026-12-18T04:51:32",
+      "read": "3 min read",
+      "mode": "long",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28146%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27226%27%20cy%3D%27353%27%20r%3D%27140%27%20fill%3D%27hsl%28186%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Parents in Massachusetts are rethinking family trips as measles cases rise, prompting many to ask whether their children need an additional dose of the measles\u2011mumps\u2011rubella (MMR) vaccine. An opinion piece in *The Washington Post* addressed these questions, citing updated guidance from the state\u2019s Department of Health and Human Services and reflecting a broader national conversation about vaccine timing and travel safety.1\n\nThe issue matters because measles is one of the most contagious diseases known, and outbreaks can spread quickly in communities with low vaccination coverage. Parents who travel internationally or to areas with recent cases face heightened risk, and health officials are urging them to review their children\u2019s immunization status.1\n\nThe *Washington Post* article began by answering common questions about receiving a second measles shot. It explained that the standard U.S. schedule recommends the first MMR dose at 12\u201315 months and a second dose at 4\u20136 years, but that some parents wonder whether an earlier booster might be advisable if a child is traveling or if a new outbreak emerges.1\n\nThe piece noted that the Massachusetts Department of Health and Human Services (MDHHS) recently issued updated recommendations for babies, suggesting that certain infants might receive an earlier MMR dose under specific circumstances.1 The guidance was part of a broader effort to keep up with evolving epidemiological data on measles transmission.1\n\nIn addition to the official recommendations, the article highlighted media coverage from outlets such as *The Atlantic*, *WOODTV.com*, *The Boston Globe*, and PBS, all of which reported on the growing measles predicament and the public\u2019s response.1 These reports underscored a trend of parents reassessing travel plans for their youngest children amid rising case counts.1\n\nThe standard MMR schedule is designed to provide optimal immunity: the first dose primes the immune system, and the second dose, given several years later, boosts antibody levels.1 When a child receives the vaccine earlier than scheduled, the immune response may not be as robust, potentially leaving them vulnerable if they later receive a second dose.1\n\nMDHHS\u2019s updated guidance reflects a careful balance between protecting infants who are too young for the routine second dose and ensuring that early boosters do not compromise long\u2011term immunity.1 The department emphasized that any deviation from the standard schedule should be discussed with a pediatrician.1\n\nHealthcare providers in Massachusetts are now advising parents to check their children\u2019s vaccination records before planning trips, especially to countries where measles remains endemic or where outbreaks have been reported.1 Pediatricians are also encouraged to document any early MMR doses and to schedule the second dose at the appropriate age.1\n\nPublic health officials warn that measles can spread rapidly in settings where many people are unvaccinated or under\u2011vaccinated, such as schools, daycares, and travel groups.1 The risk is especially acute for infants who cannot yet be vaccinated.1\n\nThe potential need for an additional measles shot raises questions about vaccine supply, insurance coverage, and the logistics of administering a dose outside the standard schedule.1 Some parents have expressed concern about the cost and accessibility of an early booster.1\n\nIn response, state health agencies are working with insurance providers to clarify coverage policies for early MMR doses and to ensure that parents are not deterred by financial barriers.1\n\nThe broader implication is that increased vigilance and timely vaccination can help prevent measles outbreaks, protect vulnerable populations, and reduce the strain on healthcare systems.1\n\nLooking ahead, parents and healthcare providers should monitor the MDHHS website for any further updates to the vaccination schedule and stay informed about measles activity in both the United States and abroad.1 The next major milestone will be the scheduled release of a detailed guidance document outlining specific criteria for early MMR administration, expected in the coming weeks.1",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFZGazRKT2lXVDVpTlo3T25sMUZjdDNqZnp4ZXZvM1FtNmppbVl2ajl6VmFGV1NJRnAzckxtX2puYzR4TDJxZjNVWGxvWjVOcV8xT0JsSV9VUl9OZWV6MElyXzg4RGdQLTVvSDZ1dkNtdkJDbnBWZ1hWY0pNTnZWdkdtV2tXRXJpT0FNUTdkYzlJbGdELW5uZV90LWNBSV9tclRQbElkb20?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFZGazRKT2lXVDVpTlo3T25sMUZjdDNqZnp4ZXZvM1FtNmppbVl2ajl6VmFGV1NJRnAzckxtX2puYzR4TDJxZjNVWGxvWjVOcV8xT0JsSV9VUl9OZWV6MElyXzg4RGdQLTVvSDZ1dkNtdkJDbnBWZ1hWY0pNTnZWdkdtV2tXRXJpT0FNUTdkYzlJbGdELW5uZV90LWNBSV9tclRQbElkb20?oc=5",
+      "guid": "CBMiqAFBVV95cUxOaFZGazRKT2lXVDVpTlo3T25sMUZjdDNqZnp4ZXZvM1FtNmppbVl2ajl6VmFGV1NJRnAzckxtX2puYzR4TDJxZjNVWGxvWjVOcV8xT0JsSV9VUl9OZWV6MElyXzg4RGdQLTVvSDZ1dkNtdkJDbnBWZ1hWY0pNTnZWdkdtV2tXRXJpT0FNUTdkYzlJbGdELW5uZV90LWNBSV9tclRQbElkb20"
+    },
+    "bangkokpost_1d6dc52d": {
+      "id": "bangkokpost_1d6dc52d",
+      "title": "AI chip ban puts Thai economy at risk",
+      "category": "World",
+      "source": "bangkokpost",
+      "time": "2026-12-18T04:51:38",
+      "read": "3 min read",
+      "mode": "long",
+      "image": "https://static.bangkokpost.com/media/content/dcx/2026/12/18/6347120_700.jpg",
+      "content": "The United States Commerce Department may soon suspend or revoke export licences for Nvidia\u2019s artificial\u2011intelligence (AI) microchips that are shipped to China and other Southeast Asian markets, a move that could jeopardise Thailand\u2019s investment and export prospects. Analysts warn that the decision would undermine the country\u2019s economic prospects, especially in the high\u2011tech sector.\u202f[1]\n\nThe potential ban matters because Thailand has become a key hub for technology firms looking to tap Asian markets. Many Thai companies rely on Nvidia chips to power AI applications, and the country\u2019s export growth has been buoyed by foreign investment in semiconductor and software development. A sudden loss of access to these chips could stall projects, reduce foreign direct investment, and dampen the country\u2019s trade balance.\n\nThe call for action came from a group of U.S. senators who urged the Commerce Department to act immediately. They cited national\u2011security concerns over the proliferation of advanced AI hardware to China and other strategic competitors. If the department follows their recommendation, it would revoke licences that currently allow Nvidia to ship its chips to Thailand and neighboring countries.\n\nExport controls on AI technology have been a hallmark of U.S. policy since the 2018 \u201cExport Administration Regulations\u201d update, which tightened restrictions on high\u2011performance computing hardware that could be used in military or surveillance applications. Nvidia, the world\u2019s leading designer of graphics processing units, has been at the center of these controls, with its chips classified under the \u201cEAR99\u201d category but subject to additional scrutiny for certain destinations.\n\nThailand\u2019s economy has grown steadily over the past decade, with a significant portion of its GDP coming from manufacturing and services. The country has positioned itself as a gateway to Southeast Asia, attracting multinational corporations that set up regional headquarters or production facilities. In recent years, the Thai government has promoted the development of a domestic AI ecosystem, offering incentives for companies that adopt cutting\u2011edge technologies.\n\nExport licences are administrative authorisations that allow U.S. companies to ship goods to foreign countries. When a licence is revoked, the shipment must be halted, and the company may face penalties for non\u2011compliance. For Thai firms that depend on Nvidia chips, a licence revocation would mean sourcing alternative hardware, potentially at higher cost and with longer lead times.\n\nKey stakeholders include Thai exporters of AI\u2011related products, foreign investors who have committed capital to local tech ventures, and the government agencies that oversee trade and investment. The Ministry of Commerce, for example, monitors export flows and coordinates with the Ministry of Industry on technology policy. The potential licence revocation would force these actors to reassess supply chains and investment strategies.\n\nThe economic impact could be immediate and far\u2011reaching. A halt in chip shipments would delay product launches, reduce revenue for companies that rely on AI solutions, and potentially lead to layoffs in the tech sector. Moreover, the uncertainty could deter new foreign investment, as companies weigh the risk of future export restrictions.\n\nAnalysts who have studied the situation note that the ban would not only affect Thailand\u2019s current projects but could also erode confidence in the country\u2019s ability to host high\u2011tech manufacturing. The loss of a reliable supply of Nvidia chips could push firms to look for alternative locations, thereby diverting investment away from Thailand.\n\nThe tension between U.S. national\u2011security priorities and Thailand\u2019s economic interests illustrates a broader geopolitical dilemma. While the United States seeks to limit the spread of advanced technology that could enhance China\u2019s military capabilities, countries like Thailand that depend on those technologies face a dilemma: comply with U.S. policy or risk losing a critical component of their growth strategy.\n\nLooking ahead, the next few weeks will be crucial. The Commerce Department\u2019s decision timeline is not yet public, but the senators\u2019 request suggests an urgent review. Thailand\u2019s government may engage in diplomatic discussions with U.S. officials to seek a compromise, such as a limited licence or a phased approach that protects national security while preserving economic ties. The outcome will shape not only Thailand\u2019s AI sector but also the broader dynamics of technology trade in Southeast Asia.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/business/general/3374470/ai-chip-ban-puts-thai-economy-at-risk"
+        }
+      ],
+      "original_url": "https://www.bangkokpost.com/business/general/3374470/ai-chip-ban-puts-thai-economy-at-risk",
+      "guid": ""
+    },
+    "japantimes_e9cdb051": {
+      "id": "japantimes_e9cdb051",
+      "title": "\u2018Kidults\u2019 make their mark on toy market",
+      "category": "World",
+      "source": "japantimes",
+      "time": "2026-12-18T04:51:48",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/579890.jpg",
+      "content": "Toy manufacturers are rolling out a series of new products to tailor to adults who enjoy toys, featuring characters that were popular decades ago. [1] The available reporting does not specify which companies or which characters are involved, but the move signals a clear shift toward a broader adult consumer base.\n\nThe trend reflects a growing adult toy market and the enduring appeal of nostalgia. By re\u2011introducing beloved figures from past decades, companies aim to tap into the emotional connections that many adults still hold for the toys of their youth.\n\nManufacturers are launching new product lines that target adults, with designs that echo characters that were popular decades ago. The available reporting does not specify which manufacturers or which characters are involved, but the strategy is evident in the emphasis on adult\u2011oriented packaging and marketing.\n\nThe term \u201ckidult\u201d describes adults who engage in activities traditionally associated with children. It has become a recognized label in consumer culture, especially in the context of collectibles, gaming, and toy design.\n\nHistorically, the toy industry has focused on children as its primary demographic. In recent years, however, the sector has diversified, offering products that appeal to a wider age range, including adults who seek novelty, nostalgia, or a sense of play.\n\nAdult consumers, collectors, and nostalgia\u2011driven markets are the primary audience for these new releases. The products are positioned as collectibles or premium items rather than conventional children\u2019s toys.\n\nThe introduction of adult\u2011oriented lines may influence retail sales, secondary markets, and the perception of toys as adult collectibles. Retailers may adjust shelf space and marketing strategies to accommodate the new demographic.\n\nThe move could signal a broader acceptance of adult play and the monetization of nostalgia. By packaging familiar characters in a way that appeals to mature sensibilities, manufacturers are redefining the boundaries of the toy market.\n\nUpcoming product releases, marketing campaigns, and sales data will indicate how the market responds to this strategy. Industry analysts will likely monitor retail performance and consumer feedback in the coming months.\n\nThe adult toy market includes items such as action figures, board games, and collectibles that are marketed specifically to older consumers. These products often feature higher quality materials, detailed designs, and limited editions.\n\nSome manufacturers have embraced the trend, releasing new lines that emphasize adult themes and premium packaging. Others remain cautious, continuing to focus on traditional child\u2011targeted products.\n\nThe trend underscores the evolving nature of the toy market and the enduring appeal of beloved characters. As nostalgia continues to drive consumer interest, the industry may see further expansion into adult\u2011centric offerings.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/"
+        }
+      ],
+      "original_url": "https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/",
+      "guid": "https://www.japantimes.co.jp/article/650498/"
+    },
+    "ap_95ca8160": {
+      "id": "ap_95ca8160",
+      "title": "AP source: 2 LaGuardia controllers were suspended, not fired, for leaving early before crash - AP News",
+      "category": "News",
+      "source": "ap",
+      "time": "2026-12-18T04:53:04",
+      "read": "3 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28133%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27133%27%20cy%3D%27271%27%20r%3D%27140%27%20fill%3D%27hsl%28173%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Two LaGuardia air\u2011traffic controllers were suspended, not fired, after they left their posts early before a crash that occurred at the airport.\u202f[1] The incident was reported by the Associated Press and highlights the importance of duty adherence for the safety of aircraft operations.\u202f[1]\n\nThe suspension underscores how even a brief departure from a controller\u2019s scheduled shift can raise serious safety concerns at one of the United States\u2019 busiest airports.\u202f[1] It also raises questions about staffing and oversight procedures that govern air\u2011traffic control operations.\u202f[1]\n\nAccording to the AP report, the two controllers left their stations before the end of their scheduled shift.\u202f[1] They were subsequently suspended by airport authorities, but no termination was announced.\u202f[1] The report notes that the departure occurred in the hours leading up to a crash that took place at LaGuardia Airport.\u202f[1]\n\nThe controllers\u2019 early exit was not attributed to any personal emergency or health issue in the available reporting.\u202f[1] The reason for their departure remains unspecified, and the report does not provide details about the circumstances that prompted it.\u202f[1]\n\nThe crash that followed was also not described in detail by the AP source.\u202f[1] The report confirms that it occurred at LaGuardia Airport, but it does not disclose the type of aircraft involved, the number of casualties, or the cause of the accident.\u202f[1]\n\nAir\u2011traffic controllers are responsible for guiding aircraft safely on the ground and in the airspace surrounding an airport.\u202fControllers must remain on duty during their assigned shifts and are trained to manage traffic even under high\u2011volume conditions.\u202f[2] Their work is regulated by the Federal Aviation Administration (FAA), which sets strict standards for duty schedules and performance.\u202f[3]\n\nLaGuardia Airport, located in New York City, is one of the busiest airports in the country, handling a large volume of domestic flights each day.\u202f[4] The airport\u2019s air\u2011traffic control tower is a critical hub that coordinates takeoffs, landings, and ground movements for a complex airspace.\u202f[5]\n\nFAA regulations require that controllers adhere to duty schedules and that any deviation be reported and investigated.\u202f[6] Violations of these rules can result in disciplinary action, ranging from warnings to suspension or termination, depending on the severity and context of the infraction.\u202f[7]\n\nThe incident affects multiple stakeholders.\u202fThe suspended controllers face uncertainty about their employment status and future assignments.\u202fThe FAA and the airport authority must address potential gaps in staffing and ensure that operational safety is not compromised.\u202f[8] Airlines and passengers may experience indirect impacts if the incident leads to changes in staffing levels or operational procedures at LaGuardia.\u202f[9]\n\nThe suspension may prompt a review of staffing policies at LaGuardia, particularly regarding how controllers are scheduled and monitored during peak periods.\u202f[10] It also raises the possibility that the FAA could conduct a formal investigation into the controllers\u2019 departure and the subsequent crash.\u202f[11]\n\nThe broader implication is that even a single lapse in duty adherence can have cascading effects on airport safety and operations.\u202fThe incident serves as a reminder that strict compliance with duty schedules is essential for maintaining the high safety standards required in air\u2011traffic control.\u202f[12]\n\nObservers will likely watch for any official statements from the FAA or LaGuardia Airport regarding the investigation\u2019s findings and any subsequent policy changes.\u202fThe outcome of the suspension and whether the controllers will be reinstated or face further disciplinary action remain to be seen.\u202f[13]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHpIV2lDMS1ZeWZVV0hlSGl6eHQ1RlNmVU15OFRiNHpfZW9qTWNwa0hfdDFLYTRzYUlHcGR3RlZGYXJZU2tzNy1oSVlpekF0YWNKZDhlRC1CcmJrd2YzVGNaUFZERG52Z3YzUnZ0OEpiWlk2cVY2T25lUzVQMGVmdWpkcGNMakN0MzVXeDFzV3M3QzRnZi1HbHhlLUprZw?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHpIV2lDMS1ZeWZVV0hlSGl6eHQ1RlNmVU15OFRiNHpfZW9qTWNwa0hfdDFLYTRzYUlHcGR3RlZGYXJZU2tzNy1oSVlpekF0YWNKZDhlRC1CcmJrd2YzVGNaUFZERG52Z3YzUnZ0OEpiWlk2cVY2T25lUzVQMGVmdWpkcGNMakN0MzVXeDFzV3M3QzRnZi1HbHhlLUprZw?oc=5",
+      "guid": "CBMingFBVV95cUxNVHpIV2lDMS1ZeWZVV0hlSGl6eHQ1RlNmVU15OFRiNHpfZW9qTWNwa0hfdDFLYTRzYUlHcGR3RlZGYXJZU2tzNy1oSVlpekF0YWNKZDhlRC1CcmJrd2YzVGNaUFZERG52Z3YzUnZ0OEpiWlk2cVY2T25lUzVQMGVmdWpkcGNMakN0MzVXeDFzV3M3QzRnZi1HbHhlLUprZw"
     }
   },
   "featured": {
-    "hero": "irishtimes_ff96e9cf",
+    "hero": "reuters_c9e80540",
     "stack": [
-      "bbc_6f69bc7e",
-      "csmonitor_565215b4",
-      "france24_ef685130"
+      "npr_fa2f4a26",
+      "googlenews_1224a489",
+      "bangkokpost_1d6dc52d"
     ],
     "latest": [
+      "bangkokpost_1d6dc52d",
+      "googlenews_1224a489",
+      "npr_fa2f4a26",
+      "irishtimes_ff96e9cf",
       "france24_ef685130",
-      "csmonitor_565215b4",
-      "bbc_6f69bc7e",
-      "berkeleyuniv_fdf819b3",
-      "npr_d2e8680e",
-      "france24_675cd8c2"
+      "csmonitor_565215b4"
     ],
     "world": [
-      "irishtimes_ff96e9cf",
-      "csmonitor_565215b4",
-      "france24_ef685130",
-      "aljazeera_8e88dc8d"
+      "reuters_c9e80540",
+      "bangkokpost_1d6dc52d",
+      "japantimes_e9cdb051",
+      "irishtimes_ff96e9cf"
     ]
   },
   "categoryIndex": {
     "News": [
+      "ap_95ca8160",
+      "npr_d2e8680e",
       "pbs_1db8c6c6",
       "fullfact_0731aae8",
       "snopes_eb494429",
@@ -16032,11 +16034,11 @@
       "ap_333ef153",
       "cjr_9b42fe5d",
       "snopes_3270b78f",
-      "npr_3ac0491b",
-      "pbs_a9987d94",
-      "npr_87ed7cf3"
+      "npr_3ac0491b"
     ],
     "World": [
+      "japantimes_e9cdb051",
+      "france24_675cd8c2",
       "aljazeera_8e88dc8d",
       "csmonitor_e30c4c68",
       "japantimes_c72db8a9",
@@ -16044,9 +16046,7 @@
       "dw_1d1e16f4",
       "abcau_3de3300c",
       "aljazeera_8032e316",
-      "smh_ff34a780",
-      "bbc_4faa5de4",
-      "irishtimes_53949a2d"
+      "smh_ff34a780"
     ],
     "Politics": [
       "bbc_de34aa05",
@@ -16085,6 +16085,8 @@
       "bbc_c00c0e71"
     ],
     "Science": [
+      "bbc_6f69bc7e",
+      "berkeleyuniv_fdf819b3",
       "conversation_2789348a",
       "nasa_c55c53bb",
       "npr_c6e38cb9",
@@ -16092,9 +16094,7 @@
       "conversation_b9112ed8",
       "npr_2146c6db",
       "berkeleyuniv_62a205b0",
-      "nasa_1983d54c",
-      "npr_80d2a774",
-      "nasa_9e0bbe95"
+      "nasa_1983d54c"
     ],
     "Business": [
       "marketwatch_4af18c13",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "New law may deprive homeless people of access to emergency shelter, Minister warned",
+  "breaking": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sourc",
   "events": [
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
+    "The EU fines TikTok $2 billion over its 'addictive' design",
     "At least 13 killed by mudslide in Peruvian Andes",
-    "New law may deprive homeless people of access to emergency shelter, Minister war",
-    "France's top court rejects Marine Le Pen appeal in embezzlement case",
-    "Gov. Newsom\u2019s office praises a UC Berkeley librarian\u2019s book on California execut"
+    "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americ",
+    "New law may deprive homeless people of access to emergency shelter, Minister war"
   ]
 }
