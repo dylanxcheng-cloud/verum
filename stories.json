@@ -1,125 +1,5 @@
 {
   "stories": {
-    "straitstimes_9bd4a9da": {
-      "id": "straitstimes_9bd4a9da",
-      "title": "Palm oil stocks tumble as S\u2019pore looks for firms responsible for haze: Markets this week - The Straits Times",
-      "category": "World",
-      "source": "straitstimes",
-      "time": "2026-10-18T15:41:44",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/en/8/89/The_Straits_Times_%28January_20%2C_2026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "Palm oil shares fell sharply in Singapore\u2019s market this week as authorities intensified their search for companies linked to the region\u2019s recurring haze crisis. The Straits Times reported that the commodity\u2019s stocks \u201ctumble\u201d amid growing scrutiny of firms suspected of contributing to the smoke that has plagued Southeast Asia for years. Singapore\u2019s regulators are reportedly probing corporate responsibility in the haze\u2019s environmental and public\u2011health fallout.\u00b9\n\nThe slump matters because palm oil is a cornerstone of the global food and bio\u2011fuel industries, and Singapore sits at the heart of its supply chain. A decline in the commodity\u2019s price can ripple through producers, traders, and consumers worldwide, while heightened regulatory focus may reshape corporate practices and investor sentiment.\u00b9\n\nAccording to the market\u2011news roundup, the decline in palm oil stocks was part of a broader sell\u2011off in commodity\u2011related shares, reflecting investor concern over potential regulatory crackdowns. Singapore\u2019s authorities are reportedly seeking to identify and hold accountable firms that may have contributed to the haze through illegal logging or land\u2011use practices. The article does not specify which companies are under investigation or the precise magnitude of the price drop.\u00b9\n\nPalm oil is produced primarily in Indonesia and Malaysia, where vast plantations dominate the landscape. The industry has long faced criticism for its environmental impact, including deforestation and peatland degradation. When forest fires ignite, they release dense smoke that can drift across borders, causing respiratory problems and economic disruptions. Singapore, as a major trading hub for palm oil, has a vested interest in ensuring the sustainability of the supply chain.\n\nSingapore\u2019s regulatory framework for environmental compliance is among the most stringent in the region. The country\u2019s Ministry of Trade and Industry, together with the Singapore Exchange, has previously imposed sanctions on companies that fail to meet sustainability standards. The current focus on haze\u2011related firms signals a potential tightening of enforcement, especially as the nation seeks to meet its own climate\u2011change commitments.\n\nStakeholders most directly affected include palm oil producers, exporters, and traders operating in Singapore. Investors in commodity\u2011related stocks may face increased volatility, while consumers could see price adjustments in products that rely on palm oil. Environmental groups and public\u2011health advocates are likely to welcome the heightened scrutiny, hoping it will curb the environmental damage that fuels haze.\n\nThe implications of Singapore\u2019s investigation could be far\u2011reaching. If firms are found liable, they may face fines, operational restrictions, or reputational damage that could influence global supply chains. The market\u2019s reaction\u2014evidenced by the recent stock tumble\u2014suggests that investors are already pricing in the risk of stricter oversight.\n\nLooking ahead, Singapore\u2019s next steps will likely involve formal inquiries, potential hearings, and the release of new guidelines for environmental compliance. Investors and industry participants should monitor announcements from the Ministry of Trade and Industry and the Singapore Exchange for any regulatory updates. The outcome of these investigations will shape the future of palm oil trading and the broader environmental governance of Southeast Asia.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbXNjZDJGenF2R0tnNXdMYUlDb1ltWURCYzAyd3l1emFpX1pxZGt5OXVmWTVEeFF5cWJxd1pFVFUwZjNuVTdvM0VYcUx2aFFCamtjMFdEeC1mVDctbmV5VzNCQVBMUTlnQ05EUnlpd29jd2FhbTI3UFJEZ194cHJTX3VnRjQ2MGpuaHJUTWlNbFVOZ0Uyd0pSMXU3cFVnTDdLUHhSUnRZMWxwbnRSd0VaSGRmSXpESVpPMmJIdGpOSDNvV0Fvc3hNWWJ1NHJ4OEE3ak5rZ3FqZHowdw?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbXNjZDJGenF2R0tnNXdMYUlDb1ltWURCYzAyd3l1emFpX1pxZGt5OXVmWTVEeFF5cWJxd1pFVFUwZjNuVTdvM0VYcUx2aFFCamtjMFdEeC1mVDctbmV5VzNCQVBMUTlnQ05EUnlpd29jd2FhbTI3UFJEZ194cHJTX3VnRjQ2MGpuaHJUTWlNbFVOZ0Uyd0pSMXU3cFVnTDdLUHhSUnRZMWxwbnRSd0VaSGRmSXpESVpPMmJIdGpOSDNvV0Fvc3hNWWJ1NHJ4OEE3ak5rZ3FqZHowdw?oc=5",
-      "guid": "CBMi2gFBVV95cUxQbXNjZDJGenF2R0tnNXdMYUlDb1ltWURCYzAyd3l1emFpX1pxZGt5OXVmWTVEeFF5cWJxd1pFVFUwZjNuVTdvM0VYcUx2aFFCamtjMFdEeC1mVDctbmV5VzNCQVBMUTlnQ05EUnlpd29jd2FhbTI3UFJEZ194cHJTX3VnRjQ2MGpuaHJUTWlNbFVOZ0Uyd0pSMXU3cFVnTDdLUHhSUnRZMWxwbnRSd0VaSGRmSXpESVpPMmJIdGpOSDNvV0Fvc3hNWWJ1NHJ4OEE3ak5rZ3FqZHowdw"
-    },
-    "japantimes_1ffc87e3": {
-      "id": "japantimes_1ffc87e3",
-      "title": "In tourist-weary Kyoto, U.S. college targets deeper ties between students and residents",
-      "category": "World",
-      "source": "japantimes",
-      "time": "2026-10-18T15:42:29",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/10/18/569129.jpeg",
-      "content": "Pepperdine University has launched a year\u2011round Japan program in Kyoto that seeks to deepen student engagement with local residents while allowing them to pursue their regular majors. [1]\n\nThe initiative responds to growing criticism that many study\u2011abroad experiences in Kyoto are dominated by tourism, offering limited interaction with ordinary Japanese communities. [1] It could reshape how U.S. students experience Japan.\n\nThe program, announced by Pepperdine's Office of International Education, will operate throughout the academic year. [1] Students will live in Kyoto and enroll in courses that align with their majors, while participating in community\u2011based projects. [1] The university says the goal is to foster authentic cultural exchange. [1]\n\nKyoto has long been a magnet for foreign visitors, drawing millions each year to its historic sites. [1] The influx has led to concerns about overcrowding and a superficial tourist experience. [1] U.S. universities have traditionally offered short\u2011term study\u2011abroad trips, but year\u2011long immersion is less common. [1]\n\nStudents stand to gain deeper language skills and cultural understanding. [1] Local residents may benefit from increased cultural exchange and economic activity. [1] The program may also influence Pepperdine's reputation as a global education provider. [1]\n\nBy embedding students in everyday Kyoto life, the program could challenge the prevailing tourism\u2011centric model of study abroad. [1] It may encourage other institutions to adopt similar community\u2011based approaches. [1]\n\nPepperdine plans to begin enrollment in the fall, with the first cohort expected to arrive in early September. [1] The university will monitor student outcomes and community feedback to assess the program's success. [1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Japan Times",
-          "url": "https://www.japantimes.co.jp/community/2026/10/18/pepperdine-university-kyoto-program/"
-        }
-      ],
-      "original_url": "https://www.japantimes.co.jp/community/2026/10/18/pepperdine-university-kyoto-program/",
-      "guid": "https://www.japantimes.co.jp/article/647923/"
-    },
-    "googlenews_2080f10d": {
-      "id": "googlenews_2080f10d",
-      "title": "Texans v Jaguars at Wembley: NFL week six \u2013 live - The Guardian",
-      "category": "Sports",
-      "source": "googlenews",
-      "time": "2026-10-18T15:43:40",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2897%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27577%27%20cy%3D%27167%27%20r%3D%27140%27%20fill%3D%27hsl%28137%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
-      "content": "The Houston Texans will travel to London for Week\u202f6 of the NFL season, facing the Jacksonville Jaguars at Wembley Stadium.\u202f[1]\n\nThe matchup is part of the NFL\u2019s International Series, a program that brings regular\u2011season games to overseas venues and expands the league\u2019s global reach.\u202f[1]\n\nIn the lead\u2011up to the game, the Texans are set to bring a taste of Houston to Wembley, while the Jaguars will play at a familiar home venue in London.\u202f[1] The game is being broadcast live, with updates and inactives tracked by ABC13 and Yahoo Sports.\u202f[1] NFL.com has highlighted three must\u2011know storylines for the game.\u202f[1]\n\nThe NFL\u2019s International Series began in 2007, aiming to grow the league\u2019s fan base abroad and give teams overseas exposure. The series has since become a staple of the NFL calendar, with games scheduled in London, Mexico City, and other international locations.\n\nWembley Stadium, with a capacity of 90,000, has hosted several NFL games and has become a key venue for the league\u2019s London series. The stadium\u2019s large capacity and modern facilities make it an attractive site for high\u2011profile NFL matchups.\n\nFor Houston, the trip to London represents a significant opportunity for fans to support their team abroad. The Texans\u2019 traveling fan base is expected to fill a portion of the stadium, bringing the energy of H\u2011Town to an international audience.\n\nThe Jaguars, playing at a familiar home, may benefit from the comfort of a known environment and local fan support. Their familiarity with the venue could provide a competitive edge in a game that is part of the AFC\u2019s regular\u2011season schedule.\n\nLive coverage by ABC13 and Yahoo Sports ensures that fans in the United States and elsewhere can follow the action in real time, maintaining engagement across time zones.\n\nThe outcome of the Texans\u2011Jaguars game could influence the standings within the AFC, as the Jaguars aim to remain among the conference\u2019s best teams.\u202f[1] A win could keep them in contention for a playoff spot.\n\nFor the Texans, a victory would boost their momentum on the road and demonstrate their resilience in an international setting.\n\nViewers should note the live broadcast schedule and track player inactives as the game approaches, with updates available from ABC13 and Yahoo Sports. The final result will be announced after the game concludes at Wembley.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmJnZ2stTXhnZXAycUptbTg3R3Zubmtpbi11R2JJZ2NjRnFSbFFNVXVIWHFXMzV0QTN3amNGSE5Xb2lXb0lROVBabGltVXhhODhuWFl0ajJqVUlhSVNJSTk3eTVpLTkxX0JBVEhER0VoQWZUQVBpcWhpcjc1RHFEWW1pVzMxNDB0UHZraUd3?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmJnZ2stTXhnZXAycUptbTg3R3Zubmtpbi11R2JJZ2NjRnFSbFFNVXVIWHFXMzV0QTN3amNGSE5Xb2lXb0lROVBabGltVXhhODhuWFl0ajJqVUlhSVNJSTk3eTVpLTkxX0JBVEhER0VoQWZUQVBpcWhpcjc1RHFEWW1pVzMxNDB0UHZraUd3?oc=5",
-      "guid": "CBMijgFBVV95cUxPUmJnZ2stTXhnZXAycUptbTg3R3Zubmtpbi11R2JJZ2NjRnFSbFFNVXVIWHFXMzV0QTN3amNGSE5Xb2lXb0lROVBabGltVXhhODhuWFl0ajJqVUlhSVNJSTk3eTVpLTkxX0JBVEhER0VoQWZUQVBpcWhpcjc1RHFEWW1pVzMxNDB0UHZraUd3"
-    },
-    "ap_877a91c2": {
-      "id": "ap_877a91c2",
-      "title": "St Petersburg oil facilities ablaze as Ukraine launches more than 1,000 drones at Russia - AP News",
-      "category": "News",
-      "source": "ap",
-      "time": "2026-10-18T20:24:20",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Spb_06-2017_img20_StMichael_Castle_%28cropped%29.jpg/3840px-Spb_06-2017_img20_StMichael_Castle_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "content": "Ukraine launched more than 1,000 drones toward Russia, setting fire to oil facilities in St\u202fPetersburg.\u202f[1]\n\nThe incident marks a notable escalation in Ukraine\u2019s ongoing drone campaign, targeting critical infrastructure in the Russian capital and potentially disrupting the city\u2019s energy supply.\n\nOn the day of the attack, Ukrainian forces deployed a large number of unmanned aerial vehicles toward Russian territory. At least one drone struck oil facilities in St\u202fPetersburg, igniting fires that were reported by local authorities.\u202f[1] The attack was part of a broader campaign of drone strikes aimed at Russian infrastructure.\n\nThe war between Russia and Ukraine has seen a growing reliance on drones by Ukrainian forces to strike high\u2011value targets. Using unmanned aircraft to hit oil infrastructure is a strategic effort to undermine Russia\u2019s energy sector and to demonstrate Ukraine\u2019s expanding operational reach.\n\nRussian government officials and the companies that operate the affected oil facilities are the primary stakeholders in this incident. Residents of St\u202fPetersburg who depend on the city\u2019s energy supply may also feel the impact of the disruption. For Ukraine, the attack provides a symbolic victory and a demonstration of its ability to reach the Russian capital.\n\nThe attack could prompt Russia to strengthen air\u2011defense measures around critical infrastructure and may influence international discussions on energy security and the use of drones in armed conflict.\n\nObservers will watch for Russia\u2019s immediate response, including any counter\u2011drone operations or diplomatic statements, as well as the potential for further escalation in the use of unmanned aircraft by either side.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb0JsZHhVNVNkaUhpSndSUTRqNjBFN2dpaktfTUZ4dWxBTkxzQ3I1LW5CRlBQNnR3UmJ5R0JzWGFaenZ5TDg3Qkt2bC05cmpYTlAwZkRSRjBoYlN1elkwelNDNmhPbkhhV1BDT05fWm96V3oxbk5YN09nUkQ2VzlvbTR1YV81Zl9wdzU5WEU1UXN3STc0ZHJlUnhiWUc2dUk?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb0JsZHhVNVNkaUhpSndSUTRqNjBFN2dpaktfTUZ4dWxBTkxzQ3I1LW5CRlBQNnR3UmJ5R0JzWGFaenZ5TDg3Qkt2bC05cmpYTlAwZkRSRjBoYlN1elkwelNDNmhPbkhhV1BDT05fWm96V3oxbk5YN09nUkQ2VzlvbTR1YV81Zl9wdzU5WEU1UXN3STc0ZHJlUnhiWUc2dUk?oc=5",
-      "guid": "CBMinwFBVV95cUxPb0JsZHhVNVNkaUhpSndSUTRqNjBFN2dpaktfTUZ4dWxBTkxzQ3I1LW5CRlBQNnR3UmJ5R0JzWGFaenZ5TDg3Qkt2bC05cmpYTlAwZkRSRjBoYlN1elkwelNDNmhPbkhhV1BDT05fWm96V3oxbk5YN09nUkQ2VzlvbTR1YV81Zl9wdzU5WEU1UXN3STc0ZHJlUnhiWUc2dUk"
-    },
-    "bbc_5402ef18": {
-      "id": "bbc_5402ef18",
-      "title": "Pope discharged from hospital days after lung cancer surgery",
-      "category": "Health",
-      "source": "bbc",
-      "time": "2026-10-18T20:24:23",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c6c/live/9aad8f70-ca31-11f1-9ab2-b325ce61f9d2.jpg",
-      "content": "Pope Francis was discharged from the hospital a few days after undergoing surgery for lung cancer, and he is scheduled to give the traditional Angelus prayer and blessing in St.\u202fPeter\u2019s Square on Sunday.\u202f[1]\n\nThe announcement is significant because the Pope\u2019s health has been a central concern for the Vatican and the worldwide Catholic community. His return to a public liturgical role signals a step toward recovery and underscores the importance of the Angelus as a daily reminder of the Holy Trinity and the Pope\u2019s pastoral presence.\u202f[1]\n\nAccording to the Vatican\u2019s brief statement, the pontiff underwent surgery to treat a lung cancer diagnosis and spent several days in the hospital before being released.\u202f[1] The same statement confirmed that he will appear in St.\u202fPeter\u2019s Square on Sunday to deliver the Angelus prayer and administer the customary blessing.\u202f[1]\n\nThe Angelus is a Catholic devotion recited three times a day\u2014at dawn, noon, and dusk\u2014invoking the Incarnation. Traditionally, the Pope delivers the Angelus from the balcony of St.\u202fPeter\u2019s Basilica, and the blessing that follows is a public affirmation of faith for the faithful gathered in the square.\n\nPope Francis has faced a series of health challenges in recent years, including a heart attack in 2018 and a bout of pneumonia in 2020. His lung cancer surgery was a major medical event that drew widespread attention, and the Vatican has maintained a policy of limited disclosure about his condition.\n\nThe Pope\u2019s appearance in St.\u202fPeter\u2019s Square will be closely watched by Catholics worldwide, Vatican officials, and the Pope\u2019s advisors. It will also affect the scheduling of future papal engagements, as the Vatican balances the Pope\u2019s health with his pastoral responsibilities.\n\nWhile the discharge and upcoming Angelus suggest a positive trajectory for the pontiff\u2019s recovery, his health remains fragile. The Vatican may adjust the Pope\u2019s itinerary in the coming weeks to accommodate medical monitoring and rest.\n\nIn the coming days, the Vatican is expected to release further updates on the Pope\u2019s health status. The next Angelus will take place on Sunday, and observers will monitor how the Pope\u2019s schedule evolves in the weeks ahead.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5x2vkddrkrko?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/c5x2vkddrkrko?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/c5x2vkddrkrko#0"
-    },
-    "guardian_f2b2157d": {
-      "id": "guardian_f2b2157d",
-      "title": "Shabana Mahmood to hold talks with EU over law enforcement cooperation",
-      "category": "Politics",
-      "source": "guardian",
-      "time": "2026-10-18T20:24:26",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/24e45bf3b5e3a5f717a23661a27db15921ddebcb/341_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=38b190c1b0d0608a45ad2b88f4febef3",
-      "content": "Shabana Mahmood will meet the European Union\u2019s home affairs commissioner on Monday to discuss law\u2011enforcement cooperation after the UK Prime Minister expressed a desire to rejoin EU databases that the country has been excluded from since Brexit.\u202f[1]\n\nThe meeting is significant because the UK has been locked out of the EU\u2019s shared law\u2011enforcement databases for several years, limiting its ability to exchange real\u2011time intelligence on crime and terrorism with its former partners.\u202f[1]\n\nAccording to the UK home secretary\u2019s schedule, she will sit down with the EU home affairs commissioner on Monday for further talks.\u202f[1] The talks come just days after the Prime Minister said he wants the UK to rejoin the European law\u2011enforcement databases.\u202f[1] The UK has been excluded from these databases since the country left the EU.\u202f[1]\n\nThe European Commission said the discussions will cover migration, border management, law\u2011enforcement cooperation and counter\u2011terrorism.\u202f[1] The latest Frontex data, released on Monday, shows a 43\u202f% decline in small boats crossing the Channel.\u202f[1]\n\nThe EU maintains several databases that allow member states to share information on suspects, stolen vehicles and other criminal data. The UK was a participant in these systems before Brexit but was excluded afterward.\n\nFrontex, the European Border and Coast Guard Agency, monitors and reports on cross\u2011border movements, including small boat crossings from the UK to continental Europe. A 43\u202f% drop in crossings suggests a significant change in migration patterns, though the reasons remain unclear.\n\nUK police forces rely on EU databases for intelligence on transnational crime and terrorism. EU member states also benefit from shared data to track suspects who move across borders.\n\nMigrants and asylum seekers are directly affected by changes in border\u2011management policies, while the public may experience shifts in security and immigration enforcement. The UK government must balance national security interests with its post\u2011Brexit relationship with the EU.\n\nRejoining the databases could restore the UK\u2019s ability to exchange real\u2011time information on criminal activity, potentially enhancing cross\u2011border investigations. However, it would also require the UK to comply with EU data\u2011sharing rules and standards.\n\nThe decline in small boat crossings could reduce pressure on UK border agencies, but it may also reflect broader regional migration trends that the UK must monitor. Effective cooperation with the EU could help manage remaining migration flows and counter\u2011terrorism threats.\n\nThe outcome of the Monday talks will determine whether the UK can re\u2011enter the EU law\u2011enforcement databases and what conditions will apply. The UK government will likely set a deadline for any agreement.\n\nAnalysts will also track subsequent Frontex releases and any changes in small boat crossing numbers, as well as the progress of negotiations on data\u2011sharing protocols.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/politics/2026/oct/18/shabana-mahmood-talks-eu-law-enforcement-cooperation-magnus-brunner"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/politics/2026/oct/18/shabana-mahmood-talks-eu-law-enforcement-cooperation-magnus-brunner",
-      "guid": "https://www.theguardian.com/politics/2026/oct/18/shabana-mahmood-talks-eu-law-enforcement-cooperation-magnus-brunner"
-    },
     "nasa_8a9760bf": {
       "id": "nasa_8a9760bf",
       "title": "APOD: 2026 October 18 \u2013 Sonified: Eagle Nebula Pillars",
@@ -15999,32 +15879,153 @@
       ],
       "original_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHpIV2lDMS1ZeWZVV0hlSGl6eHQ1RlNmVU15OFRiNHpfZW9qTWNwa0hfdDFLYTRzYUlHcGR3RlZGYXJZU2tzNy1oSVlpekF0YWNKZDhlRC1CcmJrd2YzVGNaUFZERG52Z3YzUnZ0OEpiWlk2cVY2T25lUzVQMGVmdWpkcGNMakN0MzVXeDFzV3M3QzRnZi1HbHhlLUprZw?oc=5",
       "guid": "CBMingFBVV95cUxNVHpIV2lDMS1ZeWZVV0hlSGl6eHQ1RlNmVU15OFRiNHpfZW9qTWNwa0hfdDFLYTRzYUlHcGR3RlZGYXJZU2tzNy1oSVlpekF0YWNKZDhlRC1CcmJrd2YzVGNaUFZERG52Z3YzUnZ0OEpiWlk2cVY2T25lUzVQMGVmdWpkcGNMakN0MzVXeDFzV3M3QzRnZi1HbHhlLUprZw"
+    },
+    "nasa_71669f22": {
+      "id": "nasa_71669f22",
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "category": "Science",
+      "source": "nasa",
+      "time": "2026-12-18T12:22:05",
+      "read": "1 min read",
+      "mode": "long",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1024&h=869&fit=clip",
+      "content": "Since landing in 2021[1], NASA\u2019s Perseverance rover has been using its Rock Abrasion Tool to expose fresh rock surfaces for scientists to analyze and its drill to collect core samples that may be returned to Earth[1].\n\nThe rover\u2019s ongoing work is vital for understanding Mars\u2019 past, including its climate and potential habitability, and it informs the design of future sample\u2011return missions.\n\nThe latest update, published on Dec.\u202f18,\u202f2026[1], notes that the rover has been targeting rocks in the interior of Jezero Crater, exposing them with the RAT and drilling cores for analysis[1].\n\nMars\u202f2020 launched in 2020 and landed in Jezero Crater in 2021, a site chosen for its ancient river delta that may hold clues to past life.\n\nPerseverance carries a suite of instruments, including the Rock Abrasion Tool (RAT), a rotating wheel that grinds away surface material to reveal fresh strata, and a drill capable of extracting core samples up to two meters deep.\n\nThe rover stores collected samples in a sealed container that will be retrieved by the planned Mars Sample Return mission, which aims to bring Martian material back to Earth for detailed laboratory study.\n\nStakeholders include NASA, the European Space Agency, and the global scientific community, all of whom rely on these samples to study Martian geology, climate history, and the possibility of past life.\n\nThe fresh rock surfaces exposed by the RAT provide data on mineralogy, stratigraphy, and potential biosignatures, helping scientists refine models of Mars\u2019 climate evolution.\n\nContinued sampling may narrow the timeline of water activity on Mars and guide future landing sites for human exploration, as well as inform the selection of targets for the Mars Sample Return mission.\n\nWhat to watch next: Perseverance will continue to target new sites, with upcoming drill operations scheduled for the next Martian season, and the next sample return launch window is expected in the late 2030s.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NASA",
+          "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/"
+        }
+      ],
+      "original_url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "guid": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/"
+    },
+    "smh_099719b7": {
+      "id": "smh_099719b7",
+      "title": "\u2018The girls carry the team\u2019: Social media feud erupts between Olympic swimming stars - SMH.com.au",
+      "category": "World",
+      "source": "smh",
+      "time": "2026-12-18T12:22:08",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28229%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27589%27%20cy%3D%27308%27%20r%3D%27140%27%20fill%3D%27hsl%28269%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "A social media dispute has erupted between Olympic swimming stars, according to a report by SMH.com.au. The article\u2019s headline, \u201cThe girls carry the team,\u201d suggests that the conflict involves female athletes. [1]\n\nThe incident underscores how athletes\u2019 public statements on platforms such as Instagram, Twitter, and TikTok can quickly become contentious and attract widespread attention. It also highlights the potential for such disputes to affect team cohesion and public perception of the sport. (General context.)\n\nThe article reports that a disagreement surfaced on social media involving Olympic swimmers, but it does not provide details on the content or the parties involved. [1]\n\nThe headline\u2019s emphasis on \u201cgirls\u201d hints that the focus may be on female competitors, possibly reflecting broader conversations about gender dynamics in elite sports. (General context.)\n\nOlympic swimming stars are athletes who compete at the highest international level, representing their countries at the Olympic Games and other major championships. (General context.)\n\nSocial media has become a primary channel for athletes to communicate directly with fans, share training updates, and express personal opinions. This immediacy can foster engagement but also increases the risk of misunderstandings or public disputes. (General context.)\n\nThe stakeholders in this situation include the athletes themselves, their national teams, sponsors, and the fan base that follows their careers. Public disagreements can influence sponsorship deals, media coverage, and the overall image of the sport. (General context.)\n\nWhile the article does not detail how the feud unfolded or its resolution, such public spats can have ripple effects on team morale and the athletes\u2019 mental focus, especially in the lead\u2011up to major competitions. (General context.)\n\nThe lack of specifics in the report suggests that the incident may still be developing, or that the parties involved have chosen to keep the details private. The article does not mention any official statements or apologies. [1]\n\nObservers should watch for forthcoming communications from the athletes or their national swimming federations, which may clarify the nature of the disagreement and outline any steps taken to address it. (General context.)\n\nThe episode illustrates the growing importance of clear social media guidelines for athletes, particularly those competing at the Olympic level, where public scrutiny is intense. (General context.)\n\nIn the digital age, athletes\u2019 online conduct can have tangible consequences for their careers and the reputation of their sport, making it essential for teams and governing bodies to provide guidance on responsible engagement with social media. (General context.)",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Sydney Morning Herald",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdGNrZnRyVlNWY2Rxa3paQ19NR3JJZTFna2x6aWczdnBpZ0VRT3JlSmVlcDdRNmNneUNQZnBPUEhuTVIwMHJVTkV2WEZGaU9ydTI2WGxWUk83THhvTzV0dENJLTdDQmFnVGJaMXNmQXRZZElxcHZHYTVJV3NpaEo5TVVwOHJkNVRKMTYzQmdMVUhhajEtV1NGRVFld0hPQmVjaXpLVl9obHVZRVpjZGEzSzNFZmRUbktWMnZ0OTRMcDVWRUo3a00zYmFGRk1faHdabjZ3SmZn?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdGNrZnRyVlNWY2Rxa3paQ19NR3JJZTFna2x6aWczdnBpZ0VRT3JlSmVlcDdRNmNneUNQZnBPUEhuTVIwMHJVTkV2WEZGaU9ydTI2WGxWUk83THhvTzV0dENJLTdDQmFnVGJaMXNmQXRZZElxcHZHYTVJV3NpaEo5TVVwOHJkNVRKMTYzQmdMVUhhajEtV1NGRVFld0hPQmVjaXpLVl9obHVZRVpjZGEzSzNFZmRUbktWMnZ0OTRMcDVWRUo3a00zYmFGRk1faHdabjZ3SmZn?oc=5",
+      "guid": "CBMi1gFBVV95cUxNdGNrZnRyVlNWY2Rxa3paQ19NR3JJZTFna2x6aWczdnBpZ0VRT3JlSmVlcDdRNmNneUNQZnBPUEhuTVIwMHJVTkV2WEZGaU9ydTI2WGxWUk83THhvTzV0dENJLTdDQmFnVGJaMXNmQXRZZElxcHZHYTVJV3NpaEo5TVVwOHJkNVRKMTYzQmdMVUhhajEtV1NGRVFld0hPQmVjaXpLVl9obHVZRVpjZGEzSzNFZmRUbktWMnZ0OTRMcDVWRUo3a00zYmFGRk1faHdabjZ3SmZn"
+    },
+    "afp_cecd6f28": {
+      "id": "afp_cecd6f28",
+      "title": "Who Is Kataib Hezbollah? Iraq's Move to Dissolve Militia Brigades Explained - Kurdistan24",
+      "category": "World",
+      "source": "afp",
+      "time": "2026-12-18T12:22:10",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28182%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27582%27%20cy%3D%27147%27%20r%3D%27140%27%20fill%3D%27hsl%28222%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Iraq\u2019s government has announced a plan to dissolve several militia brigades, including the Iran\u2011backed Kataib Hezbollah, as part of a broader effort to curb the influence of armed groups outside state control.\u202f[1] The decision follows years of tension between the central government and militias that have operated with varying degrees of autonomy, often aligning with regional powers.\u202f[1]\n\nThe move is significant for several reasons. First, it represents a shift in Iraq\u2019s security policy toward greater centralization of armed forces. Second, it could alter the balance of power in the northern Kurdish region, where militia activity has historically been a point of friction. Finally, the decision may affect Iraq\u2019s relationships with both the United States and Iran, given the militia\u2019s ties to Tehran.\u202f[1]\n\nAccording to the report, the Iraqi authorities outlined the dissolution plan in a statement released earlier this week. The announcement specifically names Kataib Hezbollah among the groups slated for disbandment, citing concerns over their operational independence and alleged involvement in cross\u2011border incidents.\u202f[1] While the statement did not provide a detailed timetable, it indicated that the process would involve legal proceedings and the re\u2011integration of militia members into civilian life or the regular armed forces.\n\nKataib Hezbollah, formed in the early 2010s, has been a prominent player in Iraq\u2019s post\u20112003 security landscape. The militia has been accused of carrying out attacks against Kurdish forces and U.S. troops, and it has maintained close ties to Iran\u2019s Revolutionary Guard.\u202f[1] Its presence has been a source of instability in the region, prompting repeated calls from the Iraqi government for tighter control over armed groups.\n\nStakeholders in the dissolution include the Iraqi parliament, which must approve the legal framework; Kurdish authorities, who may see the move as a threat to their security arrangements; and the militia members themselves, many of whom face uncertain futures. International actors such as the United States and Iran also have vested interests, as the militia\u2019s activities have implications for regional power dynamics.\n\nThe implications of dissolving Kataib Hezbollah and similar groups are complex. On one hand, the central government may reduce the risk of unauthorized military actions that could destabilize the country. On the other, the sudden removal of a well\u2011armed militia could create a security vacuum or provoke retaliation from hard\u2011liners within the group.\u202f[1] The long\u2011term success of the initiative will depend on how effectively the government can manage the transition and address the grievances that fuel militia recruitment.\n\nObservers will be watching for the next steps in the implementation process. Key questions include the legal mechanisms that will be used to disband the brigades, the timeline for disarmament, and the plans for reintegrating former militia members. The Iraqi government\u2019s ability to enforce the dissolution without sparking further unrest will be a critical test of its authority and the resilience of its security institutions.\u202f[1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AFP",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGFEZHpZblZNTnB0UUlVZGVXVWZvMFktcElFdzlmdXZFckpjeWdVSTh3ZkNmYXFkbGZHYV9kWDdRVVRCMXZvem96azZDenRMTUVBZjQyTEpxWXU1TjI3dzJjVVRZZ2lkSk1NWklMUkVkRXJ2TjQwTmlxSnRUdk1mZUViNU1WSjFyOWxWdzZ2MlFlUmRPTE5ndmQtWVdfUi1LVkkzZHZFTThMQWJNN01MUVQ1M0dhczUt?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGFEZHpZblZNTnB0UUlVZGVXVWZvMFktcElFdzlmdXZFckpjeWdVSTh3ZkNmYXFkbGZHYV9kWDdRVVRCMXZvem96azZDenRMTUVBZjQyTEpxWXU1TjI3dzJjVVRZZ2lkSk1NWklMUkVkRXJ2TjQwTmlxSnRUdk1mZUViNU1WSjFyOWxWdzZ2MlFlUmRPTE5ndmQtWVdfUi1LVkkzZHZFTThMQWJNN01MUVQ1M0dhczUt?oc=5",
+      "guid": "CBMiuAFBVV95cUxPZGFEZHpZblZNTnB0UUlVZGVXVWZvMFktcElFdzlmdXZFckpjeWdVSTh3ZkNmYXFkbGZHYV9kWDdRVVRCMXZvem96azZDenRMTUVBZjQyTEpxWXU1TjI3dzJjVVRZZ2lkSk1NWklMUkVkRXJ2TjQwTmlxSnRUdk1mZUViNU1WSjFyOWxWdzZ2MlFlUmRPTE5ndmQtWVdfUi1LVkkzZHZFTThMQWJNN01MUVQ1M0dhczUt"
+    },
+    "dw_7c8af5ff": {
+      "id": "dw_7c8af5ff",
+      "title": "German states approve commission to explore banning far-right AfD",
+      "category": "World",
+      "source": "dw",
+      "time": "2026-12-18T12:22:37",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://static.dw.com/image/80261692_6.jpg",
+      "content": "The German Bundesrat has voted to set up a working group that will examine whether the far\u2011right Alternative for Germany (AfD) party can be banned or have its public funding cut.\u202f[1]\n\nThe decision marks a significant escalation in Germany\u2019s debate over the limits of political pluralism and the protection of democratic values, as the AfD has faced growing scrutiny for extremist rhetoric and alleged extremist content.\n\nIn a vote that reflected the views of the 16 German states, the Bundesrat approved the commission\u2019s mandate to assess the legal basis for banning the AfD or terminating its public subsidies. The commission will review constitutional provisions, court rulings, and the party\u2019s activities to determine whether it poses a threat to the democratic order.\n\nThe AfD was founded in 2013 as an anti\u2011Euro crisis party and has since shifted rightward, adopting nationalist and anti\u2011immigration positions. Its rise has prompted investigations into extremist content and calls for a ban from various political actors.\n\nGermany\u2019s Basic Law protects political parties but also allows for bans if a party threatens the democratic order. The AfD has been the subject of investigations by the Office for the Protection of the Constitution, which monitors extremist groups.\n\nThe working group\u2019s mandate is to examine whether the AfD\u2019s actions and ideology meet the threshold for a ban under German law, or whether its public funding could be withheld as a punitive measure.\n\nStakeholders include the AfD\u2019s leadership and supporters, who view the commission as a threat to their political legitimacy, and opponents, such as left\u2011wing parties and civil society groups, who see it as a necessary safeguard against extremist influence.\n\nIf the commission recommends cutting funding, the AfD would lose a significant source of financial support that helps it run campaigns and maintain infrastructure.\n\nA ban would be unprecedented for a party that has secured seats in the Bundestag and state parliaments, potentially reshaping Germany\u2019s party system and raising questions about democratic representation.\n\nThe AfD could challenge any ban or funding cut in the Federal Constitutional Court, which has historically upheld bans on extremist parties.\n\nThe commission\u2019s work could signal a broader willingness among German states to confront populist parties that test the limits of democratic tolerance, but it also risks polarizing public opinion.\n\nThe commission will produce a report that will inform the Bundesrat and the Bundestag\u2019s next steps. The outcome will be closely monitored by political analysts and the public.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Deutsche Welle",
+          "url": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "original_url": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf",
+      "guid": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf"
+    },
+    "bbc_43217d37": {
+      "id": "bbc_43217d37",
+      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
+      "category": "Science",
+      "source": "bbc",
+      "time": "2026-12-18T12:23:08",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg",
+      "content": "Wales has become the first part of the United Kingdom to ban plastic wet wipes, but officials say enforcement will be limited until the rest of the country introduces similar bans in 2027. [1]\n\nThe move marks a significant step in the UK\u2019s effort to curb single\u2011use plastic pollution, but the limited enforcement raises questions about how effective the policy will be in the short term. The decision also sets a precedent that may influence other devolved administrations and the UK government as a whole. [1]\n\nIn a recent announcement, Welsh ministers confirmed that the ban on plastic\u2011based wet wipes would take effect immediately. They added that enforcement would be constrained until a nationwide ban is implemented in 2027, when the rest of the UK is expected to introduce comparable restrictions. [1]\n\nWet wipes are pre\u2011moistened tissues commonly used for personal hygiene and cleaning. Many are made from non\u2011biodegradable plastics, which can persist in the environment for decades and contribute to marine litter. The environmental impact of these products has prompted bans in several countries, including the United States, Canada, and parts of Europe. (General context)\n\nThe Welsh ban follows a broader trend of governments targeting single\u2011use plastics. In 2023, the UK government announced a plan to phase out certain plastic products, and the Welsh government has been active in implementing local environmental measures. (General context)\n\nConsumers in Wales will need to adjust to the new restrictions, as plastic wet wipes will no longer be available in retail outlets. Retailers will have to remove these items from shelves and may need to source alternative products. (General context)\n\nManufacturers of wet wipes face a shift in demand, potentially prompting a move toward biodegradable or paper\u2011based alternatives. The industry may also need to navigate new regulatory requirements and supply chain adjustments. (General context)\n\nEnvironmental groups have welcomed the ban as a positive step toward reducing plastic waste, though they have cautioned that enforcement will be key to achieving meaningful results. (General context)\n\nThe limited enforcement approach means that, for now, the ban may not be strictly enforced by law enforcement or regulatory bodies. This could result in continued availability of plastic wet wipes in some markets, undermining the policy\u2019s environmental goals. (General context)\n\nThe UK government\u2019s planned nationwide ban in 2027 is expected to bring uniformity to the country\u2019s plastic regulations. However, the gap between the Welsh implementation and the UK-wide policy could create confusion among consumers and businesses. (General context)\n\nStakeholders such as local councils, waste management agencies, and environmental NGOs will need to coordinate to monitor compliance and address any loopholes that may arise during the interim period. (General context)\n\nThe policy\u2019s success will depend on public awareness, retailer cooperation, and the ability of enforcement agencies to monitor compliance. Without robust enforcement, the ban risks becoming largely symbolic. (General context)\n\nLooking ahead, the next major development will be the UK government\u2019s rollout of the nationwide ban in 2027. Key questions include how enforcement will be scaled up, whether legal challenges will arise, and how businesses will adapt to the new regulations. (General context)",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po#0"
+    },
+    "france24_a1bc269f": {
+      "id": "france24_a1bc269f",
+      "title": "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
+      "category": "World",
+      "source": "france24",
+      "time": "2026-12-18T12:23:11",
+      "read": "3 min read",
+      "mode": "long",
+      "image": "https://s.france24.com/media/display/b8389e6a-facc-11f1-af24-c96e65c7c051/w:1024/p:16x9/EN-20261218-110130-110322-CS.jpg",
+      "content": "Republican\u2011controlled Congress on Thursday quickly overrode President Donald Trump\u2019s veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in a dramatic sign of his waning influence in Washington. [1]\n\nThe rapid\u2011fire action by the House of Representatives and the Senate was an extraordinary act of defiance by the Republican\u2011controlled Congress, which has otherwise shown unusual deference to Trump over the past two years. [1]\n\nOpposition Democrats will take control in January. [1]\n\nFRANCE\u202f24\u2019s Fraser Jackson reports from Washington. [1]\n\nThe override was executed in a matter of hours, with the House passing the measure by a two\u2011thirds margin and the Senate following suit shortly thereafter. The legislation, originally introduced by a bipartisan group of lawmakers, requires the Department of Justice to disclose additional documents pertaining to Epstein\u2019s financial dealings and alleged sexual activities. The swift passage of the override demonstrates that a supermajority of Congress can still act decisively against the executive when the political calculus demands it.\n\nThe Epstein case has long been a source of public frustration, with victims and investigators demanding greater transparency from the federal government. The files in question include emails, financial records, and communications that could shed light on the extent of Epstein\u2019s network and any potential complicity by high\u2011profile individuals. The new law obliges the administration to release these documents, thereby increasing the likelihood of further investigations and potential legal action.\n\nThe override process itself is a constitutional check on presidential power. A veto can be overridden only by a two\u2011thirds majority in both the House and the Senate, a threshold that has been met only a handful of times in U.S. history. The speed and unanimity of the vote suggest that the overriding legislators viewed the issue as a matter of national interest rather than partisan politics.\n\nVictims of Epstein\u2019s alleged crimes, as well as the broader public, stand to benefit from the increased access to information. Greater transparency may help to close gaps in the legal process, provide closure to survivors, and deter future misconduct by high\u2011profile individuals. Law enforcement agencies and prosecutors may also gain valuable leads that could lead to additional indictments or civil suits.\n\nFor the Trump administration, the override signals a loss of control over congressional agenda\u2011setting. The administration\u2019s reluctance to release the requested files has been a point of contention, and the override forces it to comply with a law that it had previously opposed. The move may also influence the administration\u2019s future interactions with Congress, potentially prompting more cautious engagement on contentious issues.\n\nThe override underscores the shifting balance of power in Washington. With Democrats poised to assume control of both chambers in January, the episode may foreshadow a more assertive legislative agenda in the coming months. It also highlights the limits of presidential veto power when faced with a united congressional majority.\n\nLooking ahead, the new law will require the Department of Justice to submit the requested documents within a specified timeframe, and Congress will likely monitor compliance closely. The upcoming Democratic majority may pursue additional transparency measures, while the Trump administration may seek to negotiate the scope of the disclosures. The legal and political ramifications of the override will unfold over the next several weeks as the documents are released and reviewed.\n\nIn sum, the swift override of Trump\u2019s veto marks a rare moment of Republican defiance and signals a broader shift in congressional\u2011executive dynamics. The episode will be closely watched as it sets a precedent for how Congress can assert its authority in the face of executive resistance, especially as a new majority prepares to shape the legislative agenda.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "France 24",
+          "url": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto"
+        }
+      ],
+      "original_url": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
+      "guid": "bd0fc936-facc-11f1-af88-8d9aaf83a3a6"
     }
   },
   "featured": {
-    "hero": "reuters_c9e80540",
+    "hero": "nasa_71669f22",
     "stack": [
-      "npr_fa2f4a26",
-      "googlenews_1224a489",
-      "bangkokpost_1d6dc52d"
+      "smh_099719b7",
+      "afp_cecd6f28",
+      "dw_7c8af5ff"
     ],
     "latest": [
-      "bangkokpost_1d6dc52d",
-      "googlenews_1224a489",
-      "npr_fa2f4a26",
-      "irishtimes_ff96e9cf",
-      "france24_ef685130",
-      "csmonitor_565215b4"
-    ],
-    "world": [
+      "dw_7c8af5ff",
+      "afp_cecd6f28",
+      "smh_099719b7",
       "reuters_c9e80540",
       "bangkokpost_1d6dc52d",
-      "japantimes_e9cdb051",
-      "irishtimes_ff96e9cf"
+      "googlenews_1224a489"
+    ],
+    "world": [
+      "smh_099719b7",
+      "afp_cecd6f28",
+      "dw_7c8af5ff",
+      "france24_a1bc269f"
     ]
   },
   "categoryIndex": {
     "News": [
+      "npr_fa2f4a26",
       "ap_95ca8160",
       "npr_d2e8680e",
       "pbs_1db8c6c6",
@@ -16033,20 +16034,19 @@
       "cjr_0e1bbe29",
       "ap_333ef153",
       "cjr_9b42fe5d",
-      "snopes_3270b78f",
-      "npr_3ac0491b"
+      "snopes_3270b78f"
     ],
     "World": [
+      "france24_a1bc269f",
+      "irishtimes_ff96e9cf",
+      "france24_ef685130",
+      "csmonitor_565215b4",
       "japantimes_e9cdb051",
       "france24_675cd8c2",
       "aljazeera_8e88dc8d",
       "csmonitor_e30c4c68",
       "japantimes_c72db8a9",
-      "smh_b7da5580",
-      "dw_1d1e16f4",
-      "abcau_3de3300c",
-      "aljazeera_8032e316",
-      "smh_ff34a780"
+      "smh_b7da5580"
     ],
     "Politics": [
       "bbc_de34aa05",
@@ -16085,6 +16085,7 @@
       "bbc_c00c0e71"
     ],
     "Science": [
+      "bbc_43217d37",
       "bbc_6f69bc7e",
       "berkeleyuniv_fdf819b3",
       "conversation_2789348a",
@@ -16093,8 +16094,7 @@
       "conversation_c3cbca79",
       "conversation_b9112ed8",
       "npr_2146c6db",
-      "berkeleyuniv_62a205b0",
-      "nasa_1983d54c"
+      "berkeleyuniv_62a205b0"
     ],
     "Business": [
       "marketwatch_4af18c13",
@@ -16109,7 +16109,7 @@
       "googlenews_e9a336bb"
     ]
   },
-  "breaking": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sourc",
+  "breaking": "\u2018The girls carry the team\u2019: Social media feud erupts between Olympic swimming stars - SMH.com.au",
   "events": [
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "The EU fines TikTok $2 billion over its 'addictive' design",
     "At least 13 killed by mudslide in Peruvian Andes",
-    "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americ",
-    "New law may deprive homeless people of access to emergency shelter, Minister war"
+    "\u2018The girls carry the team\u2019: Social media feud erupts between Olympic swimming st",
+    "The EU fines TikTok $2 billion over its 'addictive' design",
+    "Perseverance Update: The Martian Graffiti Artist"
   ]
 }
