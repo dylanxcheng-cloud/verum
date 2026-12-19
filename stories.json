@@ -1,125 +1,5 @@
 {
   "stories": {
-    "bbc_05b673ed": {
-      "id": "bbc_05b673ed",
-      "title": "Ukrainians dying because US restricting intelligence sharing, Zelensky adviser tells BBC",
-      "category": "World",
-      "source": "bbc",
-      "time": "2026-10-19T22:13:47",
-      "read": "3 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a726/live/cb93b2c0-cbf0-11f1-9a39-31b474234113.png",
-      "content": "Serhii\u202fBeskrestnov, an adviser to Ukrainian President Volodymyr\u202fZelensky, told the BBC that U.S. restrictions on intelligence sharing are contributing to Ukrainian casualties, arguing that civilians are not receiving timely warnings about incoming missile attacks. The White House has denied that any changes have been made to the flow of intelligence to Kyiv.\n\nThe claim is significant because Ukraine has been under relentless missile and drone attacks from Russian forces since the invasion began in February\u202f2022. Accurate and timely intelligence is essential for civilian protection, and any delay can translate into loss of life. The U.S. has long been a key partner in providing Ukraine with satellite imagery, radar data and other situational awareness tools that help the Ukrainian military and civil authorities anticipate and respond to threats.\n\nBeskrestnov said that the U.S. has not been sharing enough intelligence to allow Ukrainian authorities to warn civilians in time. He added that the lack of timely information has left people \u201cin the dark\u201d about incoming missile strikes. The U.S. government, however, has stated that there have been no changes to intelligence\u2011sharing arrangements with Ukraine.\n\nIntelligence cooperation between the United States and Ukraine began in earnest after the 2014 annexation of Crimea and the conflict in Donbas. The U.S. has supplied Ukraine with a range of capabilities, including real\u2011time satellite imagery, radar data, and early\u2011warning systems that help identify missile launch sites and trajectories. These tools are intended to give Ukrainian forces and civilian authorities the lead time needed to issue evacuation orders or deploy protective measures.\n\nThe war has seen a steady escalation of missile and drone attacks on Ukrainian cities, infrastructure and civilian populations. In recent months, Russian forces have intensified the use of hypersonic missiles and precision-guided munitions, increasing the threat to densely populated areas. The ability to predict and warn about such attacks is therefore a critical component of Ukraine\u2019s defensive strategy.\n\nU.S. policy on intelligence sharing has evolved over the past decade. While the U.S. has consistently provided Ukraine with advanced surveillance and early\u2011warning capabilities, it has also imposed certain restrictions to protect classified information and to comply with U.S. national security laws. These restrictions can limit the granularity or immediacy of the data that Ukraine receives.\n\nThe primary stakeholders in this dispute are Ukrainian civilians, who bear the brunt of missile attacks; the Ukrainian government, which relies on intelligence to protect its population; U.S. intelligence agencies, which must balance national security concerns with the needs of an ally; and the broader international community, which monitors the conduct of the war.\n\nFor civilians, the lack of timely warnings can mean the difference between life and death. If intelligence is delayed or incomplete, evacuation orders may come too late, or protective shelters may not be available in time. The Ukrainian government has repeatedly highlighted the importance of early warning systems in its public statements and has sought to improve its ability to disseminate alerts to the population.\n\nU.S. officials, on the other hand, must navigate the legal and policy frameworks that govern the sharing of classified information. The U.S. has emphasized that its intelligence\u2011sharing policy remains unchanged, suggesting that any perceived gaps are not due to policy shifts but perhaps to operational constraints or the nature of the intelligence itself.\n\nThe implications of this disagreement are twofold. First, it could strain the already complex relationship between the United States and Ukraine, potentially eroding trust if Ukrainian officials feel that U.S. support is insufficient. Second, it highlights the broader challenge of balancing national security with humanitarian concerns in a conflict where civilian casualties are a major concern.\n\nLooking ahead, Ukrainian officials are likely to press for clearer communication channels and more robust early\u2011warning capabilities. The U.S. may review its intelligence\u2011sharing protocols to address concerns without compromising classified information. Both sides will need to engage in further dialogue to reconcile operational realities with the urgent needs of civilians on the ground.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmj47yx572z5o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/cmj47yx572z5o?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/cmj47yx572z5o#0"
-    },
-    "guardian_a4502fe7": {
-      "id": "guardian_a4502fe7",
-      "title": "Warning signs could predict inflammatory bowel disease a decade before diagnosis",
-      "category": "Science",
-      "source": "guardian",
-      "time": "2026-10-19T22:14:08",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/4d5d6a5d440aed0a1cd19ae1126a5b5e117e7a63/337_0_3922_3138/master/3922.jpg?width=140&quality=85&auto=format&fit=max&s=860f60f9cd14f222c26d5f7be7bb02e6",
-      "content": "Antibody patterns in the blood could predict the onset of inflammatory bowel disease (IBD) up to a decade before a formal diagnosis, a new study reports.\u202f[1]\n\nThe finding offers a potential path to earlier detection and even prevention of the two most common forms of IBD, Crohn\u2019s disease and ulcerative colitis, which are usually treated only after symptoms appear and gut damage has already occurred.\u202f[1]\n\nResearchers identified that the immune system sends warning signals in the form of specific antibodies long before clinical symptoms prompt a diagnosis.\u202f[1]\n\nIBD is a chronic inflammatory condition of the gastrointestinal tract.\n\nCrohn\u2019s disease and ulcerative colitis are the two main forms of IBD, each affecting the gut in distinct ways.\u202f[1]\n\nBoth conditions are typically diagnosed after patients develop symptoms such as abdominal pain, diarrhea, and fatigue, by which time inflammation has often caused significant tissue damage.\u202f[1]\n\nThe immune system produces antibodies that circulate in the bloodstream, and these can be measured with standard laboratory tests.\n\nPatients who carry the antibody signatures identified by the study may be at higher risk of developing IBD in the coming years.\n\nClinicians who monitor antibody levels could potentially identify individuals who would benefit from closer surveillance or early intervention.\n\nEarlier detection could alter the course of the disease, allowing treatment to begin before irreversible gut damage occurs.\n\nThe study\u2019s results are preliminary, and further research is needed to confirm the predictive value of the antibody patterns and to determine how best to integrate them into clinical practice.\n\nFuture steps will likely involve larger, longitudinal studies and the development of guidelines for using antibody testing as a screening tool for IBD risk.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/science/2026/oct/18/research-predict-inflammatory-bowel-disease-decade-before-diagnosis"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/science/2026/oct/18/research-predict-inflammatory-bowel-disease-decade-before-diagnosis",
-      "guid": "https://www.theguardian.com/science/2026/oct/18/research-predict-inflammatory-bowel-disease-decade-before-diagnosis"
-    },
-    "guardian_a043f1f6": {
-      "id": "guardian_a043f1f6",
-      "title": "Burnham urges officials to come up with more radical options for Thames Water",
-      "category": "Politics",
-      "source": "guardian",
-      "time": "2026-10-19T22:15:07",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/9910423652da5401c9097985111b82459db949cd/641_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0228071c7edd2bcb94bf8e02be728881",
-      "content": "Andy Burnham has instructed officials to discard their current proposals for fixing Thames\u202fWater and to present him with more radical options for the company\u2019s future.\u202f[1] The move signals an early test of his pledge to bring \u201cthe essentials of life\u201d under public control.\u202f[1]\n\nThe directive comes as Burnham seeks to demonstrate that his administration will pursue a bold re\u2011evaluation of the UK\u2019s water sector, a sector that has long been dominated by private operators.\n\nEarlier this week, Burnham told advisers that the plans on the table for Thames\u202fWater were insufficient and that a new set of policies must be drafted.\u202f[1] He specifically asked his team to \u201cgo back to the drawing board\u201d and produce a fresh list of options for the utility.\u202f[1]\n\nThis demand reflects the Prime Minister\u2019s broader commitment to bring essential services\u2014such as water, energy and transport\u2014under public control, a promise he has highlighted in recent speeches.\u202f[1]\n\nThames\u202fWater, a water utility in the UK, has been described as a stricken company, indicating that it is facing significant operational or financial challenges.\u202f[1]\n\nPublic control of utilities refers to government ownership or oversight, a model that has been applied in other sectors such as rail and energy.\n\nStakeholders in the debate include Thames\u202fWater employees, customers, investors, and local authorities, all of whom could be affected by a shift in ownership or governance.\n\nIndustry groups and opposition parties have expressed concerns about the feasibility and cost of nationalising a large utility, raising questions about regulatory frameworks and market competition.\n\nIf Burnham\u2019s call leads to a nationalisation or other radical restructuring, it could set a precedent for the treatment of other utilities, potentially reshaping the regulatory landscape and altering market dynamics.\n\nOfficials are expected to submit a revised policy package in the coming weeks, after which Parliament will likely debate the proposal. The outcome will hinge on political support, legal considerations, and the feasibility of implementing a new governance model for Thames\u202fWater.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/politics/2026/oct/19/burnham-urges-officials-radical-options-thames-water-public-control"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/politics/2026/oct/19/burnham-urges-officials-radical-options-thames-water-public-control",
-      "guid": "https://www.theguardian.com/politics/2026/oct/19/burnham-urges-officials-radical-options-thames-water-public-control"
-    },
-    "googlenews_b47f88a9": {
-      "id": "googlenews_b47f88a9",
-      "title": "Hot flashes, night sweats, insomnia \u2013 OB-GYNS set new rules for menopause treatment - NPR",
-      "category": "Health",
-      "source": "googlenews",
-      "time": "2026-10-20T04:22:32",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28169%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27289%27%20cy%3D%27311%27%20r%3D%27140%27%20fill%3D%27hsl%28209%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
-      "content": "The American College of Obstetricians and Gynecologists (ACOG) has issued new guidelines that strongly endorse hormone therapy as a primary treatment for common menopause symptoms, including hot flashes, night sweats, and insomnia.\u00b9\n\nThe update signals a shift in the medical community\u2019s approach to menopause care, offering clinicians a clearer framework for recommending hormone therapy to women experiencing perimenopausal and menopausal symptoms.\u00b9\n\nThe guidelines were announced in a press release that was covered by NPR, The New\u202fYork\u202fTimes, CBS\u202fNews, Labroots, and Yahoo\u202fHealth. The update is the first major revision in several years.\u00b9\n\nThe new recommendations specifically advise that hormone therapy be considered a first\u2011line treatment for hot flashes and night sweats, and they also address insomnia associated with menopause.\u00b9\n\nMenopause is a natural biological transition that marks the end of a woman\u2019s reproductive years. Hormone therapy, which typically involves estrogen or a combination of estrogen and progesterone, has long been used to alleviate menopausal symptoms.\n\nThe ACOG, the largest professional organization for obstetricians and gynecologists in the United States, develops evidence\u2011based guidelines to help clinicians make informed treatment decisions.\n\nWomen experiencing menopause symptoms are the primary beneficiaries of the new guidelines, as they may receive clearer recommendations for hormone therapy. Obstetricians and gynecologists will also benefit from a standardized approach to prescribing hormone therapy.\n\nThe guidelines also consider the risks associated with hormone therapy, such as breast cancer and cardiovascular disease, and emphasize individualized risk assessment.\n\nBy strongly supporting hormone therapy, the guidelines may influence insurance coverage policies and clinical practice patterns, potentially increasing access to effective treatments for menopausal symptoms.\n\nThe update may also prompt further research into long\u2011term outcomes of hormone therapy and the development of new therapeutic options.\n\nClinicians will need to review the full guidelines, which are available on the ACOG website, and incorporate them into practice. Patients should discuss the new recommendations with their healthcare providers. The available reporting does not specify when the next review of the guidelines will occur.\u00b9",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTdoUFZ4R1oyM1hUdWdlRkhJTWZhZHVoaVg1ZWR1Q2RBQ3JOeWtGRlNXRm15VTNDVnY2MzNoRTNuN3dMZUVlcS0wUjFMeGtlWEg4YWRpSndGMmhhbmNSVTZFZEVGUkFPd3V3eWxJa0xocGt3Yk5xTy15NEgzVTk5ZFFldnMwTUJ3VFJjZllpMktrRHRldUNYcTAzQThocXhPOGNtZTFn?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTdoUFZ4R1oyM1hUdWdlRkhJTWZhZHVoaVg1ZWR1Q2RBQ3JOeWtGRlNXRm15VTNDVnY2MzNoRTNuN3dMZUVlcS0wUjFMeGtlWEg4YWRpSndGMmhhbmNSVTZFZEVGUkFPd3V3eWxJa0xocGt3Yk5xTy15NEgzVTk5ZFFldnMwTUJ3VFJjZllpMktrRHRldUNYcTAzQThocXhPOGNtZTFn?oc=5",
-      "guid": "CBMipgFBVV95cUxPbTdoUFZ4R1oyM1hUdWdlRkhJTWZhZHVoaVg1ZWR1Q2RBQ3JOeWtGRlNXRm15VTNDVnY2MzNoRTNuN3dMZUVlcS0wUjFMeGtlWEg4YWRpSndGMmhhbmNSVTZFZEVGUkFPd3V3eWxJa0xocGt3Yk5xTy15NEgzVTk5ZFFldnMwTUJ3VFJjZllpMktrRHRldUNYcTAzQThocXhPOGNtZTFn"
-    },
-    "bangkokpost_d483c04b": {
-      "id": "bangkokpost_d483c04b",
-      "title": "Chinese travel alert unlikely to affect arrivals this year",
-      "category": "World",
-      "source": "bangkokpost",
-      "time": "2026-10-20T04:22:35",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://static.bangkokpost.com/media/content/dcx/2026/10/20/6272253_700.jpg",
-      "content": "A travel alert issued by the Chinese government warning its citizens about job scams in Thailand is unlikely to curb tourist arrivals this year, Thai tourism authorities say.[1]\n\nThe alert follows a previous warning issued by China. It targets high\u2011profile individuals, but the Tourism Authority of Thailand (TAT) and the Association of Thai Travel Agents (Atta) have stated that it should not affect the general tourist market.[1][1][1]\n\nTAT and Atta project that Thailand will welcome between 5 and 5.5 million visitors this year, a rebound from the downturn caused by the pandemic.[1]\n\nThe Chinese alert was issued to warn citizens about job scams that have been reported in Thailand, according to the Chinese embassy.[1]\n\nThe alert is part of a broader effort by the Chinese government to protect its citizens abroad, but officials say it is aimed at a specific subset of travelers.[1]\n\nChinese tourists have historically been a major source of revenue for Thailand\u2019s tourism sector, accounting for a significant share of arrivals in recent years.\n\nTravel alerts are typically issued by governments to inform citizens of potential risks, and they can influence travel decisions if perceived as serious.\n\nThe TAT\u2019s forecast reflects a gradual recovery, with domestic and international travel gradually returning to pre\u2011pandemic levels.\n\nStakeholders include Chinese travelers, Thai travel agencies, airlines, and local businesses that rely on tourism.\n\nIf the alert were interpreted broadly, it could dampen confidence among potential visitors, but the authorities emphasize that the warning is narrowly tailored.[1]\n\nThe impact on arrivals will be monitored closely, and any further developments will be communicated by the TAT and Atta.\n\nIndustry observers will watch for changes in booking patterns and any additional advisories from the Chinese government.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/business/general/3340083/chinese-travel-alert-unlikely-to-affect-arrivals-this-year"
-        }
-      ],
-      "original_url": "https://www.bangkokpost.com/business/general/3340083/chinese-travel-alert-unlikely-to-affect-arrivals-this-year",
-      "guid": ""
-    },
-    "bbc_46ab0dec": {
-      "id": "bbc_46ab0dec",
-      "title": "Burnham vows end to 'rip-off parking charges' under new rules",
-      "category": "Politics",
-      "source": "bbc",
-      "time": "2026-10-20T04:22:38",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b840/live/85d53a60-cbe1-11f1-9a39-31b474234113.jpg",
-      "content": "Burnham council has announced that it will introduce new rules to address parking charges on private land, pledging to end what it calls \u201crip\u2011off\u201d fees.\u202f[1]\n\nThe move follows complaints that penalties for parking on private property are too harsh, a sentiment echoed by many motorists who have faced fines they consider excessive.\u202f[1]\n\nThe council\u2019s statement said the new regulations will overhaul the current system of charging for parking on privately owned sites within the town.\u202f[1]\n\nIn the United Kingdom, local authorities can impose parking charges on private land, but the practice has long been contested, with critics arguing that the fines can be disproportionate to the offence.\n\nMotorists, local residents, businesses, and private landowners are all stakeholders in the debate; changes to the enforcement regime could reduce the number of fines issued while affecting the revenue streams of landowners who rely on parking fees.\n\nIf Burnham\u2019s reforms prove successful, they may prompt other councils to review their own parking enforcement policies, potentially leading to a broader shift in how private land parking is regulated.\n\nThe council is expected to publish the details of the new rules and a timetable for implementation in the coming weeks, and motorists should keep an eye on local notices for updates.\n\nThe outcome of Burnham\u2019s initiative will be closely watched by other municipalities and by advocacy groups that campaign for fairer parking enforcement across the country.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck87ze7wl4qno?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/ck87ze7wl4qno?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/ck87ze7wl4qno#0"
-    },
     "googlenews_5815d19d": {
       "id": "googlenews_5815d19d",
       "title": "Pennsylvania issues alert on congenital measles\u2014something US hasn\u2019t seen for decades - Ars Technica",
@@ -15999,32 +15879,153 @@
       ],
       "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEhQdGxsSFktLUNHU1NpalNLR2NHZWg5Uktka0Itd0lRVWJqWGRJbTJ3bnhEaEhrVkRMTU1YTFAxQVRPU0FjSzk4Q0ZHUldQNmYtc0Utc1p3SzVrWHZKcG1xRV96d3R5YWdzN1dqQW1SblRsN0NHaGFNNVlxUGVpRno4aW4wZV91VjlCWEE5ODhxaVZYUDhyRGQwMFJhU1dFNjkyeTk2a9IBrAFBVV95cUxNUFBVWG5YUTNNdWFTTXFjVVl6UTVmd0dRbUVQZnAwTHYycHdoNk1NcGxMVzNURUJZTkhnXy1UeEYtSjFRUjV0cWdYS1dNV05KMmZhWURsRnRCeVNkdExNNmo0S2xWc0tWdUNJM3A2RTdfSUdjdTBwVW9WeDlqeUdLSTU5RzV5TExoRTJ3ZjhxQ0ttSzRKejhJbXNtMjBlVDV5UTlLRWQ1WGgtVTVO?oc=5",
       "guid": "CBMipwFBVV95cUxQeEhQdGxsSFktLUNHU1NpalNLR2NHZWg5Uktka0Itd0lRVWJqWGRJbTJ3bnhEaEhrVkRMTU1YTFAxQVRPU0FjSzk4Q0ZHUldQNmYtc0Utc1p3SzVrWHZKcG1xRV96d3R5YWdzN1dqQW1SblRsN0NHaGFNNVlxUGVpRno4aW4wZV91VjlCWEE5ODhxaVZYUDhyRGQwMFJhU1dFNjkyeTk2a9IBrAFBVV95cUxNUFBVWG5YUTNNdWFTTXFjVVl6UTVmd0dRbUVQZnAwTHYycHdoNk1NcGxMVzNURUJZTkhnXy1UeEYtSjFRUjV0cWdYS1dNV05KMmZhWURsRnRCeVNkdExNNmo0S2xWc0tWdUNJM3A2RTdfSUdjdTBwVW9WeDlqeUdLSTU5RzV5TExoRTJ3ZjhxQ0ttSzRKejhJbXNtMjBlVDV5UTlLRWQ1WGgtVTVO"
+    },
+    "bbc_e26022c3": {
+      "id": "bbc_e26022c3",
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "category": "Science",
+      "source": "bbc",
+      "time": "2026-12-19T16:50:21",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "content": "Eight people died when floods struck Tanzania\u2019s main city. [1] The sudden deluge caused widespread damage and left residents scrambling for safety. [1] Weather agencies have warned that more rainfall is expected in the country in the coming days. [1]\n\nThe tragedy underscores how rapidly extreme weather can turn a bustling urban center into a disaster zone. It also highlights the critical role of timely weather warnings in protecting lives and property.\n\nThe floods occurred after a period of heavy rain that overwhelmed drainage systems and caused rivers to overflow. [1] The city\u2019s infrastructure, already strained by rapid population growth, struggled to cope with the sudden influx of water.\n\nPrior to the event, meteorological services had issued advisories about the likelihood of continued rainfall. [1] These warnings were intended to prompt preparedness measures among local authorities and the public.\n\nTanzania has a history of seasonal flooding, especially in low\u2011lying coastal areas. The country\u2019s climate is influenced by monsoon patterns that bring heavy rains during certain months.\n\nThe main city, a major economic hub, is densely populated and contains many informal settlements that are particularly vulnerable to flooding. The combination of rapid urbanization and inadequate drainage contributes to the risk.\n\nTanzania\u2019s weather agencies monitor rainfall and issue advisories through radio, television, and mobile alerts. Their goal is to give communities advance notice of potential hazards.\n\nResidents, local officials, emergency responders, and humanitarian groups are the primary stakeholders in the aftermath. The immediate focus is on search and rescue, medical care, and shelter for those displaced.\n\nRescue operations are ongoing, and the death toll could rise as more people are located and medical assistance is rendered. The floods also raise concerns about secondary health risks such as waterborne illnesses.\n\nThe government may need to allocate additional resources for relief efforts, including temporary housing, clean water, and sanitation facilities. Coordination with international aid agencies could be essential.\n\nIf the forecasted rainfall materializes, the situation could worsen, potentially leading to further casualties and economic disruption. Continued flooding may also damage critical infrastructure such as roads and bridges.\n\nThe incident highlights the importance of investing in flood\u2011resilient infrastructure and comprehensive climate adaptation strategies. Strengthening drainage systems and enforcing building codes could reduce future vulnerability.\n\nAuthorities are expected to issue further advisories as the weather forecast evolves. Relief agencies may begin distributing aid and establishing emergency shelters in the coming days.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/ck053336011zo#0"
+    },
+    "bbc_0300097e": {
+      "id": "bbc_0300097e",
+      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+      "category": "Health",
+      "source": "bbc",
+      "time": "2026-12-19T16:50:24",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg",
+      "content": "Sir Ranulph Fiennes\u2019s stepson said that, following a recent court ruling, \u201ccountless\u201d people are desperate to see the famed explorer, and that any reunion would be \u201cemotionally overwhelming\u201d\u202f[1].\n\nThe comments come at a time when Fiennes, a world\u2011renowned adventurer known for his record\u2011setting expeditions, has been in the public eye for reasons beyond his travels. The court decision, which the stepson referenced, has prompted a surge of interest in a family reunion that many fans and relatives hope will bring closure to a long\u2011standing estrangement\u202f[1].\n\nIn a BBC interview, the stepson explained that the court ruling had finally opened the door for him to meet his stepfather. He described the anticipation as \u201cemotionally overwhelming,\u201d suggesting that the emotional stakes are high for both parties and for those who have followed Fiennes\u2019s career for decades\u202f[1].\n\nSir Ranulph Fiennes, born in 1944, has spent his life pushing the limits of human endurance. He is best known for being the first person to walk to the North and South Poles, and for his numerous other high\u2011profile expeditions that have earned him a place in the Guinness World Records. His public persona has always been that of a relentless explorer, but his personal life has remained largely private until now.\n\nFiennes\u2019s family relationships have been the subject of occasional media speculation. He has a stepson, whose identity has not been disclosed publicly, and the two have reportedly had a complicated relationship over the years. The court ruling appears to have addressed a legal matter that had previously prevented the stepson from seeing his stepfather.\n\nThe stepson\u2019s remarks have resonated with a broad audience. Fans of Fiennes\u2019s adventures, who have followed his exploits for decades, have expressed a keen interest in seeing the explorer in a more personal context. The emotional weight of the reunion is amplified by the fact that Fiennes\u2019s public image has long been built on solitary feats of endurance, making any family interaction a rare and potentially poignant event.\n\nThe implications of the court ruling extend beyond the immediate family. For the public, it offers a rare glimpse into the personal side of a figure who has spent much of his life in isolation at the edges of the world. For Fiennes, the reunion could represent a chance to reconnect with a part of his life that has been largely absent from his public narrative.\n\nLooking ahead, the stepson and Fiennes\u2019s representatives have not yet announced a specific date for the reunion. The BBC has indicated that it will continue to cover any developments, and the court\u2019s decision may set a precedent for future family arrangements involving public figures. The next steps will likely involve logistical planning and possibly additional legal approvals before the two can finally meet.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo#0"
+    },
+    "googlenews_63aed338": {
+      "id": "googlenews_63aed338",
+      "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion - Bloomberg",
+      "category": "Business",
+      "source": "googlenews",
+      "time": "2026-12-19T16:50:53",
+      "read": "3 min read",
+      "mode": "long",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28104%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27584%27%20cy%3D%27138%27%20r%3D%27140%27%20fill%3D%27hsl%28144%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Taiwan has announced it will investigate a group of companies that the United States has recently added to its trade blacklist for alleged involvement in diverting advanced semiconductor technology. [1]\n\nThe move comes as the U.S. Commerce Department expanded its list of foreign firms subject to export restrictions, a step that could reverberate through the global supply chain for chips and cloud\u2011related equipment. [1] The blacklist now includes dozens of entities, among them a unit of Megaspeed Indonesia, and was unveiled following a Senate hearing in which Commerce Secretary Howard Lutnick testified. [1] The U.S. action targets companies that facilitate the transfer of high\u2011end chip technology, a policy aimed at limiting China\u2019s access to advanced manufacturing capabilities. [1]\n\nThe U.S. Commerce Department maintains a trade blacklist to enforce export controls and prevent the proliferation of sensitive technology. [1] Firms added to the list are prohibited from receiving U.S. goods, technology, or services without a special license, and U.S. companies must cease all business with them. [1] The recent additions focus on both chip\u2011making and cloud\u2011computing firms, reflecting the interconnected nature of modern technology supply chains. [1]\n\nTaiwan\u2019s semiconductor industry is a critical node in the global market, and the country has long cooperated with the United States on technology security. [1] By probing the sanctioned firms, Taiwan seeks to determine whether any domestic companies are linked to the entities on the U.S. blacklist and to assess potential compliance risks. [1] The investigation will likely involve a review of corporate records, supply\u2011chain documentation, and export\u2011control certifications. [1]\n\nThe U.S. sanctions are part of a broader effort to curb the diversion of advanced chip technology to China, a country that has been the focus of heightened scrutiny by U.S. regulators. [1] The blacklist expansion follows a Senate hearing that highlighted concerns about the flow of sensitive technology to Chinese firms. [1] The U.S. has repeatedly warned that such transfers could undermine national security and technological competitiveness. [1]\n\nStakeholders include Taiwanese manufacturers that may have business ties with the sanctioned firms, U.S. exporters who must ensure compliance with the new restrictions, and Chinese technology companies that could lose access to critical components. [1] The sanctions may prompt Taiwanese firms to tighten their own export\u2011control procedures and could lead to disruptions in the supply of certain chip components. [1] U.S. exporters may need to adjust licensing procedures and conduct additional due\u2011diligence checks. [1] Chinese firms could face reduced access to advanced semiconductor technology, potentially impacting their product development timelines. [1]\n\nThe U.S. sanctions could pressure Taiwan to adopt stricter export\u2011control measures and may foster closer cooperation between the two governments on technology security. [1] Enhanced collaboration could involve joint inspections, shared intelligence on supply\u2011chain risks, and coordinated enforcement actions. [1] The broader impact on the global chip supply remains uncertain, but the blacklist expansion signals a tightening of controls that could alter market dynamics. [1]\n\nLooking ahead, Taiwan\u2019s investigation is expected to unfold over the coming weeks, with officials likely to release findings and any subsequent regulatory actions. [1] The U.S. may add additional firms to the blacklist as new evidence emerges, and the Senate could hold further hearings to examine the effectiveness of the export\u2011control regime. [1] Key deadlines for compliance and licensing decisions are anticipated in the near future, and companies worldwide will be monitoring the developments closely. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
+      "guid": "CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw"
+    },
+    "npr_f7443d27": {
+      "id": "npr_f7443d27",
+      "title": "High fuel costs are eating into city budgets, which has a domino effect",
+      "category": "News",
+      "source": "npr",
+      "time": "2026-12-19T16:51:31",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2Ff3%2Fd48328d341429e8243e5b5017aa0%2Fap26104735491384.jpg",
+      "content": "Gas prices have fallen, yet city budgets are still being strained by fuel costs, limiting funding for other priorities.\u202f[1]\n\nThe mismatch between market prices and municipal spending has ripple effects across public services, from transportation to emergency response, as cities scramble to balance budgets.\u202f[1]\n\nAccording to the report, despite a decline in gasoline prices, many municipalities are exhausting their fuel allocations faster than expected.\u202f[1] The result is a tightening of budgets that forces cuts or delays in other programs.\n\nCity budgets typically allocate a line item for fuel to cover vehicle fleets, public transit, and emergency services. The amount is often set at the beginning of the fiscal year based on projected fuel costs.\n\nThe expectation that lower fuel prices would ease budget pressures has not materialized because fuel consumption has risen or because cities have not adjusted allocations in real time.\n\nCity officials, transit riders, emergency responders, and taxpayers are all affected. Officials must decide whether to reallocate funds, raise taxes, or cut services.\n\nThe domino effect is visible in postponed infrastructure projects, reduced maintenance schedules, and limited expansion of public transit.\n\nIf fuel budgets continue to be overrun, cities may need to seek additional revenue or cut services, potentially undermining public safety and economic development.\n\nMunicipalities are likely to review fuel allocations in upcoming budget meetings, and state legislatures may consider adjusting fuel tax structures to better align with actual costs.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities"
+        }
+      ],
+      "original_url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+      "guid": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities"
+    },
+    "snopes_42a91ebe": {
+      "id": "snopes_42a91ebe",
+      "title": "12 Luigi Mangione claims we fact-checked before his sentencing",
+      "category": "News",
+      "source": "snopes",
+      "time": "2026-12-19T16:51:35",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2026/12/luigi_mangione_faced_sentencing_for_killing_unitedhealthcare_ceo_heres_what_weve_fact-checked_about_him.png",
+      "content": "Snopes, the fact\u2011checking website, has examined 12 claims about Luigi Mangione in the run\u2011up to his sentencing, after he fatally shot Brian Thompson. The investigation, which began two years after the shooting, focused on details of Mangione\u2019s arrest and other circulating allegations. [1][2][3][4]\n\nThe case has attracted widespread public attention, and the accuracy of the claims circulating online is of particular interest to the legal community and the families involved. Misinformation can shape perceptions of the defendant\u2019s culpability and the fairness of the judicial process, making fact\u2011checking a critical component of contemporary criminal reporting.\n\nMangione\u2019s fatal shooting of Thompson prompted a police investigation that led to his arrest. Snopes reviewed 12 distinct claims that had appeared in social media, news outlets, and other online forums, many of which questioned the circumstances of Mangione\u2019s arrest and the evidence presented against him. The fact\u2011checking effort was completed before the sentencing hearing, providing a vetted record of the claims for the court and the public. [1][2][3][4]\n\nSnopes has long positioned itself as a neutral arbiter of truth, routinely evaluating claims that arise in high\u2011profile cases. The organization\u2019s methodology involves cross\u2011referencing primary documents, interviewing experts, and consulting official statements to determine the veracity of each claim. This approach is designed to counter the rapid spread of misinformation that can accompany criminal proceedings.\n\nThe legal case centers on a fatal shooting that occurred in an unspecified jurisdiction. While the specifics of the incident\u2014such as the motive, the weapon used, and the circumstances leading to the shooting\u2014are part of the court record, the public debate has largely focused on the details of Mangione\u2019s arrest and the evidence that led to his indictment. The claims investigated by Snopes ranged from allegations about the timing of the arrest to disputes over the presence of forensic evidence.\n\nStakeholders in the case include the victim\u2019s family, who seek closure and justice; the prosecution, which must establish guilt beyond a reasonable doubt; and the defense, which seeks to challenge the evidence and the narrative presented by the state. Accurate reporting of the facts surrounding the arrest is essential for all parties, as it can influence jury perception and the overall integrity of the trial.\n\nThe broader public also has a stake, as the case has become a touchstone for discussions about gun violence, law enforcement accountability, and the role of social media in shaping public opinion. By providing a clear, evidence\u2011based assessment of the circulating claims, Snopes aims to reduce the influence of unverified rumors on the public discourse surrounding the case.\n\nThe fact\u2011checking work conducted before Mangione\u2019s sentencing may set a precedent for how media outlets and fact\u2011checking organizations engage with criminal cases. If the court or the defense chooses to reference Snopes\u2019 findings, it could underscore the importance of reliable information in the judicial process and encourage other fact\u2011checkers to adopt similar practices.\n\nLooking ahead, the sentencing hearing will determine Mangione\u2019s legal outcome, and any new evidence presented could prompt additional fact\u2011checking. Snopes may release further updates if new claims emerge or if the court\u2019s decisions hinge on details that were previously contested. The next steps will be closely watched by legal analysts, journalists, and the public alike.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Snopes",
+          "url": "https://www.snopes.com/collections/luigi-mangione-sentencing/"
+        }
+      ],
+      "original_url": "https://www.snopes.com/collections/luigi-mangione-sentencing/",
+      "guid": "https://www.snopes.com/collections/luigi-mangione-sentencing/"
+    },
+    "straitstimes_3469473d": {
+      "id": "straitstimes_3469473d",
+      "title": "Ukraine says it hit oil refinery in southern Russia, while three injured in drone attacks - The Straits Times",
+      "category": "World",
+      "source": "straitstimes",
+      "time": "2026-12-19T16:51:58",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://upload.wikimedia.org/wikipedia/en/8/89/The_Straits_Times_%28January_20%2C_2026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "content": "Ukraine says it hit an oil refinery in southern Russia, and three people were injured in drone attacks.\u202f[1]\n\nThe claim illustrates the continued use of unmanned aircraft by Ukraine to target Russian industrial assets, and the injuries underscore the ongoing human toll of the conflict.\u202f[1]\n\nUkrainian officials announced that a drone strike damaged an oil refinery located in southern Russia, and reported that three individuals sustained injuries in the attacks.\u202f[1]\n\nThe report did not identify the refinery's name or precise location, nor did it detail the nature of the injuries or whether the victims were civilians or military personnel.\u202f[1]\n\nSince the start of the war in 2022, Ukraine has increasingly employed drones to conduct precision strikes against Russian military and industrial targets. Oil refineries have been a focus of these operations because they are vital to Russia's energy supply chain.\u202f[general context]\n\nDrones provide Ukraine with a means to carry out targeted attacks while limiting exposure of its own forces. The strategy aims to disrupt Russian logistics and weaken the adversary's capacity to sustain military operations.\u202f[general context]\n\nThe refinery's operators, the broader Russian energy sector, and potentially residents in the surrounding area could be affected by any damage. The injured individuals may be civilians or military personnel, but the available reporting does not clarify.\u202f[1]\n\nThe extent of the damage to the refinery and its operational consequences remain unverified. If the facility is impaired, it could reduce Russia's refining output, affecting fuel supplies for both military and civilian use.\u202f[analysis]\n\nA damaged refinery could constrain Russia's ability to process crude oil, potentially impacting the availability of petroleum products across the country. The injuries also highlight the vulnerability of people in conflict zones to drone attacks.\u202f[analysis]\n\nRussian authorities may issue statements or take countermeasures, while Ukrainian officials may provide further details on the refinery's status. The international community will likely monitor the situation for any escalation or broader impact on energy markets.\u202f[analysis]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVU1QVzhpaURZTEwyYlpJQTQ4ckJkZHNoVmtUYlJTNjQ5QVVMUDEtcmxQRHVGVVVmc3VfWjFXWTBlOFBFTnpkVTNBU2Z2Wm9xX0gtWjhxclE0cjhsNEh5cFhneEktQlYwc3FZWlJhdmpkZmpPWmMwY2tqdHpWNzZzaEFKSFgyajlBeFJpdjlrUGlWaDNIXzRQem9EZUNCZ2dDYTdEMk9TQ252aTFTYTNkRlAwelZxSDJsUEhLZkRtRDBlcGU2Y3RxLU5R?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVU1QVzhpaURZTEwyYlpJQTQ4ckJkZHNoVmtUYlJTNjQ5QVVMUDEtcmxQRHVGVVVmc3VfWjFXWTBlOFBFTnpkVTNBU2Z2Wm9xX0gtWjhxclE0cjhsNEh5cFhneEktQlYwc3FZWlJhdmpkZmpPWmMwY2tqdHpWNzZzaEFKSFgyajlBeFJpdjlrUGlWaDNIXzRQem9EZUNCZ2dDYTdEMk9TQ252aTFTYTNkRlAwelZxSDJsUEhLZkRtRDBlcGU2Y3RxLU5R?oc=5",
+      "guid": "CBMiygFBVV95cUxQVU1QVzhpaURZTEwyYlpJQTQ4ckJkZHNoVmtUYlJTNjQ5QVVMUDEtcmxQRHVGVVVmc3VfWjFXWTBlOFBFTnpkVTNBU2Z2Wm9xX0gtWjhxclE0cjhsNEh5cFhneEktQlYwc3FZWlJhdmpkZmpPWmMwY2tqdHpWNzZzaEFKSFgyajlBeFJpdjlrUGlWaDNIXzRQem9EZUNCZ2dDYTdEMk9TQ252aTFTYTNkRlAwelZxSDJsUEhLZkRtRDBlcGU2Y3RxLU5R"
     }
   },
   "featured": {
-    "hero": "bbc_e1ec1c01",
+    "hero": "bbc_e26022c3",
     "stack": [
-      "irishtimes_ac090808",
-      "googlenews_c8275199",
-      "ap_58a7d18a"
+      "bbc_0300097e",
+      "googlenews_63aed338",
+      "npr_f7443d27"
     ],
     "latest": [
+      "npr_f7443d27",
+      "googlenews_63aed338",
+      "bbc_0300097e",
+      "bbc_e1ec1c01",
       "ap_58a7d18a",
-      "googlenews_c8275199",
-      "irishtimes_ac090808",
-      "france24_275dff1f",
-      "dw_7e3a7d6f",
-      "npr_27703716"
+      "googlenews_c8275199"
     ],
     "world": [
+      "straitstimes_3469473d",
       "bbc_e1ec1c01",
       "irishtimes_ac090808",
-      "france24_275dff1f",
-      "dw_7e3a7d6f"
+      "france24_275dff1f"
     ]
   },
   "categoryIndex": {
     "News": [
+      "snopes_42a91ebe",
       "npr_a7c32187",
       "fullfact_4ec14dc2",
       "npr_fa2f4a26",
@@ -16033,20 +16034,19 @@
       "pbs_1db8c6c6",
       "fullfact_0731aae8",
       "snopes_eb494429",
-      "cjr_0e1bbe29",
-      "ap_333ef153"
+      "cjr_0e1bbe29"
     ],
     "World": [
+      "straitstimes_3469473d",
+      "irishtimes_ac090808",
+      "france24_275dff1f",
+      "dw_7e3a7d6f",
       "csmonitor_7c3c563b",
       "dw_7c8af5ff",
       "afp_cecd6f28",
       "smh_099719b7",
       "reuters_c9e80540",
-      "bangkokpost_1d6dc52d",
-      "france24_a1bc269f",
-      "irishtimes_ff96e9cf",
-      "france24_ef685130",
-      "csmonitor_565215b4"
+      "bangkokpost_1d6dc52d"
     ],
     "Politics": [
       "bbc_de34aa05",
@@ -16085,6 +16085,7 @@
       "googlenews_d242de8a"
     ],
     "Science": [
+      "npr_27703716",
       "nasa_8ed1a30b",
       "nature_66d18a1e",
       "nasa_71669f22",
@@ -16093,8 +16094,7 @@
       "berkeleyuniv_fdf819b3",
       "conversation_2789348a",
       "nasa_c55c53bb",
-      "npr_c6e38cb9",
-      "conversation_c3cbca79"
+      "npr_c6e38cb9"
     ],
     "Business": [
       "googlenews_dad627a6",
@@ -16109,7 +16109,7 @@
       "googlenews_b85f2741"
     ]
   },
-  "breaking": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+  "breaking": "Ukraine says it hit oil refinery in southern Russia, while three injured in drone attacks - The Stra",
   "events": [
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -16124,8 +16124,8 @@
   ],
   "mostRead": [
     "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-    "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
-    "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare ",
-    "The craic was good in Cricklewood: Christmas with London\u2019s older Irish community"
+    "Sir Ranulph Fiennes's stepson says countless are desperate to see him after cour",
+    "Eight people die as floods hit Tanzania's main city",
+    "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing"
   ]
 }
