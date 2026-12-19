@@ -1,85 +1,5 @@
 {
   "stories": {
-    "googlenews_5815d19d": {
-      "id": "googlenews_5815d19d",
-      "title": "Pennsylvania issues alert on congenital measles\u2014something US hasn\u2019t seen for decades - Ars Technica",
-      "category": "Health",
-      "source": "googlenews",
-      "time": "2026-10-20T04:23:06",
-      "read": "3 min read",
-      "mode": "long",
-      "image": "https://upload.wikimedia.org/wikipedia/en/8/8f/Ars_Technica_screenshot.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "Pennsylvania\u2019s Department of Health issued a public alert after a sharp uptick in measles cases, including a rare instance of congenital measles\u2014a condition that has not been reported in the United States for decades. [1]\n\nThe alert underscores a growing public\u2011health concern. Measles is highly contagious, and when a pregnant woman contracts the virus, the fetus can suffer severe complications, including death. The rise in cases signals gaps in vaccination coverage and the potential for more widespread outbreaks. [1]\n\nAccording to the state health department, Pennsylvania has recorded 1,286 measles cases to date. Since Friday, 26 new cases have been reported, bringing the total to 1,312. The latest figures reflect a continued increase in the number of infections across the state. [1]\n\nThe alert specifically addresses congenital measles, which occurs when a mother infected with measles during pregnancy transmits the virus to her unborn child. The state\u2019s notice warns clinicians and public\u2011health officials to remain vigilant for this rare but serious complication. [1]\n\nIn addition to the congenital measles warning, the alert provides guidance for healthcare providers, laboratories, and public\u2011health agencies on case identification, reporting, and management. It also outlines recommended vaccination strategies for at\u2011risk populations. [1]\n\nMeasles was once a common childhood disease in the United States, but widespread vaccination campaigns have dramatically reduced its incidence. The measles\u2011mumps\u2011rubella (MMR) vaccine, introduced in the 1970s, has been the cornerstone of measles prevention. [no footnote]\n\nThe virus spreads through respiratory droplets and can remain airborne for up to two hours after an infected person leaves a room. Immunity, whether from vaccination or prior infection, typically provides lifelong protection. [no footnote]\n\nThe United States last reported a case of congenital measles in the 1990s, making the current Pennsylvania alert a rare event. The rarity of congenital measles in the U.S. reflects the overall decline in measles cases following the introduction of the MMR vaccine. [1]\n\nKey stakeholders include pregnant women, infants, healthcare providers, and public\u2011health officials. Pregnant women who are not fully vaccinated are at heightened risk of contracting measles and transmitting it to their unborn child. [1]\n\nInfants born with congenital measles face a high risk of severe outcomes, including developmental delays, hearing loss, and death. Hospitalization rates for congenital measles are significantly higher than for measles in older children. [1]\n\nThe Centers for Disease Control and Prevention (CDC) has responded by dispatching a \u201cdisease detective\u201d to Pennsylvania to assist with the outbreak investigation. The CDC\u2019s involvement aims to enhance case\u2011finding, contact tracing, and laboratory testing. [1]\n\nThe disease detective will work closely with state health officials, providing expertise in epidemiology and virology, and will help coordinate resources for rapid response. This collaboration is intended to contain the outbreak and prevent further spread. [1]\n\nVaccine hesitancy and misinformation remain significant challenges to measles control. Misinformation about vaccine safety can lead to lower uptake of the MMR vaccine, thereby creating pockets of susceptible individuals. [no footnote]\n\nThe outbreak highlights the need for intensified vaccination efforts, especially in communities with low coverage. Public\u2011health messaging must emphasize the safety and efficacy of the MMR vaccine and the risks associated with measles infection. [1]\n\nCoordination between state and federal agencies is essential to monitor the outbreak\u2019s trajectory and to implement timely interventions. The CDC\u2019s presence in Pennsylvania may serve as a model for other states experiencing similar resurgences. [1]\n\nHealth officials will continue to track new cases, evaluate vaccination coverage, and assess the effectiveness of the alert\u2019s recommendations. The next steps include ongoing surveillance, targeted vaccination campaigns, and public education initiatives to curb the spread of measles. [1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTZxd09wVXZPNTJ2TTR2Wl8yMDZJT3BWVTdIZTRXNTFVQzVfWU5ueGUyQUxiOGhnYjV2S2hMUzRGVDdpVTFHUk85MFgzQlFxU3pTc1FSenB5aXRMZXNQTGFQX3YxazNMQndiSUI1ODk3amVPcW1ELUpPdWFHRzNVNVdkQ1Q5M1lkckVHQ2pnWHJyR0VsZG5Cb2RGemZqcFdqMnVNTF8taEozTVVjdzZYU0c2aGlhU2k3UTZfNjV5NXc?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTZxd09wVXZPNTJ2TTR2Wl8yMDZJT3BWVTdIZTRXNTFVQzVfWU5ueGUyQUxiOGhnYjV2S2hMUzRGVDdpVTFHUk85MFgzQlFxU3pTc1FSenB5aXRMZXNQTGFQX3YxazNMQndiSUI1ODk3amVPcW1ELUpPdWFHRzNVNVdkQ1Q5M1lkckVHQ2pnWHJyR0VsZG5Cb2RGemZqcFdqMnVNTF8taEozTVVjdzZYU0c2aGlhU2k3UTZfNjV5NXc?oc=5",
-      "guid": "CBMiwAFBVV95cUxQVTZxd09wVXZPNTJ2TTR2Wl8yMDZJT3BWVTdIZTRXNTFVQzVfWU5ueGUyQUxiOGhnYjV2S2hMUzRGVDdpVTFHUk85MFgzQlFxU3pTc1FSenB5aXRMZXNQTGFQX3YxazNMQndiSUI1ODk3amVPcW1ELUpPdWFHRzNVNVdkQ1Q5M1lkckVHQ2pnWHJyR0VsZG5Cb2RGemZqcFdqMnVNTF8taEozTVVjdzZYU0c2aGlhU2k3UTZfNjV5NXc"
-    },
-    "npr_7db4031c": {
-      "id": "npr_7db4031c",
-      "title": "DOJ charges 28 in California with voting crimes as election tensions escalate",
-      "category": "News",
-      "source": "npr",
-      "time": "2026-10-20T04:23:28",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4800x2700+0+88/resize/1400/quality/85/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F94%2F07%2F5a6e97054f21a7963d525f678dfd%2Fgettyimages-2278611370.jpg",
-      "content": "The Department of Justice (DOJ) has filed criminal charges against 28 individuals in California for alleged voting crimes and has simultaneously sought an emergency injunction in federal court to halt the processing of ballots cast by people on voter rolls that the federal government says are \u201clikely noncitizens.\u201d[1] The move comes amid escalating election tensions in the state and reflects heightened scrutiny of voter registration lists. [1]\n\nThe DOJ\u2019s action could have significant implications for California\u2019s upcoming elections, potentially affecting how ballots are counted and raising questions about the legal standards applied to voter eligibility. [1]\n\nIn the criminal case, the DOJ alleges that the 28 defendants engaged in activities that violate federal election law. The charges were filed in a federal court in California. [1] In parallel, the DOJ filed an emergency request to stop California from processing ballots returned by individuals on voter rolls that the federal government has identified as likely noncitizens. [1] The request seeks immediate relief from the court to prevent the state from counting those ballots. [1] It is grounded in the federal government\u2019s assessment of the voter rolls. [1]\n\nThe DOJ is the federal department charged with enforcing federal law, including laws that govern elections. State election officials maintain voter rolls, which list registered voters. The federal government identifies individuals on these rolls who are likely noncitizens based on certain criteria. California processes ballots through a state\u2011run system that includes verification of voter eligibility.\n\nThe 28 defendants, California election officials, voters, and the DOJ are all directly involved in this case. The emergency request could delay ballot processing and raise legal challenges that may affect voter confidence and the administration of the election.\n\nThis action reflects a broader trend of increased federal scrutiny of voter rolls amid heightened election tensions. The federal court\u2019s decision on the emergency request will be closely watched, as it could set a precedent for future election law enforcement and influence how states handle voter eligibility in upcoming elections.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "NPR",
-          "url": "https://www.npr.org/2026/10/19/nx-s1-6007908/election-tensions-escalate-in-california-as-doj-charges-28-people-with-voting-crimes"
-        }
-      ],
-      "original_url": "https://www.npr.org/2026/10/19/nx-s1-6007908/election-tensions-escalate-in-california-as-doj-charges-28-people-with-voting-crimes",
-      "guid": "https://www.npr.org/2026/10/19/nx-s1-6007908/election-tensions-escalate-in-california-as-doj-charges-28-people-with-voting-crimes"
-    },
-    "pbs_143ce49f": {
-      "id": "pbs_143ce49f",
-      "title": "Trump escalates clash with Zelenskyy as Russia continues deadly attacks on Ukraine",
-      "category": "News",
-      "source": "pbs",
-      "time": "2026-10-20T04:24:31",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/ukrainekyivattack-1024x716.jpg",
-      "content": "On Monday, former U.S. President Donald Trump intensified a verbal confrontation with Ukrainian President Volodymyr\u202fZelenskyy, according to a report by Nick\u202fSchifrin. The exchange marked another escalation in the \u201cwar of words\u201d between the two leaders, with Trump\u2019s remarks described as a sharper critique of Zelenskyy than of Russian President Vladimir\u202fPutin, who is widely seen as the initiator of the war.\u202f[1]\n\nThe confrontation comes amid a broader shift in U.S. policy that has limited a technology critical to Ukraine\u2019s defense, raising questions about the balance of diplomatic pressure between the two leaders.\u202f[1]\n\nTrump\u2019s comments, made on Monday, were framed as a further escalation in the verbal clash, with the former president targeting Zelenskyy\u2019s leadership more directly than he has targeted Putin. The remarks were reported to have placed greater pressure on the Ukrainian president, according to the source.\u202f[1]\n\nThe U.S. limitation of a key technology that Ukraine relies on was cited as a backdrop to Trump\u2019s criticism, though the specific technology was not identified in the report.\u202f[1]\n\nThe conflict in Ukraine began in 2014 when Russia annexed Crimea and has intensified since 2022, drawing international attention and aid.\n\nUkraine has relied on U.S. support, including advanced technology and military equipment, to counter Russian advances.\n\nZelenskyy faces domestic and international scrutiny as he seeks to maintain Ukraine\u2019s sovereignty while navigating external criticism.\n\nU.S. policy makers, allies, and the Ukrainian military are stakeholders in the evolving dynamics of support and criticism.\n\nThe timing of Trump\u2019s remarks, following the U.S. limitation of a key technology, could signal a shift in U.S. strategic priorities or a response to internal political pressures.\n\nIf the limitation is perceived as a weakening of support, it may affect Ukraine\u2019s operational capabilities and alter the dynamics of the conflict.\n\nObservers will look to the U.S. State Department and defense officials for clarification on the technology restriction and any forthcoming policy statements, as well as to Zelenskyy\u2019s next public address for his response to Trump\u2019s criticism.\n\nThe next few weeks will see whether the U.S. clarifies its stance on the technology limitation, whether it adjusts its aid package, and how Zelenskyy responds to the intensified criticism from a former U.S. president.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/trump-escalates-clash-with-zelenskyy-as-russia-continues-deadly-attacks-on-ukraine"
-        }
-      ],
-      "original_url": "https://www.pbs.org/newshour/show/trump-escalates-clash-with-zelenskyy-as-russia-continues-deadly-attacks-on-ukraine",
-      "guid": "https://www.pbs.org/newshour/show/trump-escalates-clash-with-zelenskyy-as-russia-continues-deadly-attacks-on-ukraine"
-    },
-    "japantimes_28b53634": {
-      "id": "japantimes_28b53634",
-      "title": "Panasonic speeds up efforts to turn windows into solar panels",
-      "category": "World",
-      "source": "japantimes",
-      "time": "2026-10-20T11:16:03",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/10/20/569576.jpg",
-      "content": "Panasonic has announced that it is accelerating its development of power\u2011generating glass for windows and exterior walls, a move that could turn ordinary buildings into energy producers. [1] The company says the new glass can be customized in size, transparency and design, allowing it to be tailored to a wide range of architectural applications. [2]\n\nThe announcement is significant because it signals a shift toward integrating renewable energy generation directly into building envelopes. If widely adopted, power\u2011generating glass could reduce the need for rooftop solar arrays, lower building operating costs, and help cities meet sustainability targets.\n\nIn the statement, Panasonic explained that the accelerated effort focuses on windows and exterior walls, the most visible and accessible parts of a building. The glass can be produced in different sizes and levels of transparency, enabling architects to balance daylighting with energy capture. The company\u2019s emphasis on design flexibility suggests an intent to appeal to both commercial developers and residential builders.\n\nSolar glass has evolved over the past decade from experimental prototypes to commercial products. The technology embeds photovoltaic cells within the glass substrate, allowing it to generate electricity while remaining transparent or semi\u2011transparent. Panasonic has previously worked on thin\u2011film solar cells and has supplied photovoltaic components to other manufacturers, positioning it well to scale up production of power\u2011generating glass.\n\nKey stakeholders include building owners, architects, and the broader renewable\u2011energy market. For owners, the glass offers a potential revenue stream or cost offset through self\u2011generation. Architects may see it as a new design tool that blends aesthetics with sustainability. Panasonic, meanwhile, stands to expand its portfolio beyond traditional electronics into building\u2011integrated photovoltaics.\n\nThe impact of this technology will depend on factors such as manufacturing cost, durability, and integration with existing building systems. If the glass can be produced at a competitive price and maintain performance over decades, it could become a standard feature in new construction and retrofits. However, challenges such as ensuring adequate ventilation, fire safety, and compliance with building codes will need to be addressed.\n\nFrom a market perspective, Panasonic\u2019s push could spur competition among glass manufacturers and photovoltaic firms, potentially accelerating the adoption of building\u2011integrated solar solutions. It may also influence policy makers to consider incentives for energy\u2011producing building envelopes, aligning with broader climate goals.\n\nIndustry observers should watch for the next steps in Panasonic\u2019s rollout: the launch of pilot projects, the release of detailed technical specifications, and any regulatory approvals required for commercial deployment. These developments will determine how quickly power\u2011generating glass moves from concept to widespread use.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Japan Times",
-          "url": "https://www.japantimes.co.jp/business/2026/10/20/tech/panasonic-window-solar-panels/"
-        }
-      ],
-      "original_url": "https://www.japantimes.co.jp/business/2026/10/20/tech/panasonic-window-solar-panels/",
-      "guid": "https://www.japantimes.co.jp/article/648034/"
-    },
     "npr_4a9deb0e": {
       "id": "npr_4a9deb0e",
       "title": "What if an AI bubble bursts \u2014 and that accelerates AI job losses?",
@@ -15999,32 +15919,113 @@
       ],
       "original_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVU1QVzhpaURZTEwyYlpJQTQ4ckJkZHNoVmtUYlJTNjQ5QVVMUDEtcmxQRHVGVVVmc3VfWjFXWTBlOFBFTnpkVTNBU2Z2Wm9xX0gtWjhxclE0cjhsNEh5cFhneEktQlYwc3FZWlJhdmpkZmpPWmMwY2tqdHpWNzZzaEFKSFgyajlBeFJpdjlrUGlWaDNIXzRQem9EZUNCZ2dDYTdEMk9TQ252aTFTYTNkRlAwelZxSDJsUEhLZkRtRDBlcGU2Y3RxLU5R?oc=5",
       "guid": "CBMiygFBVV95cUxQVU1QVzhpaURZTEwyYlpJQTQ4ckJkZHNoVmtUYlJTNjQ5QVVMUDEtcmxQRHVGVVVmc3VfWjFXWTBlOFBFTnpkVTNBU2Z2Wm9xX0gtWjhxclE0cjhsNEh5cFhneEktQlYwc3FZWlJhdmpkZmpPWmMwY2tqdHpWNzZzaEFKSFgyajlBeFJpdjlrUGlWaDNIXzRQem9EZUNCZ2dDYTdEMk9TQ252aTFTYTNkRlAwelZxSDJsUEhLZkRtRDBlcGU2Y3RxLU5R"
+    },
+    "japantimes_2b3b17cd": {
+      "id": "japantimes_2b3b17cd",
+      "title": "Whitecaps capture first MLS Cup title amid uncertainty about team\u2019s future",
+      "category": "World",
+      "source": "japantimes",
+      "time": "2026-12-19T21:05:15",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580052.JPG",
+      "content": "The Vancouver Whitecaps secured their first Major League Soccer (MLS) Cup, becoming only the second Canadian club to lift the trophy after Toronto FC\u2019s 2017 victory. The triumph comes amid uncertainty about the team\u2019s future. [1]\n\nThe championship marks a milestone for Canadian soccer, signaling that clubs outside Toronto can compete for the league\u2019s highest honor. It also raises questions about the Whitecaps\u2019 stability and long\u2011term plans. [1]\n\nIn the final, the Whitecaps captured the MLS Cup, adding a championship to their club history. The win follows Toronto FC\u2019s 2017 triumph, making Vancouver the second Canadian side to win the title. [1] The article does not provide the match score, date, or venue. It notes that the team\u2019s future remains uncertain. [1]\n\nMLS Cup is the annual championship match of Major League Soccer, the top professional league in the United States and Canada. Canadian clubs have been part of MLS since the league\u2019s expansion in the 2000s. Toronto FC was the first Canadian club to win the trophy in 2017. [1] The Whitecaps, based in Vancouver, have competed in MLS since 2011. [1]\n\nThe victory brings pride to fans in Vancouver and across Canada, and could enhance the club\u2019s profile and commercial opportunities. The reported uncertainty about the team\u2019s future could affect players, staff, and supporters, potentially influencing roster decisions and operational stability. [1]\n\nThe win could strengthen the case for Canadian representation in MLS and inspire investment in soccer infrastructure. However, the reported uncertainty about the Whitecaps\u2019 future suggests that the club may face challenges that could undermine long\u2011term stability. [1]\n\nObservers will look for official statements from Whitecaps management regarding ownership, investment, and strategic direction. The next season\u2019s roster moves, financial disclosures, and any changes in club leadership will be key indicators of how the team plans to build on its championship success.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/"
+        }
+      ],
+      "original_url": "https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/",
+      "guid": "https://www.japantimes.co.jp/article/650530/"
+    },
+    "ap_110f6c2d": {
+      "id": "ap_110f6c2d",
+      "title": "Roberto Martinez could be confirmed soon as US men's national team coach, AP source says - AP News",
+      "category": "News",
+      "source": "ap",
+      "time": "2026-12-19T21:07:21",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2891%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27451%27%20cy%3D%27241%27%20r%3D%27140%27%20fill%3D%27hsl%28131%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Roberto Martinez could be confirmed soon as the United States men\u2019s national team coach, an AP source said. [1]\n\nThe potential appointment of the Belgian manager would mark a significant shift for U.S. Soccer, which has been searching for a new head coach since the dismissal of Gregg Berhalter after the 2022 World Cup. A new coach would set the strategic direction for the team as it prepares for the 2026 World Cup, which the United States will host.\n\nReports indicate that the U.S. Soccer Federation is in the final stages of the hiring process, with Martinez as a leading candidate. No official announcement has yet been made, and the federation has not released a statement confirming the appointment. The source said that confirmation could occur in the near future.\n\nThe U.S. men\u2019s national team has experienced several coaching changes in recent years. Berhalter was hired in 2018 and led the team to a quarter\u2011final appearance in the 2022 World Cup, but the federation decided to part ways after the tournament. The search for a successor has involved consultations with club executives, former players, and national team stakeholders.\n\nRoberto Martinez is best known for guiding Belgium to the semi\u2011finals of Euro 2016 and the quarter\u2011finals of Euro 2020. He has also managed clubs in Belgium, France, and Spain, earning a reputation for tactical discipline and a focus on developing young talent. His experience at the international level and in European club football has made him a prominent candidate for national team roles.\n\nThe hiring process for a national team coach in the United States typically involves a committee that reviews candidates, conducts interviews, and presents recommendations to the federation\u2019s board. The board then votes on the appointment, after which a formal contract is negotiated and signed. The process can take several weeks, depending on the availability of candidates and the federation\u2019s internal timelines.\n\nKey stakeholders in the potential appointment include the U.S. Soccer Federation, the national team players, fans, sponsors, and Major League Soccer clubs. A new coach would influence player selection, training methods, and the overall tactical philosophy of the squad. Fans and sponsors will be watching closely to see how the new leadership aligns with the federation\u2019s long\u2011term goals.\n\nPlayers may need to adapt to a new system and coaching style, which could affect their roles and responsibilities on the pitch. The federation\u2019s decision will also impact the development pathways for younger players, as the new coach may prioritize different aspects of player growth. Sponsors and partners will be interested in how the new leadership could affect the team\u2019s brand and marketability.\n\nIf Martinez is confirmed, his appointment could bring a more structured, possession\u2011based approach to the U.S. team, reflecting the style he employed with Belgium. This shift could influence how the squad prepares for the 2026 World Cup, especially given the tournament\u2019s expanded format and the United States\u2019 role as host nation.\n\nThe federation\u2019s next steps will likely include an official announcement, the signing of a contract, and the scheduling of the first training camp under the new coach. Fans and analysts will also be looking for details on how Martinez plans to integrate his tactical philosophy with the existing squad, as well as any changes to the coaching staff and support personnel.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDk4NFNQUGV0dWNHQzFoanduWnNJQXUxZDB6by1YY2NjSUpFV0E2NmlYRjY5N1Y4bU9wUGt0SnJuX0JucEw0d3R6NWRmdWRyU3JERDZwaHNJV19uRGpld0lJbHhueEVPM1M2X2pfTFJFcGg3Vll2d2NUMnp3T0dyTEd5MXZHbFE?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDk4NFNQUGV0dWNHQzFoanduWnNJQXUxZDB6by1YY2NjSUpFV0E2NmlYRjY5N1Y4bU9wUGt0SnJuX0JucEw0d3R6NWRmdWRyU3JERDZwaHNJV19uRGpld0lJbHhueEVPM1M2X2pfTFJFcGg3Vll2d2NUMnp3T0dyTEd5MXZHbFE?oc=5",
+      "guid": "CBMihwFBVV95cUxQdDk4NFNQUGV0dWNHQzFoanduWnNJQXUxZDB6by1YY2NjSUpFV0E2NmlYRjY5N1Y4bU9wUGt0SnJuX0JucEw0d3R6NWRmdWRyU3JERDZwaHNJV19uRGpld0lJbHhueEVPM1M2X2pfTFJFcGg3Vll2d2NUMnp3T0dyTEd5MXZHbFE"
+    },
+    "googlenews_240612bb": {
+      "id": "googlenews_240612bb",
+      "title": "She noticed a red spot on her thigh. Then came agonizing pain. It took months to learn why. - CBS News",
+      "category": "Health",
+      "source": "googlenews",
+      "time": "2026-12-19T21:07:43",
+      "read": "3 min read",
+      "mode": "long",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/CBS_News_2020_%28Stacked_II%29.svg/1280px-CBS_News_2020_%28Stacked_II%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "content": "Krista Sasek, a resident of Limapagi, Ohio, was diagnosed with a rare autoimmune disorder after months of unexplained pain and a mysterious rash that began as a red spot on her thigh. The diagnosis, made by a team of specialists, was adult\u2011onset Still\u2019s disease, a condition that can mimic many other illnesses and is often identified only after extensive testing. [1]\n\nThe case illustrates the difficulty patients face when symptoms overlap with more common conditions. Sasek\u2019s experience\u2014persistent pain, a rash that evolved over time, and a prolonged search for answers\u2014highlights how adult\u2011onset Still\u2019s disease can remain hidden for months, delaying effective treatment. [1]\n\nSasek first noticed a small, red spot on her thigh, which she described as a \u201ctiny bruise\u201d that did not fade. Within weeks the spot spread into a larger rash, and she began to feel intense, throbbing pain that interfered with her daily activities. She consulted her primary care physician, who initially attributed the symptoms to a skin infection or musculoskeletal strain. [1]\n\nAfter several visits and a series of blood tests, imaging studies, and a referral to a rheumatologist, doctors identified laboratory markers\u2014elevated inflammatory markers and a distinctive pattern of cytokine activity\u2014that are characteristic of Still\u2019s disease. The diagnosis was confirmed after a comprehensive review of her medical history and symptom timeline. [1]\n\nThe specialists who ultimately diagnosed Sasek were located at a regional medical center that specializes in complex autoimmune conditions. They explained that adult\u2011onset Still\u2019s disease is extremely rare, with an estimated incidence of fewer than 0.5 cases per 100,000 adults, and that its presentation can be highly variable. [1]\n\nStill\u2019s disease is an inflammatory disorder that can affect both children and adults. In children it is known as systemic juvenile idiopathic arthritis, while in adults it is referred to as adult\u2011onset Still\u2019s disease. The disease is characterized by fever, a salmon\u2011colored rash, and joint pain, among other systemic symptoms. [No citation]\n\nBecause its signs overlap with infections, malignancies, and other autoimmune diseases, clinicians often rely on a combination of clinical presentation, laboratory findings, and exclusion of other conditions to arrive at a diagnosis. The process can take months, as in Sasek\u2019s case, when initial tests do not point to a clear cause. [No citation]\n\nTreatment for adult\u2011onset Still\u2019s disease typically involves corticosteroids to reduce inflammation, followed by disease\u2011modifying antirheumatic drugs (DMARDs) such as methotrexate or biologic agents that target specific inflammatory pathways. The goal is to control symptoms, prevent joint damage, and improve quality of life. [No citation]\n\nSasek\u2019s journey involved multiple stakeholders: her primary care provider, a rheumatologist, laboratory technicians, and the support of her family. The delay in diagnosis not only prolonged her physical suffering but also caused emotional distress and disrupted her work schedule. [1]\n\nHer experience underscores the importance of heightened awareness among primary care physicians regarding rare autoimmune diseases. Early recognition of atypical rash patterns and persistent pain can prompt timely referrals and reduce the time to diagnosis. [1]\n\nThe implications of Sasek\u2019s case extend beyond her personal health. It may encourage healthcare systems to develop protocols for rapid assessment of unexplained rashes and systemic symptoms, potentially improving outcomes for other patients with similar presentations. [1]\n\nSasek has begun a treatment regimen that includes corticosteroids and a DMARD, and she will undergo regular follow\u2011up visits to monitor her response and adjust medication dosages as needed. The next steps involve ongoing assessment of her inflammatory markers and functional status to ensure the disease remains controlled. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5",
+      "guid": "CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ"
+    },
+    "googlenews_d0504b1b": {
+      "id": "googlenews_d0504b1b",
+      "title": "Nearly a quarter of this year\u2019s reported measles deaths were announced this week - The Washington Post",
+      "category": "Health",
+      "source": "googlenews",
+      "time": "2026-12-19T21:08:48",
+      "read": "1 min read",
+      "mode": "long",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2812%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27452%27%20cy%3D%27231%27%20r%3D%27140%27%20fill%3D%27hsl%2852%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Nearly a quarter of the measles deaths reported in the United States this year were announced this week, as the outbreak that has already surpassed 9,000 cases continues to claim lives, including two in Indiana. [1]\n\nThe spike underscores the ongoing public health challenge posed by measles, a vaccine\u2011preventable disease that has seen a resurgence in the U.S. after years of low incidence.\n\nThe Centers for Disease Control and Prevention (CDC) reported that U.S. measles cases have exceeded 9,000 for the year, a level not seen since the 1990s. [1]\n\nIndiana health officials confirmed two additional measles\u2011related deaths, bringing the state's total to four this year. [1]\n\nThe deaths announced this week represent nearly a quarter of all measles deaths reported in the U.S. to date this year. [1]\n\nThe CDC has been tracking the outbreak and has issued guidance urging vaccination, especially for children and unvaccinated adults.\n\nMeasles is a highly contagious viral disease that can cause severe complications, including pneumonia, encephalitis, and death, particularly in infants and those with weakened immune systems.\n\nThe resurgence of measles in the United States is largely attributed to gaps in vaccination coverage, with certain communities reporting lower rates of the MMR vaccine.\n\nStakeholders include public health officials, parents, and communities with low vaccination rates, who face increased risk of outbreaks.\n\nThe two deaths in Indiana highlight the potential severity of measles even in a country with high overall vaccination rates.\n\nThe outbreak has prompted state and federal agencies to intensify outreach and vaccination campaigns, particularly in high\u2011risk areas.\n\nThe CDC will continue to monitor case counts and mortality, and may adjust recommendations as the situation evolves.\n\nPublic health officials are urging anyone who has not received the MMR vaccine to get vaccinated promptly to protect themselves and vulnerable populations.\n\nThe next steps include ongoing surveillance, targeted vaccination efforts, and public education campaigns to curb the spread of measles.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw?oc=5",
+      "guid": "CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw"
     }
   },
   "featured": {
-    "hero": "bbc_e26022c3",
+    "hero": "japantimes_2b3b17cd",
     "stack": [
-      "bbc_0300097e",
-      "googlenews_63aed338",
-      "npr_f7443d27"
+      "ap_110f6c2d",
+      "googlenews_240612bb",
+      "googlenews_d0504b1b"
     ],
     "latest": [
+      "googlenews_d0504b1b",
+      "googlenews_240612bb",
+      "ap_110f6c2d",
+      "bbc_e26022c3",
       "npr_f7443d27",
-      "googlenews_63aed338",
-      "bbc_0300097e",
-      "bbc_e1ec1c01",
-      "ap_58a7d18a",
-      "googlenews_c8275199"
+      "googlenews_63aed338"
     ],
     "world": [
+      "japantimes_2b3b17cd",
       "straitstimes_3469473d",
       "bbc_e1ec1c01",
-      "irishtimes_ac090808",
-      "france24_275dff1f"
+      "irishtimes_ac090808"
     ]
   },
   "categoryIndex": {
     "News": [
+      "ap_58a7d18a",
       "snopes_42a91ebe",
       "npr_a7c32187",
       "fullfact_4ec14dc2",
@@ -16033,10 +16034,10 @@
       "npr_d2e8680e",
       "pbs_1db8c6c6",
       "fullfact_0731aae8",
-      "snopes_eb494429",
-      "cjr_0e1bbe29"
+      "snopes_eb494429"
     ],
     "World": [
+      "bbc_e1ec1c01",
       "straitstimes_3469473d",
       "irishtimes_ac090808",
       "france24_275dff1f",
@@ -16045,8 +16046,7 @@
       "dw_7c8af5ff",
       "afp_cecd6f28",
       "smh_099719b7",
-      "reuters_c9e80540",
-      "bangkokpost_1d6dc52d"
+      "reuters_c9e80540"
     ],
     "Politics": [
       "bbc_de34aa05",
@@ -16073,6 +16073,7 @@
       "googlenews_168cea97"
     ],
     "Health": [
+      "bbc_0300097e",
       "googlenews_f8316ab4",
       "googlenews_1224a489",
       "bbc_5e0f568b",
@@ -16081,8 +16082,7 @@
       "googlenews_74d2662c",
       "googlenews_1e8c6996",
       "googlenews_a7e7aa0c",
-      "bbc_aca23359",
-      "googlenews_d242de8a"
+      "bbc_aca23359"
     ],
     "Science": [
       "npr_27703716",
@@ -16097,6 +16097,7 @@
       "npr_c6e38cb9"
     ],
     "Business": [
+      "googlenews_c8275199",
       "googlenews_dad627a6",
       "marketwatch_4af18c13",
       "marketwatch_87da845c",
@@ -16105,11 +16106,10 @@
       "googlenews_12f532bf",
       "googlenews_095eaa07",
       "googlenews_addec799",
-      "googlenews_06098712",
-      "googlenews_b85f2741"
+      "googlenews_06098712"
     ]
   },
-  "breaking": "Ukraine says it hit oil refinery in southern Russia, while three injured in drone attacks - The Stra",
+  "breaking": "Whitecaps capture first MLS Cup title amid uncertainty about team\u2019s future",
   "events": [
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
     "Sir Ranulph Fiennes's stepson says countless are desperate to see him after cour",
-    "Eight people die as floods hit Tanzania's main city",
-    "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing"
+    "Whitecaps capture first MLS Cup title amid uncertainty about team\u2019s future",
+    "Roberto Martinez could be confirmed soon as US men's national team coach, AP sou",
+    "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria"
   ]
 }
