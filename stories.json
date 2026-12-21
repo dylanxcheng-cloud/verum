@@ -1,105 +1,5 @@
 {
   "stories": {
-    "conversation_9bd3d345": {
-      "id": "conversation_9bd3d345",
-      "title": "An AI model\u2019s false tip to Philadelphia police reveals how digital agents can do as they\u2019re told and still cause trouble",
-      "category": "Science",
-      "source": "conversation",
-      "time": "2026-10-21T16:58:57",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://images.theconversation.com/files/766819/original/file-20261016-50-jx2dj3.jpg?ixlib=rb-4.1.1&amp;rect=0%2C260%2C2506%2C1253&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop",
-      "content": "An AI model gave a false tip to Philadelphia police, showing that digital agents can do as they're told and still cause trouble. [1]\n\nThe incident highlights the growing use of AI in policing and the risk that errors, even rare ones, could become more common and have higher stakes, according to an AI\u2011governance expert. [1]\n\nThe Philadelphia Police Department had integrated an AI system to generate tips about potential criminal activity. The system produced a false tip. [1]\n\nDigital agents are AI systems that can generate text, images, or other content based on prompts. They can be used in many domains, including law enforcement.\n\nAI governance refers to the frameworks and policies that guide the design, deployment, and oversight of AI systems.\n\nThe expert on AI governance explains that these rare mistakes may soon be common. [1]\n\nThe expert also notes that the stakes are higher when AI is used in policing. [1]\n\nStakeholders include the Philadelphia police, the public, AI developers, and policymakers.\n\nThe incident raises questions about accountability and oversight of AI in law enforcement.\n\nImplications: If AI systems can produce false tips, there is risk of wrongful investigations, erosion of public trust, and potential legal liability.\n\nWhat to watch next: The police department may review its AI policies, regulators may consider new guidelines, and researchers may study the incident to improve safeguards.\n\nThe incident underscores the need for rigorous testing, validation, and human oversight when deploying AI in critical contexts.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Conversation",
-          "url": "https://theconversation.com/an-ai-models-false-tip-to-philadelphia-police-reveals-how-digital-agents-can-do-as-theyre-told-and-still-cause-trouble-294228"
-        }
-      ],
-      "original_url": "https://theconversation.com/an-ai-models-false-tip-to-philadelphia-police-reveals-how-digital-agents-can-do-as-theyre-told-and-still-cause-trouble-294228",
-      "guid": "tag:theconversation.com,2011:article/294228"
-    },
-    "abcau_1680dde2": {
-      "id": "abcau_1680dde2",
-      "title": "E-scooter hospitalisations more than tripled since 2019 - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-      "category": "World",
-      "source": "abcau",
-      "time": "2026-10-21T16:59:01",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Xiaomi_M365_blanche.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "Hospitalisations linked to e\u2011scooter use have more than tripled since 2019, according to a report by ABC News & Headlines. [1]\n\nThe rise in injuries is a growing concern for public health officials, emergency departments, and city planners, as it signals a potential strain on medical resources and raises questions about the safety of a popular mode of urban transport.\n\nABC\u2019s coverage notes the increase but does not provide specific figures or a breakdown of the trend over time. The report simply states that the number of hospital admissions related to e\u2011scooter incidents has risen sharply since 2019, indicating a significant uptick in serious injuries.\n\nElectric scooters, often shared through app\u2011based services, have become a common sight in many Australian cities. They offer a convenient, low\u2011cost option for short trips and are marketed as a green alternative to cars. Their rapid proliferation has coincided with a surge in recreational use, especially among young adults.\n\nThe uptick in hospitalisations affects a range of stakeholders. Patients face longer recovery times and higher medical costs, while hospitals may experience increased demand for trauma and emergency care. Insurance companies could see higher claim payouts, and city authorities may need to consider new regulations or infrastructure changes to improve rider safety.\n\nThe trend suggests that current safety measures\u2014such as helmet use, speed limits, and rider education\u2014may be insufficient. It also points to the need for clearer guidelines and possibly stricter enforcement to reduce the risk of serious injury.\n\nCity councils and transport regulators will likely review existing policies in light of the data. Upcoming discussions may focus on whether to impose mandatory helmet laws, adjust speed restrictions, or redesign streets to accommodate e\u2011scooter traffic. The next steps remain to be seen, but the reported rise in hospitalisations underscores the urgency of addressing the issue.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "ABC News (Australia)",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0JCRklIZE9odHYzbWpTN21XdWNLNkh1VTNRb1E2bkE0dVFNUVBXNE5rMXo5NUNjT0d3U2hIcHBNd0NzeGNuTGJXd0Fwc2hwQUdVYXBpanZCZlBEUHExdFd0dENMQWJBNkJwYjJ2dUFGSzNMOGg5TTJmVG9YcF9IVHEyQk9icllMdDhwQUI4ZUNBR1dJWEZXLXFYTzdHR1l4a3BhZFR0YkVSUzRv?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0JCRklIZE9odHYzbWpTN21XdWNLNkh1VTNRb1E2bkE0dVFNUVBXNE5rMXo5NUNjT0d3U2hIcHBNd0NzeGNuTGJXd0Fwc2hwQUdVYXBpanZCZlBEUHExdFd0dENMQWJBNkJwYjJ2dUFGSzNMOGg5TTJmVG9YcF9IVHEyQk9icllMdDhwQUI4ZUNBR1dJWEZXLXFYTzdHR1l4a3BhZFR0YkVSUzRv?oc=5",
-      "guid": "CBMirAFBVV95cUxNb0JCRklIZE9odHYzbWpTN21XdWNLNkh1VTNRb1E2bkE0dVFNUVBXNE5rMXo5NUNjT0d3U2hIcHBNd0NzeGNuTGJXd0Fwc2hwQUdVYXBpanZCZlBEUHExdFd0dENMQWJBNkJwYjJ2dUFGSzNMOGg5TTJmVG9YcF9IVHEyQk9icllMdDhwQUI4ZUNBR1dJWEZXLXFYTzdHR1l4a3BhZFR0YkVSUzRv"
-    },
-    "aljazeera_3bb4492c": {
-      "id": "aljazeera_3bb4492c",
-      "title": "Real Madrid vs RB Leipzig LIVE: Champions League",
-      "category": "World",
-      "source": "aljazeera",
-      "time": "2026-10-21T16:59:22",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-10-18T203737Z_316238885_UP1EMAI1LAO4S_RTRMADP_3_SOCCER-SPAIN-RMA-SEV-1792600708.jpg?resize=1660%2C1080",
-      "content": "A live text commentary stream is covering the Champions League encounter between Real\u202fMadrid and RB\u202fLeipzig, with team news and highlights featuring Kylian\u202fMbapp\u00e9 and Jude\u202fBellingham.1\n\nThe coverage offers fans real\u2011time updates as the two clubs face off in Europe\u2019s premier club competition.\n\nThe stream includes the latest squad selections for both sides, noting any recent injuries or tactical changes.1 The focus on Mbapp\u00e9 and Bellingham reflects their roles as key players for their respective teams, with the former a prolific striker for Paris Saint\u2011Germain and the latter a dynamic midfielder for Real\u202fMadrid.1\n\nThe Champions League, organized by UEFA, pits the continent\u2019s top clubs against one another in a knockout format after a group stage. Real\u202fMadrid, based in Madrid, Spain, has a long history of success in the competition, while RB\u202fLeipzig, from Leipzig, Germany, has risen to prominence in recent years.\n\nFans of both clubs, as well as followers of European football, rely on live commentary streams to stay informed about match events, tactical shifts, and player performances. The inclusion of team news and player highlights in the stream helps viewers understand the context behind on\u2011field decisions.\n\nThe ongoing coverage will continue to provide updates as the match progresses, offering additional team information and match commentary in real time. The stream\u2019s focus on Mbapp\u00e9 and Bellingham underscores their importance to the respective squads and highlights the broader narrative of the Champions League season.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/10/21/real-madrid-vs-rb-leipzig-live-champions-league?traffic_source=rss"
-        }
-      ],
-      "original_url": "https://www.aljazeera.com/sports/liveblog/2026/10/21/real-madrid-vs-rb-leipzig-live-champions-league?traffic_source=rss",
-      "guid": "https://www.aljazeera.com/?t=1792595038"
-    },
-    "cna_cc4c2eae": {
-      "id": "cna_cc4c2eae",
-      "title": "Booking.com targeted in EU investigation into phishing scams, fraudulent listings - CNA",
-      "category": "World",
-      "source": "cna",
-      "time": "2026-10-21T16:59:25",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28326%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27166%27%20cy%3D%27245%27%20r%3D%27140%27%20fill%3D%27hsl%286%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
-      "content": "Booking.com is now the focus of an investigation by European Union regulators into alleged phishing scams and fraudulent listings on its platform.\u202f[1]\n\nThe probe matters because Booking.com is one of the world\u2019s largest online travel agencies, handling millions of reservations each month. A finding of wrongdoing could erode consumer trust, trigger regulatory penalties, and prompt a broader review of how online travel marketplaces verify listings and protect user data.\n\nAccording to the available reporting, the EU has opened a formal inquiry into Booking.com\u2019s handling of phishing attacks and fake accommodation listings. The investigation is part of a wider effort by EU authorities to curb online fraud across digital marketplaces, though the specific allegations and evidence have not yet been disclosed.\n\nBooking.com, a subsidiary of Booking Holdings, operates a global platform that connects travelers with hotels, apartments, and other lodging options. Phishing scams typically involve deceptive communications that trick users into revealing personal or financial information, while fraudulent listings are fake or misrepresented properties that mislead customers. The EU has been tightening oversight of such platforms to protect consumers and ensure fair competition.\n\nTravelers, hotel partners, and regulators are the primary stakeholders. If the investigation finds that Booking.com failed to prevent phishing or allowed fraudulent listings, the company could face significant fines, mandatory corrective measures, and reputational damage. Hotel partners may also be affected if their legitimate listings are confused with fraudulent ones, potentially leading to booking cancellations and revenue loss.\n\nShould the EU conclude that Booking.com violated consumer protection or anti\u2011fraud regulations, the company could be required to overhaul its verification processes, enhance security protocols, and possibly pay substantial penalties. Such a case could set a precedent for other online travel platforms, encouraging industry\u2011wide reforms in listing verification and user protection.\n\nBooking.com is expected to issue a response to the investigation, and EU regulators may set a deadline for the company to provide documentation and evidence. The outcome of the inquiry will be closely watched by travelers, industry analysts, and regulatory bodies, as it could influence future policy on digital marketplace oversight.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "CNA (Singapore)",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMk1mZkk1Uko3NC13M2Q2b1BlSm1VS0NZbzM3TVE2eTVsVkl5YWszS3lSaWVEME9fVzVTQloydjREY2xIdk1qdnM1T2ZaMzNBYkRaM19SYU80c3h2dmZYS3pRWl9hUkkwUmlYQlg1TGRYdnNBX3JXSG4wdk9UdTNQam01eXhSbmVPQmxNUDgyeWpVRklHYlZkZEtzWUpQY2tOZGNmcUtYQTJPUzlIQ0x4bTYxVENFVEwxQ0piRnZCbnI?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMk1mZkk1Uko3NC13M2Q2b1BlSm1VS0NZbzM3TVE2eTVsVkl5YWszS3lSaWVEME9fVzVTQloydjREY2xIdk1qdnM1T2ZaMzNBYkRaM19SYU80c3h2dmZYS3pRWl9hUkkwUmlYQlg1TGRYdnNBX3JXSG4wdk9UdTNQam01eXhSbmVPQmxNUDgyeWpVRklHYlZkZEtzWUpQY2tOZGNmcUtYQTJPUzlIQ0x4bTYxVENFVEwxQ0piRnZCbnI?oc=5",
-      "guid": "CBMiwAFBVV95cUxNMk1mZkk1Uko3NC13M2Q2b1BlSm1VS0NZbzM3TVE2eTVsVkl5YWszS3lSaWVEME9fVzVTQloydjREY2xIdk1qdnM1T2ZaMzNBYkRaM19SYU80c3h2dmZYS3pRWl9hUkkwUmlYQlg1TGRYdnNBX3JXSG4wdk9UdTNQam01eXhSbmVPQmxNUDgyeWpVRklHYlZkZEtzWUpQY2tOZGNmcUtYQTJPUzlIQ0x4bTYxVENFVEwxQ0piRnZCbnI"
-    },
-    "conversation_91ed44f5": {
-      "id": "conversation_91ed44f5",
-      "title": "Offering cash for votes is quite common \u2013 but here\u2019s why it doesn\u2019t work",
-      "category": "Science",
-      "source": "conversation",
-      "time": "2026-10-21T16:59:57",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://images.theconversation.com/files/767027/original/file-20261019-50-xu5oi9.jpg?ixlib=rb-4.1.1&amp;rect=0%2C689%2C6427%2C3213&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop",
-      "content": "In many elections, campaigns offer cash or other material benefits to voters, yet research shows such incentives rarely change voting behavior. [1]\n\nThe finding matters because it challenges the assumption that money can sway voters, affecting campaign strategies, campaign\u2011finance regulation, and public trust. [1]\n\nThe source reports that offering cash for votes is a common tactic used by political actors, yet it does not override voters\u2019 preferences and partisanship. [1]\n\nPolitical campaigns have long employed incentives to mobilize supporters, ranging from food vouchers to transportation subsidies. These practices are part of a broader effort to increase turnout and secure votes.\n\nVoters typically base decisions on party identification, ideology, and candidate evaluation, which are deeply entrenched. These factors tend to outweigh short\u2011term material gains when individuals choose whom to support at the ballot box.\n\nCampaigns, donors, and regulators are directly involved in the use of material incentives, while voters are the ultimate recipients of such offers. The dynamics among these stakeholders shape the design and implementation of incentive programs.\n\nBecause money fails to override preferences, campaigns may allocate resources to other tactics such as targeted messaging, grassroots organizing, or policy outreach. This shift reflects an adaptation to the limited influence of direct financial inducements.\n\nThe ineffectiveness of cash incentives suggests that policies aimed at reducing vote\u2011buying may have limited impact on voter behavior. If material offers do not alter choices, regulatory focus might better serve other aspects of electoral integrity.\n\nFuture research may test the limits of material incentives across different demographic groups and election types, shedding further light on the conditions under which financial offers might or might not influence voting decisions.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Conversation",
-          "url": "https://theconversation.com/offering-cash-for-votes-is-quite-common-but-heres-why-it-doesnt-work-293259"
-        }
-      ],
-      "original_url": "https://theconversation.com/offering-cash-for-votes-is-quite-common-but-heres-why-it-doesnt-work-293259",
-      "guid": "tag:theconversation.com,2011:article/293259"
-    },
     "reuters_223728c1": {
       "id": "reuters_223728c1",
       "title": "Turkey, Qatar, Pakistan, Indonesia sign defence cooperation accord, Ankara says - Reuters",
@@ -15999,32 +15899,133 @@
       ],
       "original_url": "https://fullfact.org/crime/video-shows-police-arrest-violent-disorder-not-social-media-post/",
       "guid": "https://fullfact.org/crime/video-shows-police-arrest-violent-disorder-not-social-media-post/"
+    },
+    "abcau_f72007d0": {
+      "id": "abcau_f72007d0",
+      "title": "AI to scan CCTV footage for weapons and violence at Perth beach - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+      "category": "World",
+      "source": "abcau",
+      "time": "2026-12-21T14:45:49",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Perth_CBD_skyline_from_State_War_Memorial_Lookout%2C_2023%2C_04_b.jpg/3840px-Perth_CBD_skyline_from_State_War_Memorial_Lookout%2C_2023%2C_04_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "content": "Perth authorities are set to deploy artificial intelligence to scan CCTV footage for weapons and violent activity at a beach. [1]\n\nThe move reflects a growing trend of using machine learning to enhance public safety, but it also raises questions about privacy and effectiveness.\n\nAccording to ABC News, the system will automatically analyze live and recorded footage from cameras overlooking a Perth beach, flagging potential weapons or violent activity for police review. [1]\n\nCCTV cameras have long been installed at public spaces to deter crime and assist investigations.\n\nMachine learning models can be trained to recognize shapes and patterns that correspond to firearms or aggressive behavior, allowing for rapid alerts.\n\nBeachgoers may benefit from increased security, while law enforcement could receive timely intelligence. Privacy advocates, however, may express concerns about continuous monitoring and data retention.\n\nIf successful, the system could reduce response times to incidents, but its accuracy and potential for false positives remain uncertain.\n\nThe ABC article does not specify a deployment date or the agency responsible for overseeing the project, leaving open questions about implementation and oversight. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "ABC News (Australia)",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQTRlMlZPMEZ2QzNNTWxRWEZWeWFVVVdkd1IyQVhwYnROTDNqSFlsUEVDdWxtVlp0VTdaWUdEQV9NZGJ3X0V1YTQyOXkxNElleEtYMG00Wm9QQUVnWDh5ZE9ZZlk2ejh2LWZTMzZCZVU4T1UwTGNLWWRaOVI3Wk9obGc5aDBGcHRScW5jRy1rQ1JzLUdKdmFtcDlBRGNjdE5XWGhQNzFrY3QwQ1k?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQTRlMlZPMEZ2QzNNTWxRWEZWeWFVVVdkd1IyQVhwYnROTDNqSFlsUEVDdWxtVlp0VTdaWUdEQV9NZGJ3X0V1YTQyOXkxNElleEtYMG00Wm9QQUVnWDh5ZE9ZZlk2ejh2LWZTMzZCZVU4T1UwTGNLWWRaOVI3Wk9obGc5aDBGcHRScW5jRy1rQ1JzLUdKdmFtcDlBRGNjdE5XWGhQNzFrY3QwQ1k?oc=5",
+      "guid": "CBMiqwFBVV95cUxNQTRlMlZPMEZ2QzNNTWxRWEZWeWFVVVdkd1IyQVhwYnROTDNqSFlsUEVDdWxtVlp0VTdaWUdEQV9NZGJ3X0V1YTQyOXkxNElleEtYMG00Wm9QQUVnWDh5ZE9ZZlk2ejh2LWZTMzZCZVU4T1UwTGNLWWRaOVI3Wk9obGc5aDBGcHRScW5jRy1rQ1JzLUdKdmFtcDlBRGNjdE5XWGhQNzFrY3QwQ1k"
+    },
+    "googlenews_c9a07e6d": {
+      "id": "googlenews_c9a07e6d",
+      "title": "WHO Probes Unexplained Spread of Deadly MERS Virus in China - Bloomberg.com",
+      "category": "Health",
+      "source": "googlenews",
+      "time": "2026-12-21T14:46:33",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28321%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27601%27%20cy%3D%27330%27%20r%3D%27140%27%20fill%3D%27hsl%281%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "The World Health Organization has launched an investigation into an unexplained outbreak of Middle East Respiratory Syndrome (MERS) in China, the country\u2019s first reported cases in more than a decade, and the death of one patient.\n\nMERS is a severe respiratory illness caused by a coronavirus that has a high case\u2011fatality rate, and it can spread from animals to humans and, in some instances, from person to person. The absence of any reported cases in China since 2015 and the sudden appearance of new infections raise concerns about a potential new source of the virus.\n\nChinese authorities confirmed that three individuals tested positive for MERS\u2011CoV, marking the first confirmed cases in the country since 2015, and one of those patients died.\n\nIn a statement, the WHO said that the source of the infections remains unknown and that it is conducting a detailed investigation to identify how the virus entered the population.\n\nHealth officials described the outbreak as a fatal camel virus outbreak, underscoring the zoonotic nature of MERS and the role of dromedary camels as a reservoir.\n\nMERS was first identified in 2012 in Saudi Arabia and is caused by a coronavirus that primarily circulates in dromedary camels. Human infections have occurred worldwide, mainly in the Middle East, and the disease can lead to severe pneumonia and organ failure. The World Health Organization monitors outbreaks of MERS and coordinates international response efforts.\n\nChina had no MERS cases since 2015, when the last confirmed infection occurred.\n\nThe virus typically spreads through close contact with infected animals, especially camels, and can be transmitted between humans through respiratory droplets or contact with bodily fluids. Human\u2011to\u2011human transmission is usually limited to close contacts, but outbreaks in healthcare settings have occurred.\n\nStakeholders in this situation include Chinese health authorities, the World Health Organization, patients and their families, camel farms and the livestock industry, and the general public who may be concerned about potential exposure.\n\nThe sudden emergence of MERS in China raises the risk of further spread, especially if the source is linked to a widespread animal reservoir or if human\u2011to\u2011human transmission occurs. Enhanced surveillance, rapid case identification, and isolation measures are critical to preventing additional infections.\n\nAn unknown source suggests that the virus may have entered China through an unrecognized route, possibly involving imported animals or contaminated products. This uncertainty highlights the need for research into potential new reservoirs, improved diagnostic tools, and the continued development of effective vaccines and therapeutics.\n\nThe next steps involve the WHO\u2019s ongoing investigation, Chinese authorities\u2019 efforts to trace contacts and identify the source, and the monitoring of any additional cases. Public health agencies may issue travel advisories or recommend precautionary measures for individuals at risk of exposure.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQblg5eDNHLXpTRFNSejVYOVdOMl8yTXl6anJmY0RRaGd4MktNY0M4QWZFXzhPYkQ1N1VaODgwSGh0UjhULTVTU1U1Uk9EMWwyVTBpVmNrNnVvZ0pKeGFEaUxKTDdkRHJJLS03b0MtX1JXVUNENmp1aGtDWDlHN0dYUXpiei1hczdMUWtUa0J2SXNTUUFlMFpfTlVVU0pVMVMzWDhlRXBRYXlPVUp3RXBSYTZjRUV3cTlxY1JiV2gwZnR4TGM?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQblg5eDNHLXpTRFNSejVYOVdOMl8yTXl6anJmY0RRaGd4MktNY0M4QWZFXzhPYkQ1N1VaODgwSGh0UjhULTVTU1U1Uk9EMWwyVTBpVmNrNnVvZ0pKeGFEaUxKTDdkRHJJLS03b0MtX1JXVUNENmp1aGtDWDlHN0dYUXpiei1hczdMUWtUa0J2SXNTUUFlMFpfTlVVU0pVMVMzWDhlRXBRYXlPVUp3RXBSYTZjRUV3cTlxY1JiV2gwZnR4TGM?oc=5",
+      "guid": "CBMiwwFBVV95cUxQblg5eDNHLXpTRFNSejVYOVdOMl8yTXl6anJmY0RRaGd4MktNY0M4QWZFXzhPYkQ1N1VaODgwSGh0UjhULTVTU1U1Uk9EMWwyVTBpVmNrNnVvZ0pKeGFEaUxKTDdkRHJJLS03b0MtX1JXVUNENmp1aGtDWDlHN0dYUXpiei1hczdMUWtUa0J2SXNTUUFlMFpfTlVVU0pVMVMzWDhlRXBRYXlPVUp3RXBSYTZjRUV3cTlxY1JiV2gwZnR4TGM"
+    },
+    "bbc_dd3da344": {
+      "id": "bbc_dd3da344",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "category": "Science",
+      "source": "bbc",
+      "time": "2026-12-21T14:46:34",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
+      "content": "A flash flood in the coastal town of San\u202fVicente, Ecuador, has claimed 19 lives, including five children, after torrential rains caused rivers to overflow. The disaster has drawn attention to the growing vulnerability of Ecuador\u2019s low\u2011lying communities during El\u202fNi\u00f1o events.1\n\nThe loss of 19 residents, five of them children, underscores the human cost of extreme weather linked to climate oscillations. The incident highlights the need for improved flood preparedness and emergency response in Ecuador\u2019s vulnerable coastal regions.1\n\nAccording to reports, San\u202fVicente was struck by a sudden, severe flood when heavy rains, associated with the El\u202fNi\u00f1o phenomenon, caused local rivers to surge beyond their banks. The deluge resulted in 19 fatalities, five of whom were children.1\n\nEl\u202fNi\u00f1o is a climate pattern that occurs when sea surface temperatures in the central and eastern tropical Pacific Ocean rise above normal. This warming can alter atmospheric circulation, leading to increased rainfall in some regions, including parts of South America.\n\nIn Ecuador, El\u202fNi\u00f1o often brings unusually heavy precipitation to the coast and highlands, which can overwhelm drainage systems and river channels. The resulting flooding can damage homes, infrastructure, and livelihoods.\n\nSan\u202fVicente lies along Ecuador\u2019s Pacific coast, a zone that frequently experiences rapid runoff from steep terrain. The town\u2019s proximity to river mouths makes it especially susceptible to flash floods when rainfall intensity exceeds the capacity of local waterways.\n\nResidents of San\u202fVicente, along with local authorities and emergency services, are the primary stakeholders affected by the flood. The sudden nature of the disaster has strained local resources and highlighted gaps in disaster readiness.\n\nThe available reporting does not specify the extent of property damage or the number of people displaced. However, the loss of 19 lives indicates a significant impact on the community\u2019s social fabric.\n\nThe incident raises concerns about the increasing frequency of extreme weather events in Ecuador, a trend that many scientists attribute to climate change. The country\u2019s coastal towns may face heightened flood risk as El\u202fNi\u00f1o events become more intense.\n\nEcuador\u2019s government and international partners are likely to review current flood mitigation strategies in light of this tragedy. Monitoring of El\u202fNi\u00f1o conditions and investment in resilient infrastructure will be key to reducing future casualties.\n\nIn the coming days, authorities will focus on search and rescue operations, medical care for the injured, and assessment of damage. The international community may also mobilize aid, while scientists will continue to track El\u202fNi\u00f1o\u2019s progression to forecast further risks.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o#0"
+    },
+    "france24_fdcc5443": {
+      "id": "france24_fdcc5443",
+      "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+      "category": "World",
+      "source": "france24",
+      "time": "2026-12-21T14:47:15",
+      "read": "1 min read",
+      "mode": "long",
+      "image": "https://s.france24.com/media/display/0f6f7f4a-fd26-11f1-9217-dda51d11c6f2/w:1024/p:16x9/2026-12-21T085831Z-173020012-RC27CPAQ86FG-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg",
+      "content": "French Foreign Minister Jean\u2011No\u00ebl\u202fBarrot became the first foreign minister to step into Gaza since the war began, delivering a bundle of humanitarian aid and warning that the enclave\u2019s access must never be closed again.\u202f[1]\n\nBarrot\u2019s brief visit signals a potential shift in how the international community engages with Gaza, underscoring the need for continued humanitarian relief, press freedom, and diplomatic presence amid the ongoing conflict.\u202f[1]\n\nOn Monday, Barrot entered Gaza, a territory that has been under siege since the war erupted in late\u202f2023, and handed over a package of humanitarian assistance.\u202f[1]\n\nHe stated that the \u201cdoor to Gaza has opened a crack \u2013 and it must never close again, not to humanitarian aid, not to journalists and not to diplomats.\u201d\u202f[1]\n\nBarrot\u2019s trip marks the first time a foreign minister has entered Gaza since the war began.\u202f[1]\n\nThe war has devastated Gaza\u2019s infrastructure, leaving thousands injured and many displaced.\n\nThe blockade has restricted the flow of goods and aid, and journalists have faced barriers to reporting.\n\nDiplomatic missions have been limited, with few foreign officials visiting the enclave.\n\nFrance has historically played a role in Middle East diplomacy, often engaging with both Israeli and Palestinian authorities.\n\nThe Palestinian population, humanitarian organizations, journalists, and diplomatic corps are directly affected by access restrictions.\n\nBarrot\u2019s statement could influence other nations to maintain or increase their presence in Gaza.\n\nIf access remains open, humanitarian relief could improve, and journalists could report more freely, potentially shaping international perception.\n\nHowever, the war\u2019s intensity and security concerns may still limit the feasibility of sustained access.\n\nThe next few weeks will reveal whether other foreign ministers follow Barrot\u2019s example and whether the international community can secure longer\u2011term corridors for aid, press, and diplomacy.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war"
+        }
+      ],
+      "original_url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
+      "guid": "c2f333aa-fd43-11f1-9fbc-b5534ff9a625"
+    },
+    "afp_18fae6a3": {
+      "id": "afp_18fae6a3",
+      "title": "Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast - Al-Monitor",
+      "category": "World",
+      "source": "afp",
+      "time": "2026-12-21T14:47:18",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "content": "Lebanese authorities arrested a former army chief and several senior officers in connection with the 2020 Beirut port blast. [1]\n\nThe arrests signal a shift in Lebanon\u2019s long\u2011stalled pursuit of accountability for the explosion that killed more than 200 people and left thousands injured. The case has drawn international attention and domestic pressure for justice. [1]\n\nThe arrests were announced on a recent date by Lebanese security officials in Beirut. The former army chief and several senior officers were taken into custody as part of an investigation into the 2020 Beirut port blast. [1]\n\nThe Beirut port explosion occurred on August\u202f4,\u202f2020, when a large quantity of ammonium nitrate stored in a warehouse detonated, causing widespread destruction. The blast killed over 200 people, injured more than 7,000, and damaged a significant portion of the city.\n\nIn the aftermath, Lebanese officials and international observers called for investigations into the handling of the hazardous cargo and the security protocols at the port. Several inquiries were launched, but progress has been slow due to political divisions and allegations of corruption.\n\nThe victims\u2019 families, who have long demanded accountability, are watching the arrests closely. The Lebanese Armed Forces, which had been praised for its role in maintaining security, now faces scrutiny over its leadership\u2019s alleged failures.\n\nThe arrests could lead to a broader inquiry into the chain of responsibility that allowed the dangerous cargo to remain in the port for years. If the former army chief and officers are found guilty, it may set a precedent for holding military officials accountable for civilian safety.\n\nThe move may also influence Lebanon\u2019s political landscape, where the army has traditionally been a neutral institution. By holding senior military figures accountable, the government may aim to restore public trust and demonstrate a commitment to rule of law. Critics warn that the arrests could be politically motivated or insufficient to address systemic issues.\n\nLebanese prosecutors are expected to file formal charges within the next few weeks, and a trial may be scheduled for later this year. The international community will likely monitor the proceedings to assess whether Lebanon is fulfilling its obligations under the 2020 agreement to investigate the blast.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AFP",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc2tEdWljYXhiakh3QU0ydEU0Y2psYi1jb3BkOUxzaVNBWUp0SHk4UlZpU0ltOXNFZzMzQ1NZREJCV0tYb0RLWldZU1liaGJKbWNOd0hvVG8wcnBTdDUyc19xYTFnMko5LUxHRXltMnNXMXA2aFlXNzEtRE5LcTVXWXp1Z2gteS0ySVEyTXh5T1lnclc4WVZ1LWxzbDFhUURIVldsV0VBVFZQbWtycTdRQWxmN0ZLc2hEN0E?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc2tEdWljYXhiakh3QU0ydEU0Y2psYi1jb3BkOUxzaVNBWUp0SHk4UlZpU0ltOXNFZzMzQ1NZREJCV0tYb0RLWldZU1liaGJKbWNOd0hvVG8wcnBTdDUyc19xYTFnMko5LUxHRXltMnNXMXA2aFlXNzEtRE5LcTVXWXp1Z2gteS0ySVEyTXh5T1lnclc4WVZ1LWxzbDFhUURIVldsV0VBVFZQbWtycTdRQWxmN0ZLc2hEN0E?oc=5",
+      "guid": "CBMiugFBVV95cUxQc2tEdWljYXhiakh3QU0ydEU0Y2psYi1jb3BkOUxzaVNBWUp0SHk4UlZpU0ltOXNFZzMzQ1NZREJCV0tYb0RLWldZU1liaGJKbWNOd0hvVG8wcnBTdDUyc19xYTFnMko5LUxHRXltMnNXMXA2aFlXNzEtRE5LcTVXWXp1Z2gteS0ySVEyTXh5T1lnclc4WVZ1LWxzbDFhUURIVldsV0VBVFZQbWtycTdRQWxmN0ZLc2hEN0E"
     }
   },
   "featured": {
-    "hero": "cna_7447d763",
+    "hero": "abcau_f72007d0",
     "stack": [
-      "ap_46e7c48d",
-      "pbs_cb1e41f8",
-      "france24_e9f02b20"
+      "googlenews_c9a07e6d",
+      "bbc_dd3da344",
+      "france24_fdcc5443"
     ],
     "latest": [
-      "france24_e9f02b20",
-      "pbs_cb1e41f8",
-      "ap_46e7c48d",
-      "dw_3e29c022",
-      "bbc_4ee0c82b",
-      "conversation_33303da5"
-    ],
-    "world": [
+      "france24_fdcc5443",
+      "bbc_dd3da344",
+      "googlenews_c9a07e6d",
       "cna_7447d763",
       "france24_e9f02b20",
-      "bangkokpost_c4aa7518",
-      "dw_3e29c022"
+      "pbs_cb1e41f8"
+    ],
+    "world": [
+      "abcau_f72007d0",
+      "france24_fdcc5443",
+      "afp_18fae6a3",
+      "cna_7447d763"
     ]
   },
   "categoryIndex": {
     "News": [
+      "ap_46e7c48d",
       "fullfact_195067f1",
       "pbs_2be2b2fe",
       "ap_862ba6b9",
@@ -16033,10 +16034,11 @@
       "npr_f7443d27",
       "ap_58a7d18a",
       "snopes_42a91ebe",
-      "npr_a7c32187",
-      "fullfact_4ec14dc2"
+      "npr_a7c32187"
     ],
     "World": [
+      "afp_18fae6a3",
+      "dw_3e29c022",
       "bangkokpost_c4aa7518",
       "abcau_2ff87707",
       "irishtimes_0ca2e672",
@@ -16044,9 +16046,7 @@
       "japantimes_9cd53202",
       "dw_9231cf12",
       "csmonitor_f03de127",
-      "cna_2b7932fd",
-      "cna_0faf42b8",
-      "france24_095a919d"
+      "cna_2b7932fd"
     ],
     "Politics": [
       "bbc_d24ab120",
@@ -16085,6 +16085,8 @@
       "googlenews_1e8c6996"
     ],
     "Science": [
+      "bbc_4ee0c82b",
+      "conversation_33303da5",
       "nature_a0990b0a",
       "conversation_99f43b2f",
       "berkeleyuniv_9d8d72a8",
@@ -16092,9 +16094,7 @@
       "npr_27703716",
       "nasa_8ed1a30b",
       "nature_66d18a1e",
-      "nasa_71669f22",
-      "bbc_43217d37",
-      "bbc_6f69bc7e"
+      "nasa_71669f22"
     ],
     "Business": [
       "googlenews_63aed338",
@@ -16109,7 +16109,7 @@
       "googlenews_addec799"
     ]
   },
-  "breaking": "MRT Passengers Can't Catch a Break: Singapore Auntie Scolds Girls, Malaysia Uncle Touches Young Man ",
+  "breaking": "AI to scan CCTV footage for weapons and violence at Perth beach - ABC News & Headlines \u2013 Australian ",
   "events": [
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
+    "WHO Probes Unexplained Spread of Deadly MERS Virus in China - Bloomberg.com",
     "Microsoft CEO Satya Nadella takes aim at AI labs\u2019 pricing for cyber defense - AP",
     "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-    "MRT Passengers Can't Catch a Break: Singapore Auntie Scolds Girls, Malaysia Uncl",
-    "Ukraine targets key bridge linking Crimea and Russia with 200 drones - ABC News "
+    "AI to scan CCTV footage for weapons and violence at Perth beach - ABC News & Hea"
   ]
 }
