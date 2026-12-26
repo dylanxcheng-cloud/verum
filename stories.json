@@ -1,105 +1,5 @@
 {
   "stories": {
-    "france24_d08a63de": {
-      "id": "france24_d08a63de",
-      "title": "France: Watching the Post-Riot Protests",
-      "category": "World",
-      "source": "france24",
-      "time": "2026-10-25T04:12:17",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://s.france24.com/media/display/6cf47c4c-cfd6-11f1-8f44-bba4eee3dc72/w:1024/p:16x9/MANIF-000-D4BK2PW.jpg",
-      "content": "Protests that began as demonstrations last weekend in France quickly escalated into riots, prompting the imposition of curfews and, according to reports, an alleged racist mass shooting on the outskirts of Paris yesterday, heightening anxiety and prompting extensive planning ahead of today\u2019s scheduled protests.\u202f[1]\n\nThe rapid shift from peaceful protest to violent unrest raises concerns about public safety, the effectiveness of law\u2011enforcement responses, and the broader political climate in France. The situation underscores the delicate balance between protecting citizens\u2019 right to assemble and preventing disorder that can spill over into violence.\u202f[1]\n\nLast weekend\u2019s demonstrations, which had started as calls for social and economic reforms, devolved into clashes between protestors and police. The authorities responded by instituting curfews in several affected areas to curb further unrest. Yesterday, an incident on the outskirts of Paris was reported in which a mass shooting allegedly targeted individuals based on race, adding a new layer of violence to an already volatile environment. The combination of curfews, the shooting, and the anticipation of today\u2019s protests has led to heightened vigilance among local residents and authorities alike.\u202f[1]\n\nFrance has a long history of street protests, from the 1968 student uprisings to more recent movements against pension reforms. Curfews are a tool used by French law\u2011enforcement agencies to limit nighttime gatherings and reduce the risk of escalation. Mass shootings, while rare in France compared to some other countries, are treated with utmost seriousness, especially when allegations of racism are involved, prompting investigations by national security and judicial bodies.\u202f[1]\n\nThe primary stakeholders in this unfolding scenario include the protestors, who are demanding policy changes; the police and other security forces tasked with maintaining order; local residents who may be caught in the crossfire; and political leaders who must navigate public pressure while ensuring safety. Each group\u2019s actions and reactions influence the trajectory of the protests and the potential for further violence.\u202f[1]\n\nIf the current tensions persist, the French government may consider extending curfews, increasing police presence, or engaging in dialogue with protest leaders to de\u2011escalate the situation. The alleged racist nature of the shooting could also prompt investigations into hate crimes, potentially leading to stricter anti\u2011discrimination measures. The outcome will likely shape public perception of the state\u2019s capacity to manage civil unrest.\u202f[1]\n\nObservers should watch for official statements from the Ministry of the Interior regarding any changes to curfew regulations, the progress of investigations into the alleged shooting, and any scheduled meetings between protest representatives and government officials. The next few days will determine whether the situation stabilizes or escalates further.\u202f[1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "France 24",
-          "url": "https://www.france24.com/en/tv-shows/spotlight/20261024-france-watching-the-post-riot-protests"
-        }
-      ],
-      "original_url": "https://www.france24.com/en/tv-shows/spotlight/20261024-france-watching-the-post-riot-protests",
-      "guid": "929e07dc-cfc8-11f1-ac98-0917a6a15dad"
-    },
-    "csmonitor_4f7b21b8": {
-      "id": "csmonitor_4f7b21b8",
-      "title": "Police and protesters clash in Paris as demonstrations break out across Europe",
-      "category": "World",
-      "source": "csmonitor",
-      "time": "2026-10-25T11:05:35",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://images.csmonitor.com/csm/2026/10/1221167_1_PROTEST_standard.jpg?alias=standard_900x600",
-      "content": "Police and protesters clashed in Paris as demonstrations spread across Europe on Saturday, drawing attention to a wave of civic unrest that reached cities from Milan to Madrid.\u202f[1]\n\nThe protests, which encompassed a broad range of issues from education to housing, underscore growing dissatisfaction among citizens in several European nations.\u202f[1]\n\nIn Paris, police confronted demonstrators, leading to clashes that were reported by local media.\u202f[1] Similar demonstrations erupted in other European cities, including Milan and Madrid, where crowds gathered to voice their concerns.\u202f[1] The events unfolded on Saturday, marking a day of widespread civil engagement across the continent.\u202f[1]\n\nProtests have long served as a means for citizens to express grievances and demand change.\u202f[ ]\n\nThe primary stakeholders in these demonstrations include the protesting citizens, local law\u2011enforcement agencies, and municipal authorities who must balance public order with the right to protest.\u202f[ ]\n\nThe simultaneous nature of the protests suggests a coordinated or at least a shared sense of urgency among disparate groups, indicating that the underlying issues resonate across national borders.\u202f[ ]\n\nObservers anticipate that authorities may respond by reviewing policy proposals related to education and housing, or by adjusting policing strategies to manage future demonstrations.\u202f[ ]\n\nThe next steps will likely involve official statements from government officials, potential policy proposals, and monitoring of police tactics in the wake of the clashes.\u202f[ ]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Christian Science Monitor",
-          "url": "https://www.csmonitor.com/World/Europe/2026/1024/Police-and-protesters-clash-in-Paris-as-demonstrations-break-out-across-Europe?icid=rss"
-        }
-      ],
-      "original_url": "https://www.csmonitor.com/World/Europe/2026/1024/Police-and-protesters-clash-in-Paris-as-demonstrations-break-out-across-Europe?icid=rss",
-      "guid": "527663084725feb68d42e866a808a2bf"
-    },
-    "bbc_9a34e22b": {
-      "id": "bbc_9a34e22b",
-      "title": "Students like new tenancy freedoms - but landlords warn of higher rents",
-      "category": "Politics",
-      "source": "bbc",
-      "time": "2026-10-25T11:05:44",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d88c/live/95ab8c80-cee0-11f1-a701-fddedf244c16.jpg",
-      "content": "The Renters' Rights Act has introduced new flexibility for tenants, especially students, but landlords warn that the changes could raise rents. [1]\n\nThe new law has been welcomed by students for its freedom to move, but student landlords face challenges as they adjust to the new rules. [1]\n\nThe Act was enacted recently and allows tenants to leave a tenancy with less notice. [1] Students have expressed approval of the new tenancy freedoms. [1] Landlords, particularly those renting to students, warn that the changes could lead to higher rents. [1] The changes have posed challenges for student landlords. [1]\n\nTenancy agreements normally require a fixed term and a notice period for termination.\n\nStudent landlords are individuals who rent out properties to students, often relying on a steady stream of short\u2011term tenants.\n\nThe Renters' Rights Act modifies the notice requirements, giving tenants more freedom to end a tenancy early.\n\nStudents benefit from the ability to move without the constraints of a long notice period.\n\nLandlords face uncertainty about rent levels and the stability of their tenant base.\n\nThe shift in power dynamics may influence future rental market trends, though the long\u2011term effects on rent prices remain unclear.\n\nLandlords and tenants will monitor rent trends, and policymakers may review the Act's impact in the coming months.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqx29lnzr48po?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/cqx29lnzr48po?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/cqx29lnzr48po#0"
-    },
-    "googlenews_7c59f067": {
-      "id": "googlenews_7c59f067",
-      "title": "How one man became the unsung hero of the internet during a cyber-security scramble - BBC",
-      "category": "Business",
-      "source": "googlenews",
-      "time": "2026-10-25T11:05:59",
-      "read": "3 min read",
-      "mode": "long",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28353%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27233%27%20cy%3D%27334%27%20r%3D%27140%27%20fill%3D%27hsl%2833%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
-      "content": "A single developer\u2019s work has been hailed as a quiet but decisive victory in the ongoing battle to secure the web. In a recent cyber\u2011security scramble, the individual\u2019s efforts uncovered a series of critical remote\u2011code\u2011execution (RCE) flaws that could affect the majority of sites built on the PHP programming language, earning him the label of an \u201cunsung hero of the internet\u201d by the BBC. [1]\n\nThe discovery matters because PHP powers roughly 80\u202f% of the world\u2019s websites, and the newly identified vulnerabilities could allow attackers to run arbitrary code on servers that host millions of users. The scale of the threat, combined with the limited resources of the organization that oversees PHP, has raised concerns about the industry\u2019s ability to respond swiftly and effectively. [5]\n\nAccording to reports, the developer used an AI\u2011driven tool called PHP2Shell to scan the vast landscape of PHP\u2011based code. The tool automatically identified patterns that could lead to RCE, flagging hundreds of potential exploits across popular frameworks and content\u2011management systems. The analysis revealed that about 70\u202f% of the internet\u2019s PHP deployments were vulnerable to at least one of the identified flaws. [5]\n\nPHP2Shell\u2019s approach leverages machine\u2011learning models trained on known vulnerability signatures and code\u2011analysis heuristics. By automating the detection process, the tool was able to sift through millions of lines of code in a fraction of the time a human analyst would require. The project\u2019s lead noted that the AI\u2019s ability to generalize from existing data was key to spotting previously unseen attack vectors. [5]\n\nThe organization that governs PHP, the PHP Foundation, has long struggled with funding. A director of the foundation recently remarked that the group operates with only one full\u2011time staff member, a fact that underscores the challenges of maintaining and improving the language\u2019s security posture. [2]\n\nThe director\u2019s comments came amid a broader conversation about the need for sustained investment in open\u2011source security. While the foundation\u2019s volunteer community has historically managed many of PHP\u2019s core functions, the lack of dedicated personnel hampers rapid response to emerging threats. [2]\n\nIn a related editorial, The Washington Post argued that the most effective countermeasure against malicious AI is the deployment of more robust, well\u2011trained AI systems. The piece suggested that defensive AI should be designed to detect and mitigate harmful code patterns before they reach production environments. [3]\n\nThe Atlantic\u2019s \u201cWelcome to the Valley of Pain\u201d piece contextualized the PHP vulnerability crisis within a larger narrative of cybersecurity fatigue. The article highlighted how repeated breaches and the slow pace of patching can erode user trust and create a sense of inevitability about cyber attacks. [4]\n\nPHP, a server\u2011side scripting language introduced in 1995, remains a staple for web developers due to its ease of use and extensive ecosystem. Remote\u2011code\u2011execution vulnerabilities in PHP arise when user input is improperly sanitized, allowing attackers to inject malicious code that the server executes. [10]\n\nAI\u2019s role in security has expanded rapidly in recent years. By automating code analysis, AI can uncover subtle patterns that might escape manual review. However, the effectiveness of such tools depends on the quality of training data and the ability to keep pace with evolving attack techniques. [10]\n\nStakeholders in this scenario include PHP developers, website owners, and the broader internet community that relies on PHP for content delivery. The vulnerabilities identified by PHP2Shell threaten not only individual sites but also the stability of services that depend on PHP for critical functions. [5]\n\nThe impact of the discovery is twofold: first, it forces a rapid patch cycle for affected software; second, it highlights systemic weaknesses in the funding and governance of open\u2011source projects that underpin the web. [2][5]\n\nThe implications of this event point to a need for increased investment in open\u2011source security infrastructure. Without dedicated staff and resources, organizations like the PHP Foundation may struggle to keep pace with the sophisticated tools attackers now employ. [2]\n\nAnother implication is the growing arms race between malicious and defensive AI. As attackers develop more advanced code\u2011generation techniques, defenders must match or exceed that capability with equally sophisticated detection systems. The Washington Post\u2019s commentary underscores this dynamic. [3]\n\nLooking ahead, the PHP Foundation is expected to release a patch schedule for the most critical vulnerabilities identified by PHP2Shell. Meanwhile, funding proposals aimed at expanding the foundation\u2019s staff and resources are likely to be debated in upcoming industry forums. The outcome of these discussions will shape the trajectory of PHP\u2019s security posture for years to come. [2][5]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LdS1LRWVpT2JkYXRKYUhhRF9OZGdzTEJSWUllclhPek1Wd2ZqUU5GeTR4b29TckJkVndpQzIyLU9IT1BfOVVFRnI0VXlEeVVGV0FaZFcyMUdBVEU?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LdS1LRWVpT2JkYXRKYUhhRF9OZGdzTEJSWUllclhPek1Wd2ZqUU5GeTR4b29TckJkVndpQzIyLU9IT1BfOVVFRnI0VXlEeVVGV0FaZFcyMUdBVEU?oc=5",
-      "guid": "CBMiW0FVX3lxTE1LdS1LRWVpT2JkYXRKYUhhRF9OZGdzTEJSWUllclhPek1Wd2ZqUU5GeTR4b29TckJkVndpQzIyLU9IT1BfOVVFRnI0VXlEeVVGV0FaZFcyMUdBVEU"
-    },
-    "cjr_dd011bed": {
-      "id": "cjr_dd011bed",
-      "title": "A Truth-Teller at Newsmax",
-      "category": "News",
-      "source": "cjr",
-      "time": "2026-10-25T11:06:06",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://www.cjr.org/wp-content/uploads/2026/10/image1.jpg",
-      "content": "Shelby\u202fWilder, a reporter for the U.S. news outlet Newsmax, has taken to the streets of Kyiv to explain how Washington\u2019s policy choices are affecting civilians caught in the Ukraine war, while also calling attention to the biases and absurdities that often color international coverage.\u202f[1]\n\nHer reporting arrives at a moment when the war has drawn sustained global scrutiny and the United States has emerged as a key supporter of Kyiv. Understanding how decisions made in Washington translate into the lived reality of people on the front lines is essential for readers who seek to grasp the human cost of the conflict.\u202f[1]\n\nWilder says her role is to \u201creport on what\u2019s unfolding here and explain what decisions made in Washington actually mean for the people living through this war,\u201d a statement she made from her base in Kyiv. She also notes that her coverage will highlight the biases and absurdities that can distort public perception of the war.\u202f[1]\n\nNewsmax, known for its conservative commentary, has long been a prominent voice in U.S. media. Its coverage of international events, including the Ukraine conflict, has been scrutinized for potential bias, prompting reporters like Wilder to emphasize the need for clarity and context.\u202f[1]\n\nThe war in Ukraine has been a focal point for U.S. foreign policy, with Washington\u2019s decisions\u2014ranging from military aid to sanctions\u2014shaping the conflict\u2019s trajectory. These choices have direct implications for civilians, whose experiences on the ground are often underreported or misrepresented.\u202f[1]\n\nKey stakeholders in Wilder\u2019s reporting include Ukrainian civilians, U.S. policymakers, the Newsmax audience, and the broader international community. Each group has a vested interest in how the war is portrayed and understood.\u202f[1]\n\nBy foregrounding biases and absurdities, Wilder\u2019s work may influence how readers interpret U.S. policy and its impact on the war. Accurate, on\u2011the\u2011ground reporting can counter misinformation and provide a more nuanced view of the conflict\u2019s human toll.\u202f[1]\n\nThe implications of such coverage are significant. Media narratives shape public opinion, which in turn can affect policy decisions. A clearer understanding of Washington\u2019s role may inform future debates about aid, sanctions, and diplomatic engagement.\u202f[1]\n\nLooking ahead, readers can expect Wilder to continue her coverage from Kyiv, offering insights into forthcoming U.S. policy announcements and the evolving dynamics of the war. The next few months will likely bring new developments that will test the resilience of civilians and the effectiveness of international support.\u202f[1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Columbia Journalism Review",
-          "url": "https://www.cjr.org/laurels-and-darts/a-truth-teller-at-newsmax-shelby-wilder-ukraine-war-russia-putin-zelensky-trump-musk-el-sayed-michigan-caro-crawford.php"
-        }
-      ],
-      "original_url": "https://www.cjr.org/laurels-and-darts/a-truth-teller-at-newsmax-shelby-wilder-ukraine-war-russia-putin-zelensky-trump-musk-el-sayed-michigan-caro-crawford.php",
-      "guid": "https://www.cjr.org/?p=123788"
-    },
     "bbc_2b027f38": {
       "id": "bbc_2b027f38",
       "title": "GP says she was forced out of job after raising concerns about gender treatment",
@@ -15999,32 +15899,133 @@
       ],
       "original_url": "https://www.japantimes.co.jp/news/2026/12/26/japan/japan-developers-protect-rare-species/",
       "guid": "https://www.japantimes.co.jp/article/650780/"
+    },
+    "nasa_8acd8a4b": {
+      "id": "nasa_8acd8a4b",
+      "title": "APOD: 2026 December 26 \u2013 Starry Night by Jean-Fran\u00e7ois Millet",
+      "category": "Science",
+      "source": "nasa",
+      "time": "2026-12-26T12:46:20",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1024&h=822&fit=clip",
+      "content": "APOD released its December\u202f26,\u202f2026 entry titled \u201cStarry Night by Jean\u2011Fran\u00e7ois Millet\u201d\u202f[1].\n\nThe entry is part of APOD\u2019s daily series that showcases images of the cosmos with explanations written by professional astronomers. The title references the 19th\u2011century French painter, but the source does not provide the image or the accompanying explanation. The placement of the entry in the archive signals its relevance to the broader public interest in astronomy and art\u202f[1].\n\nOn December\u202f26,\u202f2026 the APOD archive posted the entry \u201cStarry Night by Jean\u2011Fran\u00e7ois Millet.\u201d It appears in the APOD calendar and can be accessed through the APOD website\u2019s archive, search, and RSS feed. The brief description accompanying the image, written by a professional astronomer, is not detailed in the source\u202f[1].\n\nAPOD, launched in 1995, has become a popular resource for amateur and professional astronomers alike. Each day the site features a different image or photograph of the universe, accompanied by a concise explanation that contextualizes the observation. The program is managed by the Astronomy Picture of the Day team at NASA\u2019s Goddard Space Flight Center\u202f[1].\n\nThe primary audience for APOD includes students, educators, and astronomy enthusiasts who rely on the site for accurate, accessible information about celestial phenomena. The inclusion of a title referencing a well\u2011known painter may attract a broader audience interested in the intersection of art and science. The lack of detail in the source limits the ability to assess the scientific content of this particular entry\u202f[1].\n\nWithout the image or explanatory text, it is unclear whether the entry presents a new astronomical observation, a historical image, or a creative reinterpretation. The title could signal an effort to engage viewers by connecting familiar cultural references to astronomical imagery. However, any conclusions about the scientific value of the entry remain speculative\u202f[1].\n\nInterested readers can view the full APOD entry by visiting the APOD website and navigating to the December\u202f26,\u202f2026 archive. The site provides the image, the astronomer\u2019s explanation, and links to related resources. Future APOD entries will continue to be released daily, offering new opportunities to explore the cosmos\u202f[1].",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+        }
+      ],
+      "original_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "guid": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+    },
+    "afp_c3916096": {
+      "id": "afp_c3916096",
+      "title": "Drone strikes kill 3 in Sudan as army reports RSF incursion from Ethiopia | Daily Sabah - Daily Sabah",
+      "category": "World",
+      "source": "afp",
+      "time": "2026-12-26T12:46:42",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28307%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27667%27%20cy%3D%27108%27%20r%3D%27140%27%20fill%3D%27hsl%28347%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Drone strikes in Sudan killed three people, according to the Sudanese army, which also reported that the Rapid Support Forces (RSF) had entered the country from Ethiopia.\u202f[1]\n\nThe incident highlights the volatility of Sudan\u2019s ongoing conflict between the army and the RSF and raises questions about cross\u2011border involvement by neighboring Ethiopia.\u202f[1]\n\nThe army announced that unmanned aircraft had struck an unspecified location in Sudan, resulting in three fatalities. It also said that the RSF had crossed the border from Ethiopia into Sudanese territory.\u202f[1]\n\nThe report did not identify the victims, the precise location of the strikes, or the operators of the drones. It also did not explain the intended target of the attack. The army\u2019s statement was reported by Daily\u202fSabah.\u202f[1]\n\nThe RSF is a paramilitary organization that has been fighting the Sudanese Armed Forces since the outbreak of civil war in 2023. The conflict has involved frequent clashes, air and ground attacks, and allegations of external support.\n\nThe use of drones in the Sudanese conflict has increased in recent months, with both sides reportedly deploying unmanned aircraft for surveillance and strikes.\n\nEthiopia shares a long border with Sudan and has been accused by some observers of providing logistical support to the RSF, though the Ethiopian government has denied direct involvement.\n\nThe Sudanese army seeks to maintain control over its territory, while the RSF aims to expand its influence. Civilians caught between the two sides suffer the most, with casualties and displacement.\n\nThe incident may affect diplomatic relations between Sudan and Ethiopia, as well as the broader regional security environment in the Horn of Africa.\n\nIf the incursion is confirmed, it could signal a new phase of the conflict, with cross\u2011border operations becoming more common. The use of drones also raises concerns about escalation and civilian harm.\n\nThe Sudanese government and the RSF are expected to issue further statements, while international observers may call for restraint. Investigations into the drone strikes and the alleged incursion are likely to follow.\n\nThe situation remains fluid, and further details are awaited from official sources and independent observers.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AFP",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWMtUFZKSmlrY1k0N3gxUzZMZlBCRnNUQVh6eVcwbXVOZVlNeWVDREJHam5RQWliN0wybk95ZUUxNE45S3R6aGxWcjVyQkkyVG1yTjJLWHp0WXhTOTU5djhWOHQ3ZGdMd1d4TEVCOEZKQnMzMERqTThVbnJKTEdxcW85cUt3UlRGeWpCVk4ySU1FcHVXS3lLbDl6ZkxvTXA2T2Y2S1dMS3VmNTFHUXZEOWdpd9IBuAFBVV95cUxOd1M2MUVTX29XZlNsZFFSX1JCR0FhQXJfT0FBaHhkZWMwRllYSTZQb2hVclpaQS1ORnV1ZkdidXJjdkFyRGhPTWM4ZG5TM3lWekFLcFJLZ0tOeXZ1RThBaVVUMF82a1BDbDBMWEljcE1LT3ZpMFJDQ2daRTlpYzZUZHFCbFk3aVRyb0RUNjhtSW9aVHNpYU5kX092ZFQybzYwRUw5TTFjd3NSV2xlbzVqN01iVG5qeXlM?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWMtUFZKSmlrY1k0N3gxUzZMZlBCRnNUQVh6eVcwbXVOZVlNeWVDREJHam5RQWliN0wybk95ZUUxNE45S3R6aGxWcjVyQkkyVG1yTjJLWHp0WXhTOTU5djhWOHQ3ZGdMd1d4TEVCOEZKQnMzMERqTThVbnJKTEdxcW85cUt3UlRGeWpCVk4ySU1FcHVXS3lLbDl6ZkxvTXA2T2Y2S1dMS3VmNTFHUXZEOWdpd9IBuAFBVV95cUxOd1M2MUVTX29XZlNsZFFSX1JCR0FhQXJfT0FBaHhkZWMwRllYSTZQb2hVclpaQS1ORnV1ZkdidXJjdkFyRGhPTWM4ZG5TM3lWekFLcFJLZ0tOeXZ1RThBaVVUMF82a1BDbDBMWEljcE1LT3ZpMFJDQ2daRTlpYzZUZHFCbFk3aVRyb0RUNjhtSW9aVHNpYU5kX092ZFQybzYwRUw5TTFjd3NSV2xlbzVqN01iVG5qeXlM?oc=5",
+      "guid": "CBMiswFBVV95cUxNZWMtUFZKSmlrY1k0N3gxUzZMZlBCRnNUQVh6eVcwbXVOZVlNeWVDREJHam5RQWliN0wybk95ZUUxNE45S3R6aGxWcjVyQkkyVG1yTjJLWHp0WXhTOTU5djhWOHQ3ZGdMd1d4TEVCOEZKQnMzMERqTThVbnJKTEdxcW85cUt3UlRGeWpCVk4ySU1FcHVXS3lLbDl6ZkxvTXA2T2Y2S1dMS3VmNTFHUXZEOWdpd9IBuAFBVV95cUxOd1M2MUVTX29XZlNsZFFSX1JCR0FhQXJfT0FBaHhkZWMwRllYSTZQb2hVclpaQS1ORnV1ZkdidXJjdkFyRGhPTWM4ZG5TM3lWekFLcFJLZ0tOeXZ1RThBaVVUMF82a1BDbDBMWEljcE1LT3ZpMFJDQ2daRTlpYzZUZHFCbFk3aVRyb0RUNjhtSW9aVHNpYU5kX092ZFQybzYwRUw5TTFjd3NSV2xlbzVqN01iVG5qeXlM"
+    },
+    "googlenews_a7b329b5": {
+      "id": "googlenews_a7b329b5",
+      "title": "Josh Allen\u2019s late 46-yard TD stuns the Broncos, snapping Denver\u2019s 18-game one-score streak - AP News",
+      "category": "Sports",
+      "source": "googlenews",
+      "time": "2026-12-26T12:47:59",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Josh_Allen_SEPT2021_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "content": "Josh Allen\u2019s late 46\u2011yard touchdown stunned the Broncos, ending Denver\u2019s 18\u2011game one\u2011score streak.\u202f[1]\u202fJosh Allen\u2019s late 46\u2011yard touchdown\u202f[1]\u202fstunned the Broncos\u202f[1]\u202fending Denver\u2019s 18\u2011game one\u2011score streak\u202f[1].\n\nThe finish not only gave the Bills a decisive win but also broke a long\u2011standing pattern that had defined Denver\u2019s recent games, affecting both teams\u2019 playoff prospects.\n\nIn the final minutes of the game, Allen connected with a receiver on a 46\u2011yard pass that put the Bills ahead. The play was described as a late touchdown that stunned the Broncos.\u202f[1]\u202fThe Bills\u2019 defense held the Broncos to a single score, ending the streak.\n\nAn \u201cone\u2011score streak\u201d refers to a team being involved in games decided by a single score for a consecutive number of games. Denver had maintained this streak for 18 games, the longest in the league.\n\nA 46\u2011yard touchdown is a long pass that can shift momentum in a close game.\n\nThe Broncos had been in many close games, and the streak had highlighted their difficulty in winning close contests.\n\nStakeholders: The Bills\u2019 coaching staff and players benefit from the win and the momentum, while the Broncos\u2019 coaching staff face scrutiny over their ability to finish games.\n\nFans of both teams are affected: Bills fans celebrate a decisive win, while Broncos fans are left disappointed by the loss.\n\nThe win could boost the Bills\u2019 standing in the AFC East and improve their playoff positioning. The loss may prompt the Broncos to reassess their game management.\n\nThe Bills will face their next opponent in the upcoming week, while the Broncos will look to rebound in their next game.\n\nThe 18\u2011game one\u2011score streak was the longest of its kind in the NFL, making its end a notable moment in the league\u2019s recent",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnFDX0xwZ0Q4VXVDdF93VXdLSzUxbnpuNENPdFVUY0QxSkNPU0x5d3Awa0VqcmR2OUQ5YUNVWVltdGhTOGdDWlp0bzZVUXRJZGxxM0luZVJkR0l6YmtSNUU2aHZ3M0dPYlhJd2t4YkdMak5JZ0MwakNITS1MSVh1MnV1VWJEb3ZJRjhIM1NOR0VhUllJa2VPVWF3?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnFDX0xwZ0Q4VXVDdF93VXdLSzUxbnpuNENPdFVUY0QxSkNPU0x5d3Awa0VqcmR2OUQ5YUNVWVltdGhTOGdDWlp0bzZVUXRJZGxxM0luZVJkR0l6YmtSNUU2aHZ3M0dPYlhJd2t4YkdMak5JZ0MwakNITS1MSVh1MnV1VWJEb3ZJRjhIM1NOR0VhUllJa2VPVWF3?oc=5",
+      "guid": "CBMimgFBVV95cUxOdnFDX0xwZ0Q4VXVDdF93VXdLSzUxbnpuNENPdFVUY0QxSkNPU0x5d3Awa0VqcmR2OUQ5YUNVWVltdGhTOGdDWlp0bzZVUXRJZGxxM0luZVJkR0l6YmtSNUU2aHZ3M0dPYlhJd2t4YkdMak5JZ0MwakNITS1MSVh1MnV1VWJEb3ZJRjhIM1NOR0VhUllJa2VPVWF3"
+    },
+    "irishtimes_a9313cbf": {
+      "id": "irishtimes_a9313cbf",
+      "title": "Garda\u00ed appealing for witnesses following road crash in Roscommon",
+      "category": "World",
+      "source": "irishtimes",
+      "time": "2026-12-26T12:48:31",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://www.irishtimes.com/resizer/v2/G3OTT3R76BDW3BKPRVFJSM7GVY.JPG?auth=5b0ef3c10d432184e4447a530775f3e2f4bc93326ce101c126fc2852d4ed41ca&smart=true&width=630&height=350",
+      "content": "A serious road crash on the R377 in Ballinphuill, Castlerea, left a woman injured and taken to hospital. [1] A boy was also injured and taken to hospital. [1] Garda\u00ed are appealing for witnesses. [1]\n\nThe incident, which occurred Friday evening, underscores the ongoing risk of road accidents in rural Ireland and the importance of public cooperation in investigations.\n\nThe crash took place on the R377, a regional road that runs through Ballinphuill in County Roscommon. A woman and a boy were injured and transported to hospital. [1] Garda\u00ed are seeking witnesses. [1]\n\nThe R377 connects the towns of Castlerea and Athlone and is a common route for local traffic. It passes through several small villages and is used by commuters, school buses, and delivery vehicles.\n\nGarda\u00ed, Ireland\u2019s national police service, routinely investigates road crashes and often relies on eyewitness accounts to reconstruct events. Their investigations typically involve collecting evidence at the scene, interviewing witnesses, and analyzing vehicle data.\n\nThe injured parties, their families, and the local community are directly affected by the incident. The investigation will also involve local traffic authorities and emergency services.\n\nHospital treatment for the woman and boy indicates the severity of the crash. The incident may prompt a review of road safety measures on the R377, including signage, speed limits, and road surface conditions.\n\nIf witnesses come forward, Garda\u00ed can clarify the circumstances and potentially identify any contributing factors such as speeding, road conditions, or driver error. This information could inform future safety interventions.\n\nGarda\u00ed will likely release further details as the investigation proceeds, and the local community may be asked to provide additional information. The appeal for witnesses remains open as investigators work to piece together the events of the crash.\n\nIn Ireland, road crash investigations typically involve collecting evidence at the scene, interviewing witnesses, and analyzing vehicle data. Garda\u00ed also consult with forensic experts and traffic engineers to assess contributing factors.\n\nResidents in rural areas often play a key role in reporting incidents, as they may be the first to see a crash. Prompt reporting can significantly aid the investigative process and improve safety outcomes.\n\nThe Garda\u00ed\u2019s appeal underscores the need for prompt reporting and cooperation to ensure a thorough investigation and to help prevent future accidents on the R377.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Irish Times",
+          "url": "https://www.irishtimes.com/ireland/2026/12/26/gardai-appealing-for-witnesses-following-road-crash-in-roscommon/"
+        }
+      ],
+      "original_url": "https://www.irishtimes.com/ireland/2026/12/26/gardai-appealing-for-witnesses-following-road-crash-in-roscommon/",
+      "guid": "https://www.irishtimes.com/ireland/2026/12/26/gardai-appealing-for-witnesses-following-road-crash-in-roscommon/"
+    },
+    "npr_811fac0d": {
+      "id": "npr_811fac0d",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "category": "News",
+      "source": "npr",
+      "time": "2026-12-26T12:48:57",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4348x2446+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F7f%2F1c5aaba744a0a8ed952ddc47cfc7%2Frainwater-jarvises-hafner-whro-cropped.jpg",
+      "content": "The owners of a local car shop in southeastern Virginia have turned their business into a platform for environmental advocacy, championing rainwater harvesting and playing a role in revising state law. [1]\n\nThis shift illustrates how local businesses can influence public policy and promote sustainable practices that benefit communities and ecosystems. [1]\n\nThe family that runs the shop, located in southeastern Virginia, has become known for its advocacy of rainwater harvesting, a method of collecting and storing rainwater for later use. They have reportedly helped influence changes to state legislation related to the practice. [1]\n\nRainwater harvesting captures precipitation from roofs and other surfaces, storing it for irrigation, flushing, or potable use after treatment. The technique reduces runoff, eases pressure on stormwater systems, and can conserve municipal water supplies.\n\nIn many states, regulations restrict or prohibit the use of harvested rainwater, citing concerns about water rights, public health, or infrastructure. Advocacy groups often push for amendments that clarify or relax these restrictions.\n\nThe shop\u2019s owners, local residents, environmental organizations, and state legislators are among those directly involved or affected by the policy shift. The community may benefit from increased water availability and reduced stormwater runoff.\n\nIf the law change allows broader use of harvested rainwater, it could encourage more households and businesses to adopt the practice, potentially lowering water bills and mitigating flooding. However, implementation would require monitoring and enforcement mechanisms.\n\nThe family\u2019s involvement demonstrates how grassroots efforts can translate into legislative outcomes, potentially inspiring similar initiatives elsewhere. The broader adoption of rainwater harvesting could contribute to regional water resilience amid climate variability.\n\nThe next steps include monitoring the enforcement of the new law, assessing its uptake by residents and businesses, and observing whether additional environmental measures are introduced at the state level.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate"
+        }
+      ],
+      "original_url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+      "guid": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate"
     }
   },
   "featured": {
-    "hero": "bangkokpost_e84660e2",
+    "hero": "nasa_8acd8a4b",
     "stack": [
-      "reuters_adef1b22",
-      "bbc_b5fed280",
-      "abcau_2bc59948"
+      "afp_c3916096",
+      "googlenews_a7b329b5",
+      "irishtimes_a9313cbf"
     ],
     "latest": [
+      "irishtimes_a9313cbf",
+      "googlenews_a7b329b5",
+      "afp_c3916096",
+      "bangkokpost_e84660e2",
       "abcau_2bc59948",
-      "bbc_b5fed280",
-      "reuters_adef1b22",
-      "dw_ed65ce08",
-      "bbc_ebbaa5b9",
-      "bbc_16d518e0"
+      "bbc_b5fed280"
     ],
     "world": [
+      "afp_c3916096",
+      "irishtimes_a9313cbf",
       "bangkokpost_e84660e2",
-      "reuters_adef1b22",
-      "abcau_2bc59948",
-      "japantimes_13e77ad3"
+      "reuters_adef1b22"
     ]
   },
   "categoryIndex": {
     "News": [
+      "npr_811fac0d",
       "cjr_920167cb",
       "cjr_1b763727",
       "npr_1cb3699c",
@@ -16033,20 +16034,19 @@
       "snopes_f5121936",
       "ap_7e3ab47b",
       "ap_bb14f461",
-      "ap_4cfb6444",
-      "snopes_ff4a7de5"
+      "ap_4cfb6444"
     ],
     "World": [
+      "reuters_adef1b22",
+      "dw_ed65ce08",
+      "bbc_ebbaa5b9",
       "japantimes_13e77ad3",
       "bbc_48c925ae",
       "aljazeera_052c322f",
       "france24_10543a36",
       "irishtimes_8ce7fc4e",
       "abcau_562d1f93",
-      "bangkokpost_d4f81205",
-      "bangkokpost_04bc1903",
-      "csmonitor_805db2a0",
-      "japantimes_b788ec5a"
+      "bangkokpost_d4f81205"
     ],
     "Politics": [
       "bbc_3cee1ac9",
@@ -16085,6 +16085,7 @@
       "googlenews_d3d6207e"
     ],
     "Science": [
+      "bbc_16d518e0",
       "nasa_4f29cea3",
       "bbc_6b951721",
       "npr_443178e4",
@@ -16093,8 +16094,7 @@
       "nasa_be4240f6",
       "nature_9c218b4c",
       "nasa_9abc3cd7",
-      "conversation_534f0aa1",
-      "bbc_dd3da344"
+      "conversation_534f0aa1"
     ],
     "Business": [
       "googlenews_10ce76fb",
@@ -16109,7 +16109,7 @@
       "googlenews_095eaa07"
     ]
   },
-  "breaking": "Fighting digital dangers",
+  "breaking": "Drone strikes kill 3 in Sudan as army reports RSF incursion from Ethiopia | Daily Sabah - Daily Saba",
   "events": [
     {
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status - The Ne",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "Fighting digital dangers",
+    "APOD: 2026 December 26 \u2013 Starry Night by Jean-Fran\u00e7ois Millet",
+    "Drone strikes kill 3 in Sudan as army reports RSF incursion from Ethiopia | Dail",
     "Nigeria: Christmas Day stampede leaves many dead",
-    "Russian government says new equipment at oil plants will boost fuel supply - Reu",
-    "What it's like to work the Christmas shift - by those on the NHS front line"
+    "Fighting digital dangers"
   ]
 }
