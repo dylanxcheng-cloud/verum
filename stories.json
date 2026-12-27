@@ -1,125 +1,5 @@
 {
   "stories": {
-    "googlenews_e6408a8e": {
-      "id": "googlenews_e6408a8e",
-      "title": "Dengue cases in Florida continued to climb after emergency declared - The Washington Post",
-      "category": "Health",
-      "source": "googlenews",
-      "time": "2026-10-25T15:55:26",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://upload.wikimedia.org/wikipedia/en/5/57/The-Washington-Post-10-June-2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "Florida\u2019s dengue cases surpassed 400, prompting a state emergency[1], and the emergency was declared after the number of confirmed cases climbed[1]. The statewide total passed 400[1], and new Florida counties have reported cases as the outbreak spreads[1].\n\nThe rise in dengue threatens public health, as the disease can cause severe illness and strain healthcare resources. Dengue fever is transmitted by Aedes mosquitoes, which thrive in warm, humid climates and breed in standing water. When infected, these mosquitoes can spread the virus to humans, leading to symptoms ranging from high fever and severe headache to life\u2011threatening hemorrhagic fever.\n\nThe state declared a public health emergency[1] after the number of confirmed cases climbed[1], and the statewide total passed 400[1]. Manatee County confirmed a dengue fever case[1], and Seminole County reported a locally acquired case in Winter Springs[1]. The Tampa Bay region has exceeded 400 cases[1].\n\nCounty\u2011by\u2011county data show that the Tampa Bay region has exceeded 400 cases[1], with new counties reporting cases as the outbreak spreads[1]. The latest reports from local news outlets highlight that the surge is not confined to a single area but is spreading across multiple counties.\n\nDengue fever is a mosquito\u2011borne viral illness that has been documented in Florida for decades. The Aedes aegypti and Aedes albopictus species are the primary vectors, and they are well adapted to the state\u2019s climate. Florida\u2019s warm temperatures and frequent rainfall create ideal breeding conditions for these mosquitoes.\n\nFlorida\u2019s climate, with its long warm season and high humidity, supports year\u2011round mosquito activity. The state\u2019s extensive network of waterways, canals, and storm drains provides ample breeding sites for Aedes mosquitoes, making dengue a persistent public health concern.\n\nPrevious dengue outbreaks in Florida have occurred in 1998, 2005, and 2011, among other years. Each outbreak prompted increased surveillance and vector\u2011control efforts. The most recent surge has drawn attention to the need for sustained public health interventions.\n\nResidents in affected counties are at risk, and health officials are monitoring the situation closely. Mosquito control agencies are increasing larviciding and adulticiding efforts to reduce mosquito populations. Public education campaigns are urging residents to eliminate standing water and use personal protective measures.\n\nBusinesses, especially those in tourism and hospitality, may face disruptions as travelers become wary of mosquito\u2011borne illnesses. Healthcare providers may see an uptick in patients presenting with fever and other dengue symptoms, potentially straining local hospitals.\n\nThe surge could increase healthcare costs and strain hospitals, and economic losses could affect local economies. If the outbreak continues unchecked, the state may need to allocate additional resources to manage the public health response.\n\nThe emergency declaration allows the state to mobilize resources, authorize additional funding, and coordinate vector\u2011control efforts. It also enables the state to issue guidance to residents and businesses on preventive measures.\n\nIf not contained, dengue could spread to neighboring states, raising regional public health concerns. The state\u2019s public health officials are monitoring cross\u2011border travel and mosquito movement patterns to assess the risk of further spread.\n\nAuthorities will issue updated guidance, monitor case trends, and may extend the emergency if cases continue to rise. The next steps will include increased surveillance, targeted vector\u2011control operations, and public outreach to reduce mosquito breeding sites.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHNwLVM1YmE3MGlGeVNZdnFmZTdZYUtFSVVtVUtvTW83dTZXWmhaWldJSDhOekRWOXdiSTNEejRkWmpOWm8wTWlJTHNjREladVhzSFRjYmdHaWhUUjhWTUR6LWlfSjJfTE8tSWtKSGdIOTZPclZSb1dRVTVEbjdIZmk1dXlYMk81R25VZHFRMUFyQUhXVDVjRVNZc05qd3ljeVc1b3BPQ1AwMXphYXM1Tw?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHNwLVM1YmE3MGlGeVNZdnFmZTdZYUtFSVVtVUtvTW83dTZXWmhaWldJSDhOekRWOXdiSTNEejRkWmpOWm8wTWlJTHNjREladVhzSFRjYmdHaWhUUjhWTUR6LWlfSjJfTE8tSWtKSGdIOTZPclZSb1dRVTVEbjdIZmk1dXlYMk81R25VZHFRMUFyQUhXVDVjRVNZc05qd3ljeVc1b3BPQ1AwMXphYXM1Tw?oc=5",
-      "guid": "CBMisAFBVV95cUxQRHNwLVM1YmE3MGlGeVNZdnFmZTdZYUtFSVVtVUtvTW83dTZXWmhaWldJSDhOekRWOXdiSTNEejRkWmpOWm8wTWlJTHNjREladVhzSFRjYmdHaWhUUjhWTUR6LWlfSjJfTE8tSWtKSGdIOTZPclZSb1dRVTVEbjdIZmk1dXlYMk81R25VZHFRMUFyQUhXVDVjRVNZc05qd3ljeVc1b3BPQ1AwMXphYXM1Tw"
-    },
-    "france24_7ad6e035": {
-      "id": "france24_7ad6e035",
-      "title": "Midterms: Obama campaigns for Democrats, slams Trump",
-      "category": "World",
-      "source": "france24",
-      "time": "2026-10-25T15:55:56",
-      "read": "3 min read",
-      "mode": "compact",
-      "image": "https://s.france24.com/media/display/f03eb826-d088-11f1-ae10-4b25c96ec90e/w:1024/p:16x9/OBAMA-EN.jpg",
-      "content": "Barack Obama returned to the campaign trail in Ohio, urging Democrats to mobilize ahead of the 2024 U.S. midterm elections and taking aim at President Donald Trump\u2019s foreign\u2011policy record, specifically the so\u2011called \u201cwar with Iran.\u201d[1] The former president\u2019s appearance in the swing state was part of a broader effort to energize voters and shape the narrative around the upcoming congressional contests.\n\nThe midterms will decide control of both the House of Representatives and the Senate, making Ohio a key battleground. Obama\u2019s endorsement and criticism of Trump could influence undecided voters, potentially tipping the balance in districts that have historically leaned Republican but have trended Democratic in recent cycles. The former president\u2019s involvement signals the Democratic Party\u2019s recognition that every vote matters in a closely contested election.\n\nDuring his Ohio stop, Obama spoke at a series of events across the state, calling on Democrats to increase voter registration and turnout. He highlighted the importance of the midterms for shaping national policy and emphasized that the stakes are higher than ever. In his remarks, he singled out Trump\u2019s approach to the Middle East, labeling the administration\u2019s actions as a \u201cwar with Iran\u201d and arguing that such a strategy has harmed U.S. interests.[1] Obama contrasted this with his own record on foreign policy, suggesting that a different approach is needed to protect American citizens and allies.\n\nOhio\u2019s political history underscores the significance of Obama\u2019s visit. The state has alternated between Democratic and Republican control in recent elections, and its 16 electoral votes can be decisive in a tight race. The Democratic Party has invested heavily in Ohio, recognizing that turnout in the state can determine the balance of power in Congress. By campaigning there, Obama is reinforcing the message that the midterms are a referendum on the current administration\u2019s policies.\n\nObama\u2019s return to the campaign trail is notable because he has largely stayed out of public political life since leaving office in 2017. His decision to speak out in Ohio reflects a broader trend of former presidents engaging in partisan politics, especially during critical election cycles. While he has not held office since 2017, his name carries significant weight among Democratic voters and can help galvanize support for candidates who share his policy priorities.\n\nThe reference to a \u201cwar with Iran\u201d reflects a broader critique of Trump\u2019s foreign\u2011policy decisions, including the withdrawal from the Iran nuclear deal and the subsequent escalation of tensions in the region. Obama\u2019s use of the term signals a stark contrast between his own approach to diplomacy and the current administration\u2019s strategy. By framing the issue as a war, he underscores the potential human and economic costs of continued conflict.\n\nOhio voters, Democratic candidates, Republican incumbents, and Trump supporters are all stakeholders in this political moment. For Democrats, the goal is to secure enough seats to maintain or regain control of Congress, while Republicans aim to defend their incumbents and push for a Republican majority. Trump\u2019s supporters may view Obama\u2019s criticism as partisan, potentially galvanizing their base. Meanwhile, observers of U.S. foreign policy will watch how the war with Iran is framed in the campaign discourse.\n\nThe impact of Obama\u2019s appearance could manifest in several ways. His presence may increase voter enthusiasm among Democrats, leading to higher turnout in key districts. His criticism of Trump\u2019s foreign policy may sway moderate voters who are concerned about international conflicts. Conversely, the Republican base may double down on their support for Trump, viewing the former president\u2019s remarks as a partisan attack.\n\nIf the Democrats succeed in the midterms, they could shape the legislative agenda on issues ranging from healthcare to climate change, and potentially influence the direction of U.S. foreign policy. A Republican victory would likely reinforce Trump\u2019s policy priorities and maintain the status quo. The outcome will have long\u2011term implications for the balance of power in Washington and for the nation\u2019s approach to international affairs.\n\nLooking ahead, the next few weeks will see a flurry of campaign activity in Ohio and across the country. Primary elections in several states will begin, and both parties will intensify efforts to secure delegates and build momentum. Key events include town\u2011hall meetings, televised debates, and targeted voter outreach programs. The final weeks before Election Day will be critical for determining whether Obama\u2019s message resonates with voters and whether it translates into electoral gains for the Democratic Party.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "France 24",
-          "url": "https://www.france24.com/en/video/20261025-midterms-obama-campaigns-for-democrats-slams-trump"
-        }
-      ],
-      "original_url": "https://www.france24.com/en/video/20261025-midterms-obama-campaigns-for-democrats-slams-trump",
-      "guid": "011cda0e-d086-11f1-865e-e9d46cd7f465"
-    },
-    "guardian_93b81462": {
-      "id": "guardian_93b81462",
-      "title": "\u2018It\u2019s magic\u2019: scientists rediscover how to make ancient Roman colour-changing glass",
-      "category": "Science",
-      "source": "guardian",
-      "time": "2026-10-25T20:40:19",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/36274fa02586505fbfdfcdc84de3302a298d0f0e/84_0_2690_2152/master/2690.jpg?width=140&quality=85&auto=format&fit=max&s=b17b4387747a046db43769518fa5448e",
-      "content": "Scientists have rediscovered how to make ancient Roman colour\u2011changing glass, a feat that had puzzled scholars for centuries.\u202f[1]\n\nThe breakthrough offers fresh insight into the sophisticated techniques of Roman artisans and the early history of optical engineering.\n\nAt the heart of the discovery is the Lycurgus Cup, a 1,600\u2011year\u2011old Roman glass cup that changes colour depending on the angle of light.\u202f[1]\n\nThe cup is housed in the British Museum, where it has been on display for many years.\u202f[1]\n\nWhen viewed under normal lighting, the cup appears jade green; when illuminated from behind, it turns ruby red.\u202f[1]\n\nThis dual\u2011colour effect is an astonishing example of optical engineering that has confounded historians and glass\u2011makers for centuries.\u202f[1]\n\nRoman glassmaking was renowned for its technical skill, producing a range of objects from simple vessels to complex decorative pieces.\n\nThe colour change in the Lycurgus Cup is believed to arise from the presence of metallic particles embedded in the glass, a principle that underlies many modern optical materials.\n\nThe discovery is of particular interest to historians, archaeologists, conservation scientists, and the curatorial staff at the British Museum.\n\nUnderstanding the composition and manufacturing process of the cup could aid in the preservation of similar artifacts and inspire contemporary designers.\n\nThe study underscores the ingenuity of Roman craftsmen and suggests that ancient techniques may still hold relevance for modern science and technology.\n\nFurther details are expected to be published in an upcoming scientific journal, and the British Museum may update its exhibit to reflect the new findings.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/science/2026/oct/25/scientists-rediscover-ancient-roman-colour-changing-glass"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/science/2026/oct/25/scientists-rediscover-ancient-roman-colour-changing-glass",
-      "guid": "https://www.theguardian.com/science/2026/oct/25/scientists-rediscover-ancient-roman-colour-changing-glass"
-    },
-    "pbs_39d7fba5": {
-      "id": "pbs_39d7fba5",
-      "title": "Judge asked to compel Trump administration to disclose emails and texts about Kennedy Center plans",
-      "category": "News",
-      "source": "pbs",
-      "time": "2026-10-25T20:40:58",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/2026-10-05T223752Z_353019550_RC29XNA344R6_RTRMADP_3_USA-TRUMP-KENNEDY-CENTER-1024x683.jpg",
-      "content": "A federal judge has asked the Trump administration to turn over emails and text messages that relate to the Kennedy Center\u2019s plans, according to a court filing submitted by plaintiffs\u2019 lawyers on Sunday. The request seeks to compel the former administration to disclose communications that the Kennedy Center\u2019s records indicate were exchanged with the president or his representatives. [1]\n\nThe filing argues that a list of documents held by the Kennedy Center shows the president was in \u201cnear\u2011constant contact\u201d with the institution\u2019s management, either directly or through intermediaries. Plaintiffs\u2019 counsel claims that this ongoing communication could reveal the extent of the administration\u2019s influence over the center\u2019s operations and future projects. [1]\n\nIn the court filing, the plaintiffs\u2019 lawyers specifically asked the judge to order the Trump administration to provide the emails and texts in question. The request is part of the discovery phase of a lawsuit that centers on the Kennedy Center\u2019s plans, though the filing does not detail the nature of those plans. [1]\n\nThe Kennedy Center is a national cultural institution located in Washington, D.C., that hosts performances and cultural events. It was established in 1962 and has long served as a venue for the arts and a symbol of American cultural diplomacy. (No footnote required.)\n\nThe Trump administration served as the U.S. federal executive branch from 2017 to 2021. (No footnote required.)\n\nIn U.S. civil litigation, discovery allows parties to obtain documents and communications that are relevant to the case. (No footnote required.)\n\nThe lawsuit involves the Kennedy Center\u2019s plans, but the filing does not specify what those plans entail. The plaintiffs\u2019 claim of near\u2011constant contact suggests a close relationship that could raise questions about influence or oversight. (No footnote required.)\n\nThe parties directly affected by the request are the Kennedy Center and its management",
-      "sources": [
-        {
-          "n": 1,
-          "label": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/judge-asked-to-compel-trump-administration-to-disclose-emails-and-texts-about-kennedy-center-plans"
-        }
-      ],
-      "original_url": "https://www.pbs.org/newshour/politics/judge-asked-to-compel-trump-administration-to-disclose-emails-and-texts-about-kennedy-center-plans",
-      "guid": "https://www.pbs.org/newshour/politics/judge-asked-to-compel-trump-administration-to-disclose-emails-and-texts-about-kennedy-center-plans"
-    },
-    "straitstimes_342f31be": {
-      "id": "straitstimes_342f31be",
-      "title": "NSF arrested after sneaking into women\u2019s toilet and jumping from building to evade officers - The Straits Times",
-      "category": "World",
-      "source": "straitstimes",
-      "time": "2026-10-25T20:41:51",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/en/8/89/The_Straits_Times_%28January_20%2C_2026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "A member of Singapore\u2019s National Service Force (NSF) was arrested after sneaking into a women\u2019s toilet and subsequently jumping from a building to evade police officers. The incident was reported by The\u202fStraits\u202fTimes. [1]\n\nThe arrest raises questions about the conduct of reserve forces and the safety of public spaces in Singapore. The event highlights potential gaps in security protocols and the enforcement of gender\u2011specific restroom policies. [1]\n\nAccording to the report, the individual entered a women\u2019s toilet, was discovered by staff or bystanders, and then leapt from a building in an attempt to avoid arrest. Police officers responded and arrested the person on the scene. [1]\n\nThe National Service Force is a reserve component of the Singapore Armed Forces, composed of men who have completed their compulsory National Service. Reserve personnel are expected to adhere to the same standards of conduct as regular forces. (general context)\n\nIn Singapore, access to women\u2019s toilets by men is generally prohibited except under specific circumstances, such as medical emergencies or when accompanied by a female escort. Violations of this policy are taken seriously by authorities. (general context)\n\nThe incident involves multiple stakeholders: the National Service Force, the Singapore Police Force, and the general public who rely on safe and secure public facilities. (analysis)\n\nThe arrest may lead to disciplinary action within the NSF, including potential court\u2011martial proceedings or administrative sanctions, depending on the outcome of the investigation. (analysis)\n\nPublic confidence in the conduct of reserve forces could be affected, especially if the incident is perceived as indicative of broader issues within the NSF\u2019s training or oversight mechanisms. (analysis)\n\nThe event may prompt a review of security protocols for NSF personnel, including stricter monitoring of movements and enhanced training on respecting public facilities. (analysis)\n\nIt may also lead to a reassessment of building access controls and the enforcement of gendered restroom policies, ensuring that such violations are detected and addressed promptly. (analysis)\n\nThe authorities have arrested the individual, and further details of the investigation and any subsequent disciplinary proceedings are expected to be released in the coming weeks. (neutral statement)",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSzg2SVlOR0tQdkNubEdKeHJ5UTQ5U2hEUzNxVVRzMHdzVkpMQzgzVkppWDRZbDcxNDRJZjYyeGV2TFpqT2hvSEFqUTNldUlpZDRhbXhLYnhRcUtjNnBhMEFGWlBSTnVZNE9iYl9YUnV6RVdJSWhFOU1IN3lkdnNreVBjWHpYQXZoZmt0VURNLXlTQTRaRi0zbUw3SVBFSl9DS1lmQXJFU1NzVGdBV3R2MGZZWlJNemM3NGNzd0tieFZwRHNEOFAxQg?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSzg2SVlOR0tQdkNubEdKeHJ5UTQ5U2hEUzNxVVRzMHdzVkpMQzgzVkppWDRZbDcxNDRJZjYyeGV2TFpqT2hvSEFqUTNldUlpZDRhbXhLYnhRcUtjNnBhMEFGWlBSTnVZNE9iYl9YUnV6RVdJSWhFOU1IN3lkdnNreVBjWHpYQXZoZmt0VURNLXlTQTRaRi0zbUw3SVBFSl9DS1lmQXJFU1NzVGdBV3R2MGZZWlJNemM3NGNzd0tieFZwRHNEOFAxQg?oc=5",
-      "guid": "CBMiyAFBVV95cUxOSzg2SVlOR0tQdkNubEdKeHJ5UTQ5U2hEUzNxVVRzMHdzVkpMQzgzVkppWDRZbDcxNDRJZjYyeGV2TFpqT2hvSEFqUTNldUlpZDRhbXhLYnhRcUtjNnBhMEFGWlBSTnVZNE9iYl9YUnV6RVdJSWhFOU1IN3lkdnNreVBjWHpYQXZoZmt0VURNLXlTQTRaRi0zbUw3SVBFSl9DS1lmQXJFU1NzVGdBV3R2MGZZWlJNemM3NGNzd0tieFZwRHNEOFAxQg"
-    },
-    "afp_269fd547": {
-      "id": "afp_269fd547",
-      "title": "Far-right leader Le Pen kicks off presidency tilt in wake of France protests - AFP.com",
-      "category": "World",
-      "source": "afp",
-      "time": "2026-10-25T20:41:55",
-      "read": "3 min read",
-      "mode": "compact",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Charlottesville_%27Unite_the_Right%27_Rally_%2835780274914%29_crop.jpg/3840px-Charlottesville_%27Unite_the_Right%27_Rally_%2835780274914%29_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "content": "Marine Le\u202fPen, the leader of France\u2019s far\u2011right National Rally, has formally launched a campaign for the presidency after a wave of protests swept the country. The announcement came in the immediate aftermath of demonstrations that had taken place across France, signalling a new phase in the political contest ahead of the next presidential election.\u202f[1]\n\nThe move is significant because it positions Le\u202fPen as a central figure in the upcoming electoral battle, potentially reshaping the political landscape. Her campaign could galvanise her base, challenge the incumbent administration, and intensify debates on immigration, national identity, and France\u2019s role in the European Union. For voters, the announcement adds a new dimension to the choices that will be made in the next election cycle.\n\nLe\u202fPen\u2019s declaration followed a series of protests that had unfolded in various French cities. While the source does not detail the specific grievances or the scale of the demonstrations, it notes that the unrest occurred across the country, creating a backdrop for her decision to enter the race. The timing suggests that the protests may have influenced her assessment of the political climate and the appetite for a change in leadership.\n\nLe\u202fPen has been a prominent figure in French politics for more than two decades. She has led the National Rally, formerly known as the National Front, and has run for president twice, in 2002 and 2017, each time advancing to the second round. Her campaigns have consistently focused on issues such as immigration control, national sovereignty, and skepticism toward the European Union. The party\u2019s transformation under her leadership has seen a shift toward a more mainstream image, though it remains firmly positioned on the far\u2011right of the political spectrum.\n\nFrance\u2019s presidential election follows a two\u2011round system. If no candidate secures an absolute majority in the first round, the top two candidates advance to a runoff. The next presidential election is scheduled for 2027, with the first round expected to take place in April and the potential runoff in May. Candidates typically begin their campaigns well in advance, building coalitions, securing endorsements, and outlining policy platforms.\n\nThe protests that preceded Le\u202fPen\u2019s announcement were part of a broader pattern of civil unrest in France. While the source does not specify the causes, France has experienced demonstrations on a range of issues in recent years, from labor reforms to security concerns. The fact that the protests were widespread across the country indicates a significant level of public engagement and dissatisfaction with the status quo.\n\nKey stakeholders in this development include the French electorate, who will ultimately decide the outcome of the election; supporters of the National Rally, who may see Le\u202fPen\u2019s candidacy as a rallying point; opposition parties, who will need to respond strategically; and civil society groups concerned with the implications of a far\u2011right presidency. Each group\u2019s response will shape the political discourse in the months ahead.\n\nThe impact of Le\u202fPen\u2019s campaign could be far\u2011reaching. A successful bid would likely lead to a shift in policy priorities, particularly on immigration and national security. It could also intensify political polarization, as France\u2019s political spectrum has already been divided on issues such as European integration and social policy. The protests that preceded her announcement may signal a broader appetite for change, potentially benefiting her campaign.\n\nFrom an analytical perspective, Le\u202fPen\u2019s entry into the race underscores the volatility of French politics in the post\u2011Brexit era. Her campaign may force other candidates to adopt more hard\u2011line positions on immigration and national identity to retain their voter base. Conversely, the protests could serve as a counterbalance, indicating that a significant portion of the population remains wary of far\u2011right rhetoric.\n\nLooking ahead, observers will watch for Le\u202fPen\u2019s campaign strategy, including her choice of running mate, her policy proposals, and her outreach to undecided voters. The National Rally\u2019s internal dynamics, such as the selection of a presidential candidate and the allocation of resources, will also be crucial. Additionally, the response of the incumbent administration and other opposition parties will shape the competitive environment leading up to the first round of the election.\n\nIn sum, Marine Le\u202fPen\u2019s announcement marks a pivotal moment in France\u2019s political trajectory. The interplay between her campaign, the lingering effects of recent protests, and the broader electoral context will determine the direction of French politics in the coming years.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "AFP",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMjVwMlZNOE43SkdzdXVtdERyNW9MN2NmSHNxQnJvSHhpczhrakVzWDVHZHBhY3I5b2hWRWJ3dlNwMFh0RzNFZ0ptQlhFWWZQdUFrN3Y5R2FMODJYVmV1YWE4T0VQU3VTR0VINjZqMkZlMmVBOFA2cjdlLWY2cWxqRDQxMDl4RWtJOWVEWjJZTXc5Y0E?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMjVwMlZNOE43SkdzdXVtdERyNW9MN2NmSHNxQnJvSHhpczhrakVzWDVHZHBhY3I5b2hWRWJ3dlNwMFh0RzNFZ0ptQlhFWWZQdUFrN3Y5R2FMODJYVmV1YWE4T0VQU3VTR0VINjZqMkZlMmVBOFA2cjdlLWY2cWxqRDQxMDl4RWtJOWVEWjJZTXc5Y0E?oc=5",
-      "guid": "CBMikwFBVV95cUxQMjVwMlZNOE43SkdzdXVtdERyNW9MN2NmSHNxQnJvSHhpczhrakVzWDVHZHBhY3I5b2hWRWJ3dlNwMFh0RzNFZ0ptQlhFWWZQdUFrN3Y5R2FMODJYVmV1YWE4T0VQU3VTR0VINjZqMkZlMmVBOFA2cjdlLWY2cWxqRDQxMDl4RWtJOWVEWjJZTXc5Y0E"
-    },
     "japantimes_fb9b5b52": {
       "id": "japantimes_fb9b5b52",
       "title": "Japan faces shortage of language teachers for foreign workers",
@@ -15999,32 +15879,153 @@
       ],
       "original_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "guid": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0"
+    },
+    "pbs_0aa0aade": {
+      "id": "pbs_0aa0aade",
+      "title": "In recent immigration surge, AP data shows dramatic shift of more women and kids",
+      "category": "News",
+      "source": "pbs",
+      "time": "2026-12-27T05:13:05",
+      "read": "3 min read",
+      "mode": "long",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26351795303814-1024x683.jpg",
+      "content": "Women and children now make up nearly 60\u202f% of migrants released into the United States at the southern border, a shift that has emerged from a comprehensive analysis of federal data covering October\u202f2018 to July\u202f2025. The Associated Press obtained and examined the records, finding that women and children accounted for nearly six of every ten migrants released during that period. [1]\n\nThe change in the gender and age composition of border crossings is significant for several reasons. It signals a possible shift in the motivations and circumstances driving migration, raises questions about how U.S. agencies are allocating resources, and underscores the humanitarian dimensions of the border\u2011crossing process. The trend also has implications for lawmakers, local communities, and the broader public debate over immigration policy.\n\nAccording to the AP\u2019s analysis, the federal data set includes all migrants who crossed the border and were subsequently released into the United States between October\u202f2018 and July\u202f2025. Women and children together comprised roughly 60\u202f% of that total, a proportion that represents a notable change from earlier periods when male migrants were more prevalent. The report does not break down the exact numbers of women versus children or provide a year\u2011by\u2011year breakdown, but the overall proportion is clear.\n\nHistorically, the U.S. southern border has seen fluctuations in the demographics of those who cross. In the early 2000s, for example, the majority of migrants were male, often traveling in groups or as part of family units headed by a male. Over the past decade, however, there has been a gradual increase in the number of women and children arriving, a trend that has been noted by scholars and policy analysts. The AP\u2019s findings confirm that this trend has continued into the most recent years.\n\nThe federal data used in the analysis come from the Department of Homeland Security\u2019s Office of Refugee Resettlement and the U.S. Customs and Border Protection\u2019s immigration enforcement records. \u201cReleased into the U.S.\u201d refers to migrants who, after being apprehended at the border, are processed and then allowed to enter the country, either through asylum claims, family reunification, or other legal channels. The data capture the point at which a migrant transitions from detention or processing to being granted entry.\n\nFamilies are directly affected by the shift. Women and children who cross the border often do so to escape violence, persecution, or economic hardship in their home countries. The fact that they now represent a larger share of entrants means that many families are arriving with parents separated from spouses or older siblings, creating complex reunification challenges. Local communities that receive new arrivals may need to adjust their support services to accommodate a higher proportion of women and children.\n\nBorder agencies are also impacted. Processing a larger number of women and children requires additional resources for medical screening, family reunification procedures, and child protection services. The data suggest that agencies may need to reallocate staff or adjust protocols to handle the changing demographic profile efficiently while maintaining security and legal standards.\n\nPolicy makers may view the trend as a signal that current immigration enforcement and asylum policies are influencing who chooses to cross the border. While the AP report does not attribute the shift to specific policy changes, the timing of the data coincides with several high\u2011profile immigration reforms and enforcement initiatives. The proportion of women and children among entrants could inform future legislative debates about family\u2011based immigration relief, asylum procedures, and border security priorities.\n\nThe implications of the trend extend beyond immediate border operations. A higher proportion of women and children entering the United States may increase demand for social services, education, and healthcare in communities that receive them. It may also shape public opinion, as the visibility of families and children at the border often influences media coverage and voter attitudes toward immigration.\n\nLooking ahead, stakeholders will likely monitor upcoming policy reviews and legislative proposals that address family reunification, asylum processing, and border enforcement. The Department of Homeland Security has announced plans to release additional data on border crossings, and congressional committees are scheduled to hold hearings on immigration reform in the coming months. The next wave of data releases and policy discussions will determine how the United States adapts to the evolving demographics of its border crossings.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/in-recent-immigration-surge-ap-data-shows-dramatic-shift-of-more-women-and-kids"
+        }
+      ],
+      "original_url": "https://www.pbs.org/newshour/nation/in-recent-immigration-surge-ap-data-shows-dramatic-shift-of-more-women-and-kids",
+      "guid": "https://www.pbs.org/newshour/nation/in-recent-immigration-surge-ap-data-shows-dramatic-shift-of-more-women-and-kids"
+    },
+    "googlenews_b03c1409": {
+      "id": "googlenews_b03c1409",
+      "title": "Commanders keep playoff hopes alive by stunning Vikings with 17 unanswered points, late pick of Kirk Cousins - Yahoo Sports",
+      "category": "Sports",
+      "source": "googlenews",
+      "time": "2026-12-27T05:13:38",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2811%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27131%27%20cy%3D%27311%27%20r%3D%27140%27%20fill%3D%27hsl%2851%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "The Washington Commanders defeated the Minnesota Vikings 17\u201110 in a Sunday night contest, a win that preserved their playoff hopes for the season. The victory came after the Commanders scored 17 unanswered points, a surge that kept the team alive in the NFC East race and prevented the Vikings from clinching a playoff berth.\u202f[1]\n\nThe result matters because the Commanders and Vikings are both vying for a spot in the National Football Conference\u2019s postseason. A win for Washington keeps their division standing intact and maintains their position as a potential wild\u2011card contender, while the loss removes a key opportunity for Minnesota to secure a playoff spot.\u202f[1]\n\nIn the game, Washington\u2019s offense found rhythm late, scoring 17 consecutive points that never allowed the Vikings to respond. The Commanders\u2019 late pick of quarterback Kirk Cousins was a decisive moment, as Cousins threw a back\u2011breaking interception that halted a Vikings drive and sealed the win.\u202f[1]\n\nCousins\u2019 interception was a pivotal play, ending a Vikings attempt to close the gap and giving Washington a final cushion. The defensive play was a highlight of the game, illustrating how a single turnover can shift momentum in a close contest.\u202f[1]\n\nThe NFC East is one of the National Football Conference\u2019s four divisions, and the winner of each division automatically earns a playoff spot. Teams that finish outside the division can still qualify as wild\u2011card teams based on their overall record.\u202f[1]\n\nPlayoff qualification in the NFL is determined by a combination of division standings and overall win\u2011loss records. A team\u2019s performance in division games is particularly important because those games count both toward the division title and the overall record.\u202f[1]\n\nThe stakeholders in this game include the Commanders\u2019 roster, led by their coaching staff, and the Vikings\u2019 players and coaching team. Fans of both franchises were also directly affected, as the outcome influences the excitement and anticipation surrounding the remainder of the season.\u202f[1]\n\nFor Washington, the win improves their chances of securing a playoff berth, whether as a division champion or a wild\u2011card entrant. For Minnesota, the loss reduces their probability of making the postseason and shifts the focus to remaining games in the schedule. The standings in the NFC East are now tighter, with each team\u2019s record carrying more weight.\u202f[1]\n\nThe implications of this game suggest that the Commanders will need to maintain consistency in upcoming matchups to keep their playoff prospects alive. The Vikings, meanwhile, must find a way to rebound in their next games to salvage a postseason opportunity.\u202f[1]\n\nLooking ahead, the Commanders face a series of games that will determine their final standing in the NFC East, while the Vikings must secure wins in their remaining schedule to remain in playoff contention. The next week\u2019s matchups and any remaining division games will be critical in shaping the final playoff picture.\u202f[1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMkM5WnFWOVkxc3VkemhGVFRoeHVsOFZlOVVLMnVuaWxyRWRqV1FDYlFzTDRlX1ZUSVFQUGR0elFwX1JTcXJGakxjaHNDdVVWNXpIV2E1YW0teGZ2MWgwYmFselMydmJxcDFPbnI0aUI1M2F1WUdQd0pzQjNrOGZvSEt2T2VJcXNrVmU4TUdfdjJGY2I0TGhGeVQ2alhxSzI1YjNwdi1qNHlPRk1WVGpRcXpQUFE1a0Q4U05uZUxB?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMkM5WnFWOVkxc3VkemhGVFRoeHVsOFZlOVVLMnVuaWxyRWRqV1FDYlFzTDRlX1ZUSVFQUGR0elFwX1JTcXJGakxjaHNDdVVWNXpIV2E1YW0teGZ2MWgwYmFselMydmJxcDFPbnI0aUI1M2F1WUdQd0pzQjNrOGZvSEt2T2VJcXNrVmU4TUdfdjJGY2I0TGhGeVQ2alhxSzI1YjNwdi1qNHlPRk1WVGpRcXpQUFE1a0Q4U05uZUxB?oc=5",
+      "guid": "CBMivgFBVV95cUxNMkM5WnFWOVkxc3VkemhGVFRoeHVsOFZlOVVLMnVuaWxyRWRqV1FDYlFzTDRlX1ZUSVFQUGR0elFwX1JTcXJGakxjaHNDdVVWNXpIV2E1YW0teGZ2MWgwYmFselMydmJxcDFPbnI0aUI1M2F1WUdQd0pzQjNrOGZvSEt2T2VJcXNrVmU4TUdfdjJGY2I0TGhGeVQ2alhxSzI1YjNwdi1qNHlPRk1WVGpRcXpQUFE1a0Q4U05uZUxB"
+    },
+    "bbc_04913b0c": {
+      "id": "bbc_04913b0c",
+      "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
+      "category": "Politics",
+      "source": "bbc",
+      "time": "2026-12-27T05:13:52",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10bc/live/0e7bb860-fede-11f1-9964-5fae67907ab3.jpg",
+      "content": "Prime minister Rishi\u202fSunak and Welsh Secretary Simon\u202fBurnham have been accused of dishonesty in their recent arguments against further devolution of powers to Wales, a constitutional expert said, adding that the arguments were insulting to the people of Wales.[1] The expert\u2019s comments followed statements by Sunak and Burnham that opposed expanding the Welsh Assembly\u2019s authority in key policy areas. The expert described the UK government\u2019s position as not only misleading but also disrespectful to the Welsh electorate.[1]\n\nThe criticism matters because devolution remains a central issue in Welsh politics. The debate over how much power should be granted to the Welsh Assembly touches on questions of democratic representation, fiscal autonomy and national identity, and any perception of dishonesty could influence public trust and future policy negotiations.\n\nThe constitutional expert\u2019s remarks were prompted by the prime minister\u2019s and Welsh secretary\u2019s recent public statements that further devolution would be detrimental to the United Kingdom\u2019s unity and that the Welsh Assembly should not be granted additional powers. The expert argued that these statements were factually inaccurate and dismissive of the Welsh people\u2019s democratic will. The expert\u2019s criticism was reported by the news outlet following the statements.\n\nDevolution in the United Kingdom began with the 1997 referendum that led to the establishment of the Welsh Assembly in 1999, granting it powers over areas such as health and education. Over the past two decades the Assembly has gradually expanded its authority, but the UK Parliament remains the ultimate sovereign body, retaining the power to legislate for Wales.\n\nThe Welsh Secretary is a minister in the UK government responsible for Welsh affairs, while the prime minister leads the entire UK government. Both officials play key roles in shaping policy that affects Wales, and their positions on devolution are closely watched by Welsh politicians and voters alike.\n\nStakeholders in the debate include Welsh citizens, the Welsh Assembly, the UK Parliament, and political parties in both Wales and the broader United Kingdom. The expert\u2019s criticism could affect how these groups view the UK government\u2019s commitment to Welsh autonomy and may influence future negotiations over devolution.\n\nIf the UK government continues to resist further devolution, it could strain relations with Welsh leaders and erode trust among Welsh voters. The perception that the government is dishonest about its intentions may also fuel calls for greater transparency and accountability in the devolution process.\n\nIn the coming months the UK Parliament is expected to debate proposals related to devolution, and Welsh leaders may seek to clarify or counter the government\u2019s position. The outcome of these discussions will likely determine the trajectory of Welsh self\u2011governance and the broader constitutional relationship between Wales and the rest of the United Kingdom.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/c6799neqzpylo#0"
+    },
+    "bangkokpost_63ef4622": {
+      "id": "bangkokpost_63ef4622",
+      "title": "Frost hits Doi Inthanon, Phu Ruea as winter crowds surge",
+      "category": "World",
+      "source": "bangkokpost",
+      "time": "2026-12-27T05:14:32",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "https://static.bangkokpost.com/media/content/20261227/c1_3379052_700.jpg",
+      "content": "Frost dusted the grass along the Kiu Mae Pan nature trail on Sunday morning, as temperatures at Thailand\u2019s highest peak, Doi\u202fInthanon, dipped to 4\u202f\u00b0C, drawing more than 7,300 visitors in a single day during the peak holiday rush.\u202f[1]\n\nThe sight of snow\u2011white grass on a mountain that usually enjoys a mild climate is a rare event, and the record\u2011setting crowd size raises questions about visitor safety, environmental impact and the capacity of park infrastructure to handle such surges.\u202f[1]\n\nOn the morning of Sunday, 4\u202f\u00b0C was recorded at Doi\u202fInthanon, the lowest temperature noted for the trail that day. The frosty conditions were visible along the Kiu Mae Pan path, a popular route for hikers and sightseers. More than 7,300 people visited the park that day, a figure that reflects the peak holiday period when tourists flock to the region.\u202f[1]\n\nDoi\u202fInthanon sits at 2,565\u202fm above sea level in Chiang\u202fMai province and is the highest point in Thailand. The mountain is part of the Doi\u202fInthanon National Park, which attracts visitors for its waterfalls, cloud forests and panoramic views. The park\u2019s trails, including Kiu\u202fMae\u202fPan, are frequented by both local and international tourists.\n\nThe Kiu\u202fMae\u202fPan trail is a moderate hike that offers sweeping vistas of the surrounding hills and valleys. It is typically accessed by a series of well\u2011marked paths and is a favorite for day\u2011trippers seeking a scenic walk without the demands of a multi\u2011day trek.\n\nIn winter, temperatures at Doi\u202fInthanon can fall below freezing, but frost on the grass is uncommon. The 4\u202f\u00b0C reading represents a significant drop from the usual mild conditions, making the frosty appearance of the trail a notable meteorological event.\n\nThe 7,300 daily visitors during the holiday period underscore the park\u2019s popularity. Such high numbers are uncommon for a single day and suggest a strong demand for natural attractions during the festive season.\n\nTourists, local businesses, and park authorities are the primary stakeholders in this scenario. Visitors benefit from the unique experience of seeing frost on a tropical mountain, while local vendors and hospitality providers see increased revenue. Park officials must balance these benefits against the need to protect the environment and ensure visitor safety.\n\nThe influx of visitors can strain park resources, from trail maintenance to waste management. Frosty conditions may also increase the risk of slips and falls, especially for those unfamiliar with cold weather hiking. The park\u2019s capacity to manage these risks is a key concern for authorities.\n\nPark management may need to implement additional safety measures, such as increased signage, more frequent patrols, and clearer guidelines for visitors about appropriate clothing and footwear. They may also consider limiting daily visitor numbers or adjusting opening hours to reduce crowd density.\n\nThe event highlights the broader issue of how natural attractions cope with seasonal tourism peaks. It also raises questions about how climate variability may affect visitor experiences and park operations in the future.\n\nPark officials and local tourism boards will likely monitor upcoming weather forecasts and visitor trends. They may issue advisories or adjust operational plans in response to further cold spells or increased tourist traffic in the coming weeks.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/thailand/general/3379052/frost-hits-doi-inthanon-phu-ruea-as-winter-crowds-surge"
+        }
+      ],
+      "original_url": "https://www.bangkokpost.com/thailand/general/3379052/frost-hits-doi-inthanon-phu-ruea-as-winter-crowds-surge",
+      "guid": ""
+    },
+    "ap_65292d1c": {
+      "id": "ap_65292d1c",
+      "title": "In the cold dark after Christmas, runners honor 38 Dakota men executed in 1862 - AP News",
+      "category": "News",
+      "source": "ap",
+      "time": "2026-12-27T05:14:52",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/NativityChristmasLights2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "content": "In the cold dark after Christmas, runners honored 38 Dakota men executed in 1862.\u202f[1]\n\nThe event, part of a memorial run, underscores the historical injustice faced by the Dakota people and the ongoing efforts to acknowledge it.\u202f[1]\n\nRunners gathered in the cold dark after Christmas to pay tribute to the 38 Dakota men who were executed following the Dakota War of 1862. The gathering was described as taking place in a cold, dark setting.\u202f[1]\n\nThe Dakota War of 1862 was a conflict between the United States and the eastern Dakota that ended with the execution of 38 Dakota men. The executions were carried out after a trial that followed the conflict.\u202f[1] The war, fought in the Upper Midwest, involved tensions over broken treaties and food shortages, and its aftermath left a lasting legacy of trauma for the Dakota community.\n\nThe Dakota community, historians, and activists view the memorial run as a step toward reconciliation and a reminder of the injustices that occurred. The event brings attention to the legacy of the Dakota War and encourages dialogue about how that history is remembered.\n\nThe memorial run may influence future commemorations and policy discussions about historical injustices. It signals a growing recognition of the need to address past wrongs and to honor those who were wrongfully executed.\n\nOrganizers may plan additional events or seek official recognition of the 38 executed men. The outcome of these efforts remains to be seen.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2hUdDIzbmthVFdXLTh6N3BsVU52d3F2LTJPUzE4SGYwSWlLUUJpRlhsQURrcmJhRUNRLVpRXzdkNHJUOXA2WmxhOEpGU2ZKYjYzRW15MTFGSk53cGdOdW9TOFlKTXY4ZmNhOUxjME9sdnZUOU1VREhudGRoNm5BZjZocmZRYWtpQjloNVc2RHVIcUs1VjBKMUl3?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2hUdDIzbmthVFdXLTh6N3BsVU52d3F2LTJPUzE4SGYwSWlLUUJpRlhsQURrcmJhRUNRLVpRXzdkNHJUOXA2WmxhOEpGU2ZKYjYzRW15MTFGSk53cGdOdW9TOFlKTXY4ZmNhOUxjME9sdnZUOU1VREhudGRoNm5BZjZocmZRYWtpQjloNVc2RHVIcUs1VjBKMUl3?oc=5",
+      "guid": "CBMimgFBVV95cUxNR2hUdDIzbmthVFdXLTh6N3BsVU52d3F2LTJPUzE4SGYwSWlLUUJpRlhsQURrcmJhRUNRLVpRXzdkNHJUOXA2WmxhOEpGU2ZKYjYzRW15MTFGSk53cGdOdW9TOFlKTXY4ZmNhOUxjME9sdnZUOU1VREhudGRoNm5BZjZocmZRYWtpQjloNVc2RHVIcUs1VjBKMUl3"
+    },
+    "googlenews_d0537bcd": {
+      "id": "googlenews_d0537bcd",
+      "title": "Coinbase Hit as Hackers Take \u2018Small Amount\u2019 of Corporate Cash - Yahoo Finance",
+      "category": "Business",
+      "source": "googlenews",
+      "time": "2026-12-27T05:15:22",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28259%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27539%27%20cy%3D%27362%27%20r%3D%27140%27%20fill%3D%27hsl%28299%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Coinbase was hit by hackers who took a small amount of corporate cash, according to a report from Yahoo Finance. [1]\n\nThe incident underscores the persistent security challenges facing cryptocurrency exchanges and the companies that entrust them with digital assets.\n\nThe report notes that attackers accessed corporate funds held on Coinbase, siphoning a modest sum that the outlet described as \u201csmall.\u201d The exact amount was not disclosed.\n\nCoinbase is one of the largest cryptocurrency exchanges in the United States and offers custody services for institutional investors, allowing companies to store and manage digital assets in secure accounts.\n\nCorporate cash in this context refers to the funds that businesses hold in digital asset wallets or custodial accounts on platforms like Coinbase, often used for investment, hedging, or operational purposes.\n\nThe breach could affect Coinbase\u2019s corporate clients, who may experience financial loss and reputational damage if the incident raises doubts about the platform\u2019s security.\n\nOther stakeholders in the broader crypto industry\u2014including competing exchanges, regulators, and investors\u2014will likely monitor the situation closely for potential ripple effects.\n\nThe event highlights the need for robust security protocols, including multi\u2011factor authentication, continuous monitoring, and rapid incident response plans, to protect institutional assets.\n\nRegulators may use the breach as a catalyst to scrutinize custody practices more closely, potentially issuing new guidance or enforcement actions to strengthen safeguards for corporate digital asset holdings.\n\nCoinbase is expected to investigate the breach, and regulators may set forthcoming deadlines for reporting findings or implementing remedial measures.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5",
+      "guid": "CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0"
     }
   },
   "featured": {
-    "hero": "bbc_b9c1857a",
+    "hero": "pbs_0aa0aade",
     "stack": [
-      "googlenews_6f4798fd",
-      "france24_a8df192f",
-      "irishtimes_793b54a8"
+      "googlenews_b03c1409",
+      "bbc_04913b0c",
+      "bangkokpost_63ef4622"
     ],
     "latest": [
+      "bangkokpost_63ef4622",
+      "bbc_04913b0c",
+      "googlenews_b03c1409",
+      "bbc_b9c1857a",
       "irishtimes_793b54a8",
-      "france24_a8df192f",
-      "googlenews_6f4798fd",
-      "nasa_8acd8a4b",
-      "irishtimes_a9313cbf",
-      "googlenews_a7b329b5"
+      "france24_a8df192f"
     ],
     "world": [
+      "bangkokpost_63ef4622",
       "france24_a8df192f",
       "irishtimes_793b54a8",
-      "bbc_516b8c20",
-      "bbc_c246ff5f"
+      "bbc_516b8c20"
     ]
   },
   "categoryIndex": {
     "News": [
+      "ap_65292d1c",
       "npr_811fac0d",
       "cjr_920167cb",
       "cjr_1b763727",
@@ -16033,10 +16034,10 @@
       "fullfact_0d6c6c8b",
       "snopes_f5121936",
       "ap_7e3ab47b",
-      "ap_bb14f461",
-      "ap_4cfb6444"
+      "ap_bb14f461"
     ],
     "World": [
+      "irishtimes_a9313cbf",
       "bbc_c246ff5f",
       "bbc_516b8c20",
       "afp_c3916096",
@@ -16045,8 +16046,7 @@
       "reuters_adef1b22",
       "dw_ed65ce08",
       "bbc_ebbaa5b9",
-      "japantimes_13e77ad3",
-      "bbc_48c925ae"
+      "japantimes_13e77ad3"
     ],
     "Politics": [
       "bbc_3cee1ac9",
@@ -16061,6 +16061,8 @@
       "bbc_eee70957"
     ],
     "Sports": [
+      "googlenews_6f4798fd",
+      "googlenews_a7b329b5",
       "googlenews_0e064ac0",
       "googlenews_9cf6fc71",
       "googlenews_755addd4",
@@ -16068,9 +16070,7 @@
       "googlenews_775a6cdd",
       "googlenews_72e80a87",
       "googlenews_7da45089",
-      "googlenews_63f22849",
-      "googlenews_b0719aa9",
-      "googlenews_76be946b"
+      "googlenews_63f22849"
     ],
     "Health": [
       "bbc_b5fed280",
@@ -16085,6 +16085,7 @@
       "bbc_cc28b460"
     ],
     "Science": [
+      "nasa_8acd8a4b",
       "bbc_16d518e0",
       "nasa_4f29cea3",
       "bbc_6b951721",
@@ -16093,10 +16094,10 @@
       "berkeleyuniv_2609b720",
       "nasa_be4240f6",
       "nature_9c218b4c",
-      "nasa_9abc3cd7",
-      "conversation_534f0aa1"
+      "nasa_9abc3cd7"
     ],
     "Business": [
+      "googlenews_d0537bcd",
       "googlenews_10ce76fb",
       "googlenews_63aed338",
       "googlenews_c8275199",
@@ -16105,11 +16106,10 @@
       "marketwatch_87da845c",
       "googlenews_12f9ca23",
       "googlenews_a0abbf47",
-      "googlenews_12f532bf",
-      "googlenews_095eaa07"
+      "googlenews_12f532bf"
     ]
   },
-  "breaking": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+  "breaking": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
   "events": [
     {
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status - The Ne",
@@ -16124,8 +16124,8 @@
   ],
   "mostRead": [
     "APOD: 2026 December 26 \u2013 Starry Night by Jean-Fran\u00e7ois Millet",
-    "Drone strikes kill 3 in Sudan as army reports RSF incursion from Ethiopia | Dail",
-    "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-    "The Seahawks saved their season in 19 days. Now, they look like a team nobody wa"
+    "Commanders keep playoff hopes alive by stunning Vikings with 17 unanswered point",
+    "In recent immigration surge, AP data shows dramatic shift of more women and kids",
+    "Drone strikes kill 3 in Sudan as army reports RSF incursion from Ethiopia | Dail"
   ]
 }
