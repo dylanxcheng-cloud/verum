@@ -1,125 +1,5 @@
 {
   "stories": {
-    "france24_ce3d03b3": {
-      "id": "france24_ce3d03b3",
-      "title": "What challenges await Brazil's Lula in his fourth term as president?",
-      "category": "World",
-      "source": "france24",
-      "time": "2026-10-26T04:15:33",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://s.france24.com/media/display/92b1f50c-d0d7-11f1-9469-bdb9616e85cf/w:1024/p:16x9/0498b5dbd26c81f0b76b2b0960050a2224c1a10b.jpg",
-      "content": "Lula\u2019s fourth term will face challenges: a divided Brazil\u202f[1], an unfriendly Congress\u202f[1], weak public finances\u202f[1], and a populist threat reminiscent of Donald Trump\u202f[1].\n\nThe stakes are high. Brazil is the largest economy in Latin America, and Lula\u2019s policies will shape the lives of millions of citizens, the country\u2019s business climate, and its standing in global affairs. A hostile Congress could stall reforms, while fiscal weakness threatens social programs and economic stability.\n\nLula has returned to office for a fourth term, a first in Brazil\u2019s history\u202f[1].\n\nBrazil remains politically divided\u202f[1].\n\nCongress is unfriendly to Lula\u2019s agenda\u202f[1].\n\nBrazil\u2019s public finances are weak\u202f[1].\n\nA populist threat reminiscent of Donald Trump is looming\u202f[1].\n\nLula\u2019s earlier administrations, from 2003 to 2010, were marked by notable economic growth and the expansion of social welfare programs that lifted millions out of poverty.\n\nThe Workers\u2019 Party, which Lula leads, has long relied on coalition politics, partnering with regional parties and civil society groups to secure legislative support.\n\nBrazil\u2019s federal system divides power between the national government and 26 states, with a bicameral legislature comprising the Chamber of Deputies and the Senate. The balance of power in these bodies often determines the pace and scope of presidential initiatives.\n\nKey stakeholders include workers, farmers, indigenous communities, the private sector, and opposition parties. Each group has distinct interests that intersect with Lula\u2019s policy agenda.\n\nInternational investors, trade partners, and climate\u2011change commitments also play significant roles, as Brazil\u2019s economic health and environmental policies influence global markets and diplomatic relations.\n\nLula may need to negotiate with Congress, address fiscal constraints, and counter populist rhetoric to advance his priorities.\n\nUpcoming legislative sessions, budget proposals, and potential political challenges will be closely watched as the administration navigates these hurdles.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "France 24",
-          "url": "https://www.france24.com/en/americas/20261026-what-challenges-await-brazil-s-lula-in-his-fourth-term-as-president"
-        }
-      ],
-      "original_url": "https://www.france24.com/en/americas/20261026-what-challenges-await-brazil-s-lula-in-his-fourth-term-as-president",
-      "guid": "942699b0-d0d7-11f1-9531-8353dbbe79d5"
-    },
-    "conversation_fa0ceb4c": {
-      "id": "conversation_fa0ceb4c",
-      "title": "Nathaniel Hawthorne\u2019s notebooks reveal the strange workings of his imagination",
-      "category": "Science",
-      "source": "conversation",
-      "time": "2026-10-26T12:38:24",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://images.theconversation.com/files/767336/original/file-20261020-70-cfdq1j.jpg?ixlib=rb-4.1.1&amp;rect=0%2C483%2C5320%2C2660&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop",
-      "content": "In a recent examination, scholars have turned to Nathaniel Hawthorne\u2019s private notebooks to uncover the inner workings of his imagination.\u202f[1]\n\nThe notebooks provide a rare glimpse into the mind of a writer who, in public, was often labeled unconventional, depressive or mad. The unguarded entries reveal a macabre mind at work.\u202f[1]\n\nThe notebooks, kept by Hawthorne for personal use, contain entries that offer a glimpse into his macabre mind.\u202f[1]\n\nHawthorne was a 19th\u2011century American novelist whose works are celebrated for their moral complexity and gothic atmosphere. His public reputation was shaped by the literary circles of his time, where unconventional ideas were sometimes met with skepticism.\n\nLiterary historians, biographers, and readers of Hawthorne\u2019s novels stand to gain a deeper understanding of his creative process. The notebooks also provide context for interpreting his most famous works.\n\nThe notebooks offer a new perspective on Hawthorne\u2019s creative process, suggesting that his imagination operated in a space free from external judgment.\n\nThe findings invite a reevaluation of Hawthorne\u2019s narrative techniques and thematic concerns, potentially reshaping critical discussions about his place in American literature.\n\nFuture research may examine how the notebooks relate to his published works and what they reveal about the relationship between an author\u2019s private musings and their public output.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Conversation",
-          "url": "https://theconversation.com/nathaniel-hawthornes-notebooks-reveal-the-strange-workings-of-his-imagination-294421"
-        }
-      ],
-      "original_url": "https://theconversation.com/nathaniel-hawthornes-notebooks-reveal-the-strange-workings-of-his-imagination-294421",
-      "guid": "tag:theconversation.com,2011:article/294421"
-    },
-    "smh_cfbe0b8a": {
-      "id": "smh_cfbe0b8a",
-      "title": "SMH Good Food Guide 2027 Food for Good Award: Lettuce Eat by Omnia Inclusive - SMH.com.au",
-      "category": "World",
-      "source": "smh",
-      "time": "2026-10-26T12:38:29",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28157%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27397%27%20cy%3D%27274%27%20r%3D%27140%27%20fill%3D%27hsl%28197%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
-      "content": "The SMH Good Food Guide 2027 Food for Good Award was awarded to Lettuce Eat by Omnia Inclusive.\u202f[1]\n\nThe award is significant because it highlights a restaurant that has met the Good Food Guide\u2019s sustainability criteria, a benchmark that can shape diners\u2019 choices and encourage other establishments to adopt greener practices.\n\nThe announcement came as part of the 2027 edition of the Good Food Guide, a biennial publication that rates restaurants across Australia. The Food for Good Award is one of the guide\u2019s special recognitions, given to venues that demonstrate leadership in environmental stewardship, ethical sourcing, and community engagement.\n\nThe Good Food Guide has been a trusted resource for Australian diners since the 1970s. Its editors use a combination of anonymous reviews, on\u2011site inspections, and a rigorous scoring system to evaluate restaurants on food quality, service, and atmosphere. The guide\u2019s reputation stems from its long history of independent assessment and its influence on the hospitality industry.\n\nThe Food for Good Award was introduced to spotlight restaurants that go beyond culinary excellence to address broader social and environmental issues. Criteria typically include the use of locally sourced ingredients, waste reduction measures, and support for local producers, though the specific metrics are not publicly disclosed in the source.\n\nLettuce Eat, operated by Omnia Inclusive, is a restaurant that has been recognized for its commitment to sustainability. The available reporting does not specify the restaurant\u2019s location, menu details, or the exact sustainability practices that earned it the award. However, the recognition implies that the venue has met the guide\u2019s standards for responsible food production and service.\n\nConsumers are the primary beneficiaries of such awards. By highlighting sustainable dining options, the Good Food Guide informs patrons who wish to align their eating habits with environmental values. The award can also influence dining trends, encouraging other restaurants to adopt similar practices to attract eco\u2011conscious customers.\n\nRestaurant staff and management at Lettuce Eat may experience increased visibility and patronage as a result of the award. Recognition from a respected guide can boost morale, attract talent, and provide a marketing advantage in a competitive market.\n\nThe broader food sector may feel the ripple effects of the award. As more establishments strive for Food for Good recognition, industry standards could shift toward greater transparency in sourcing, waste management, and community involvement. This could lead to a gradual transformation of supply chains and operational practices.\n\nThe award also raises the profile of sustainability claims in the hospitality industry. With increased scrutiny from consumers and media, restaurants may be more diligent in documenting and communicating their environmental efforts to avoid accusations of greenwashing.\n\nLooking ahead, the next edition of the Good Food Guide will likely feature a new cohort of Food for Good Award recipients. Stakeholders will be watching to see whether Lettuce Eat\u2019s recognition spurs a broader movement toward sustainable dining across Australia, and whether the guide\u2019s criteria evolve to reflect emerging environmental priorities.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Sydney Morning Herald",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1RlbDhFSmVvV0M0cE9QcVhramMzMWp1bzVJanhjTmJkUFJhVUY3cG93SS1DdDQ1UENncWdlV0xoUWV5OExFd2wxZEZpTTRUV0N1emwxRkZwRDVUU3BNRWxRbVpQODVtVVBwVUNhSDlYVm9MMmFmNmxNNjRjZnFoTWx2UVFfUEZVSEhTMlZkWkZmcElaNzZHc3pfQldwdkNQRUVOQWhBWjVlOHZNTk4tbFh1S0tLcm5OMVFvTlg3TFo?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1RlbDhFSmVvV0M0cE9QcVhramMzMWp1bzVJanhjTmJkUFJhVUY3cG93SS1DdDQ1UENncWdlV0xoUWV5OExFd2wxZEZpTTRUV0N1emwxRkZwRDVUU3BNRWxRbVpQODVtVVBwVUNhSDlYVm9MMmFmNmxNNjRjZnFoTWx2UVFfUEZVSEhTMlZkWkZmcElaNzZHc3pfQldwdkNQRUVOQWhBWjVlOHZNTk4tbFh1S0tLcm5OMVFvTlg3TFo?oc=5",
-      "guid": "CBMiwAFBVV95cUxQN1RlbDhFSmVvV0M0cE9QcVhramMzMWp1bzVJanhjTmJkUFJhVUY3cG93SS1DdDQ1UENncWdlV0xoUWV5OExFd2wxZEZpTTRUV0N1emwxRkZwRDVUU3BNRWxRbVpQODVtVVBwVUNhSDlYVm9MMmFmNmxNNjRjZnFoTWx2UVFfUEZVSEhTMlZkWkZmcElaNzZHc3pfQldwdkNQRUVOQWhBWjVlOHZNTk4tbFh1S0tLcm5OMVFvTlg3TFo"
-    },
-    "googlenews_04950b0d": {
-      "id": "googlenews_04950b0d",
-      "title": "SpaceX secures $40B in financing for GPUs as Elon Musk warns of AI cloud industry consolidation - Fox Business",
-      "category": "Business",
-      "source": "googlenews",
-      "time": "2026-10-26T12:38:34",
-      "read": "3 min read",
-      "mode": "long",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "SpaceX announced that it has secured a $40\u202fbillion financing package to purchase graphics processing units (GPUs) for its data\u2011center operations, while Elon\u202fMusk warned that the artificial\u2011intelligence (AI) cloud industry is headed for a wave of consolidation.\u202f[1]\n\nThe deal signals a significant expansion of SpaceX\u2019s AI infrastructure, positioning the company to compete more directly with established cloud providers. Musk\u2019s comments, meanwhile, suggest that many smaller AI\u2011cloud firms may struggle to survive in a market that is increasingly dominated by a handful of large players.\u202f[1]\n\nSpaceX disclosed that the $40\u202fbillion financing is intended to acquire GPUs for its growing network of data centers, a move that will support the company\u2019s ambitions in AI training and inference.\u202f[1] Musk, in a separate statement, cautioned that the AI\u2011cloud sector is likely to consolidate, implying that only the most robust providers will endure.\u202f[1]\n\nFollowing Musk\u2019s remarks, shares of neocloud companies\u2014small AI\u2011cloud providers that rely heavily on GPU clusters\u2014fell sharply on the trading day.\u202f[1]\n\nMusk went further, stating that more than 200 neocloud firms face what he described as \u201cguppy\u2011level death,\u201d a metaphor suggesting that these companies are at risk of being swallowed or rendered obsolete by larger competitors.\u202f[1]\n\nIn a related development, SpaceX confirmed that it has closed a $40\u202fbillion debt deal, providing the capital necessary for the GPU procurement and broader AI initiatives.\u202f[1]\n\nSpaceX\u2019s foray into AI infrastructure builds on its long\u2011standing focus on satellite constellations and launch services. The company has recently announced plans to deploy a global network of low\u2011Earth\u2011orbit satellites that will provide high\u2011speed internet, a service that will benefit from robust AI processing capabilities.\n\nGraphics processing units are the workhorses of modern AI workloads, offering the parallel computing power required for training deep\u2011learning models and running inference at scale. The demand for GPUs has surged as AI applications expand across industries, from autonomous vehicles to natural\u2011language processing.\n\nThe AI\u2011cloud industry is characterized by a large number of small and mid\u2011size firms that provide GPU\u2011based compute services to developers and enterprises. Historically, the sector has seen frequent mergers and acquisitions as larger players absorb smaller ones to expand capacity and market reach.\n\nNeoclouds, a subset of these providers, typically operate on a subscription model, offering on\u2011demand GPU access to startups and research institutions. Their business models often rely on tight margins and high utilization rates to remain profitable.\n\nKey stakeholders include SpaceX investors, customers of AI\u2011cloud services, and the neocloud companies themselves. The financing bolsters SpaceX\u2019s competitive position, while the consolidation warning may influence investment decisions across the sector.\n\nSpaceX\u2019s increased GPU capacity could enable it to offer AI services that rival those of established cloud giants, potentially reshaping the competitive landscape for AI compute.\n\nMusk\u2019s warning may prompt investors to reassess the valuation of neocloud stocks, leading to a reallocation of capital toward more resilient or larger\u2011scale providers.\n\nThe $40\u202fbillion financing could accelerate SpaceX\u2019s rollout of AI\u2011enabled services, positioning the company as a significant player in the cloud\u2011based AI market.\n\nThe \u201cguppy\u2011level death\u201d comment underscores the fragility of many neocloud firms, suggesting that a wave of exits or consolidations could follow as the market matures.\n\nObservers should watch how SpaceX deploys its newly acquired GPUs, the subsequent performance of neocloud stocks, and any regulatory responses to the growing concentration in the AI\u2011cloud sector.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUHdHVDQ4cEFQWWU5N2VPa1E2akxVVjk2c2tiMHRDaXExNHhoN0dKZGhNdUtCb0p1SFZkaDh2QVdMZ3BnYk5hdG53NUNnWVdIV3NwLVRTd3Z4NjJNUExhS3NkUXU5WjZiWlRod19NVElOalMzUkxmVXlQLVdmZWg1VXdBa1JlNzNYZkRtTzBTOWUyVU1CQ0ZrOW52S2w3LVBLU2VRQmpKUEgyM3ZEeWZ0cEIwaGQySzRIUUVWQdIBwgFBVV95cUxQX045QWpsRXhXUW9VNW15T0EtdlUxd1hUMGNHc1c1eGdteGZZNWxJbndDZkZIUUROcWFTYzB1UnJNdkxJV051THlQd3dwX0I0WGM1VWR6UzRKSzZJbklpOFZIRG1EYWk1S0hZdi1CdGJFM2Z2MDhyRkZaTHBvSk5PTjNBaWlmT0hTOXV6cVk0QkdsNURqWVh1NHltTThJOTNRRmlZV0NQVEdpSU5TZ0FxeUxZdGIzYXJMbHpLUWJhY0Fudw?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUHdHVDQ4cEFQWWU5N2VPa1E2akxVVjk2c2tiMHRDaXExNHhoN0dKZGhNdUtCb0p1SFZkaDh2QVdMZ3BnYk5hdG53NUNnWVdIV3NwLVRTd3Z4NjJNUExhS3NkUXU5WjZiWlRod19NVElOalMzUkxmVXlQLVdmZWg1VXdBa1JlNzNYZkRtTzBTOWUyVU1CQ0ZrOW52S2w3LVBLU2VRQmpKUEgyM3ZEeWZ0cEIwaGQySzRIUUVWQdIBwgFBVV95cUxQX045QWpsRXhXUW9VNW15T0EtdlUxd1hUMGNHc1c1eGdteGZZNWxJbndDZkZIUUROcWFTYzB1UnJNdkxJV051THlQd3dwX0I0WGM1VWR6UzRKSzZJbklpOFZIRG1EYWk1S0hZdi1CdGJFM2Z2MDhyRkZaTHBvSk5PTjNBaWlmT0hTOXV6cVk0QkdsNURqWVh1NHltTThJOTNRRmlZV0NQVEdpSU5TZ0FxeUxZdGIzYXJMbHpLUWJhY0Fudw?oc=5",
-      "guid": "CBMivAFBVV95cUxQUHdHVDQ4cEFQWWU5N2VPa1E2akxVVjk2c2tiMHRDaXExNHhoN0dKZGhNdUtCb0p1SFZkaDh2QVdMZ3BnYk5hdG53NUNnWVdIV3NwLVRTd3Z4NjJNUExhS3NkUXU5WjZiWlRod19NVElOalMzUkxmVXlQLVdmZWg1VXdBa1JlNzNYZkRtTzBTOWUyVU1CQ0ZrOW52S2w3LVBLU2VRQmpKUEgyM3ZEeWZ0cEIwaGQySzRIUUVWQdIBwgFBVV95cUxQX045QWpsRXhXUW9VNW15T0EtdlUxd1hUMGNHc1c1eGdteGZZNWxJbndDZkZIUUROcWFTYzB1UnJNdkxJV051THlQd3dwX0I0WGM1VWR6UzRKSzZJbklpOFZIRG1EYWk1S0hZdi1CdGJFM2Z2MDhyRkZaTHBvSk5PTjNBaWlmT0hTOXV6cVk0QkdsNURqWVh1NHltTThJOTNRRmlZV0NQVEdpSU5TZ0FxeUxZdGIzYXJMbHpLUWJhY0Fudw"
-    },
-    "dw_54eec86e": {
-      "id": "dw_54eec86e",
-      "title": "Germany news: Union slams Audi CEO for joining Trump at campaign rally, while Chancellor Merz and President Steinmeier embark on separate Asia tours",
-      "category": "World",
-      "source": "dw",
-      "time": "2026-10-26T12:38:57",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://static.dw.com/image/79754483_6.jpg",
-      "content": "Audi\u2019s chief executive has come under fire in Germany after joining former U.S. President Donald Trump at a campaign rally, prompting a sharp rebuke from a German union. The incident has drawn attention to the intersection of corporate leadership and political engagement, while at the same time Germany\u2019s top political figures\u2014Chancellor Merz and President Steinmeier\u2014are embarking on separate diplomatic missions to Asia.\n\nThe union\u2019s criticism underscores a long\u2011standing tension between German industry leaders and labor organizations, which often scrutinize corporate actions that could be perceived as politically partisan. Meanwhile, the chancellor and president\u2019s concurrent trips to Asia signal a continued focus on strengthening Germany\u2019s ties with key Asian economies.\n\nThe rally in question was a campaign event for Donald Trump, and Audi\u2019s CEO appeared alongside the former president. The union released a statement condemning the CEO\u2019s presence, arguing that it breached the company\u2019s commitment to political neutrality.\n\nIn its statement, the union called the CEO\u2019s appearance a breach of corporate neutrality and urged the company to reconsider its engagement in politically charged events. The union\u2019s remarks were widely reported in German media.\n\nAudi is one of Germany\u2019s largest automobile manufacturers and has a significant workforce represented by powerful labor unions. The company\u2019s leadership has historically maintained a careful balance between business interests and political engagement, a balance that the union\u2019s criticism now questions.\n\nTrump\u2019s rallies are high\u2011profile events that attract international attention, and corporate leaders who participate can find themselves at the center of public scrutiny. The presence of a German CEO at such an event is unusual and has amplified the union\u2019s concerns.\n\nGermany\u2019s political system is divided between the chancellor, who heads the federal government, and the president, who serves as the head of state. Both roles carry distinct responsibilities, and their separate diplomatic missions to Asia reflect the country\u2019s broader foreign policy objectives.\n\nAudi employees and union members are directly affected by the CEO\u2019s political engagement, as the company\u2019s public image and labor relations can influence working conditions and corporate reputation.\n\nGerman foreign policy aims to strengthen ties with Asian economies, and the chancellor and president\u2019s separate trips are part of ongoing efforts to deepen economic and diplomatic cooperation in the region.\n\nThe CEO\u2019s appearance may influence perceptions of German corporate neutrality, potentially affecting how the company is viewed by both domestic stakeholders and international partners.\n\nThe union\u2019s backlash could have implications for Audi\u2019s labor relations and brand image, especially if the company is seen as aligning too closely with a controversial political figure.\n\nFuture developments will include the CEO\u2019s response to the criticism, any subsequent negotiations with the union, and the outcomes of the chancellor\u2019s and president\u2019s diplomatic missions in Asia.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Deutsche Welle",
-          "url": "https://www.dw.com/en/germany-news-union-slams-audi-ceo-for-joining-trump-at-campaign-rally-while-chancellor-merz-and-president-steinmeier-embark-on-separate-asia-tours/live-79760097?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "original_url": "https://www.dw.com/en/germany-news-union-slams-audi-ceo-for-joining-trump-at-campaign-rally-while-chancellor-merz-and-president-steinmeier-embark-on-separate-asia-tours/live-79760097?maca=en-rss-en-all-1573-rdf",
-      "guid": "https://www.dw.com/en/germany-news-union-slams-audi-ceo-for-joining-trump-at-campaign-rally-while-chancellor-merz-and-president-steinmeier-embark-on-separate-asia-tours/live-79760097?maca=en-rss-en-all-1573-rdf"
-    },
-    "abcau_98d7c497": {
-      "id": "abcau_98d7c497",
-      "title": "Former councillor James Hansen dies in floodwaters in Fraser Coast - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-      "category": "World",
-      "source": "abcau",
-      "time": "2026-10-26T12:39:29",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/James_Hansen_profile_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "Former Fraser Coast councillor James\u202fHansen was found dead in floodwaters in the region.\u202f[1]\n\nThe incident highlights the ongoing flood risk that affects Queensland\u2019s coastal communities and the vulnerability of public officials who serve them.\n\nA report indicates that Hansen was discovered in floodwater in the Fraser Coast area, but the circumstances and exact location of the incident remain unspecified.\u202f[1]\n\nThe Fraser Coast is a local government area in Queensland that includes towns such as Hervey Bay and Maryborough.\n\nCouncillors in Queensland are elected officials who oversee local services, infrastructure, and community welfare.\n\nFlood management in Queensland involves coordination between local councils, state agencies, and emergency services.\n\nThe loss of a former councillor affects the Fraser Coast community, the council, and Hansen\u2019s family.\n\nResidents may feel increased concern about flood safety and the adequacy of emergency response.\n\nThe incident may prompt a review of flood preparedness and the safety of public spaces.\n\nIt also underscores the importance of robust communication and evacuation plans during extreme weather events.\n\nThe council may announce a memorial service, and authorities may investigate the circumstances of the flood. The next council meeting will likely address flood mitigation.\n\nHansen\u2019s death serves as a reminder of the human cost of natural disasters and the need for ongoing vigilance.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "ABC News (Australia)",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0h0dmI1cDJKX1hFMDFFQnZzSmJNMjRrcTkyTXZOSnJnck5OYWZFTHVCZjEzS0JxM0FlOWdmV3pZVVFpLTI5N1M0SXk1LXJMc0NaT1lXdVQwX19leDZobWxBMDlBUzhyMHhHZHBheGttNl85SUZiUWs2WnE5M0R0X2VXN3lKVDdx?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0h0dmI1cDJKX1hFMDFFQnZzSmJNMjRrcTkyTXZOSnJnck5OYWZFTHVCZjEzS0JxM0FlOWdmV3pZVVFpLTI5N1M0SXk1LXJMc0NaT1lXdVQwX19leDZobWxBMDlBUzhyMHhHZHBheGttNl85SUZiUWs2WnE5M0R0X2VXN3lKVDdx?oc=5",
-      "guid": "CBMiiAFBVV95cUxQT0h0dmI1cDJKX1hFMDFFQnZzSmJNMjRrcTkyTXZOSnJnck5OYWZFTHVCZjEzS0JxM0FlOWdmV3pZVVFpLTI5N1M0SXk1LXJMc0NaT1lXdVQwX19leDZobWxBMDlBUzhyMHhHZHBheGttNl85SUZiUWs2WnE5M0R0X2VXN3lKVDdx"
-    },
     "csmonitor_9e9136e6": {
       "id": "csmonitor_9e9136e6",
       "title": "Reporters on the Job: From Canada to Syria",
@@ -15999,32 +15879,154 @@
       ],
       "original_url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
       "guid": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength"
+    },
+    "afp_1be75609": {
+      "id": "afp_1be75609",
+      "title": "After U.S. Embassy Threat and Baghdad Arrests, Kataib Hezbollah Tells Fighters to Stand Down - Latin Times",
+      "category": "World",
+      "source": "afp",
+      "time": "2026-12-27T22:00:32",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28185%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27465%27%20cy%3D%27333%27%20r%3D%27140%27%20fill%3D%27hsl%28225%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Kataib Hezbollah, an Iraqi militia group, has reportedly ordered its fighters to stand down after a threat was issued to the U.S. Embassy and following arrests in Baghdad. [1]\n\nThe directive comes at a time of heightened security concerns for U.S. diplomatic missions in Iraq and could signal a temporary easing of tensions between the militia and U.S. forces. [1]\n\nAccording to the report, the group issued the stand\u2011down order in response to a threat directed at the U.S. Embassy and to the arrests of its members in the Iraqi capital. [1]\n\nKataib Hezbollah is one of several militias operating in Iraq, many of which have close ties to Iran and have been involved in various conflicts within the country.\n\nThe U.S. Embassy in Baghdad has faced a history of threats and security incidents, prompting the U.S. Department of State to maintain heightened protective measures.\n\nArrests in Baghdad have previously targeted militia members, often as part of broader efforts by Iraqi security forces to curb militia influence and restore stability.\n\nKey stakeholders in this development include the U.S. government, Iraqi security forces, and the militia itself, each with distinct interests in the region\u2019s security dynamics.\n\nWhile the stand\u2011down may reduce immediate risks to U.S. personnel, it remains unclear whether it reflects a lasting shift in the militia\u2019s operational posture or a tactical pause.\n\nThe move could be interpreted as an attempt by Kataib Hezbollah to avoid direct confrontation with U.S. forces, or as a response to internal pressures within Iraq\u2019s security landscape.\n\nObservers should watch for official statements from the U.S. Embassy, updates from Iraqi authorities on militia activity, and any further actions by Kataib Hezbollah in the coming weeks.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AFP",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1d5Y1kzbGR4UE5rM2NPUHUtaDVBZW1qOWxYOF9JbXc0NWZEdlpHNjJGUVpFSUw4bF9OaG1PbjItRzRIN0hZbmFyOWltOG0xLW9wLW1aNWlkcjhRdnlUVXJocktlVVVOd3VZdUpQd1B4ajNmeEw0N0lGbl8wa3N3c0tUb2xwQkFTSzF3OQ?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1d5Y1kzbGR4UE5rM2NPUHUtaDVBZW1qOWxYOF9JbXc0NWZEdlpHNjJGUVpFSUw4bF9OaG1PbjItRzRIN0hZbmFyOWltOG0xLW9wLW1aNWlkcjhRdnlUVXJocktlVVVOd3VZdUpQd1B4ajNmeEw0N0lGbl8wa3N3c0tUb2xwQkFTSzF3OQ?oc=5",
+      "guid": "CBMijAFBVV95cUxOU1d5Y1kzbGR4UE5rM2NPUHUtaDVBZW1qOWxYOF9JbXc0NWZEdlpHNjJGUVpFSUw4bF9OaG1PbjItRzRIN0hZbmFyOWltOG0xLW9wLW1aNWlkcjhRdnlUVXJocktlVVVOd3VZdUpQd1B4ajNmeEw0N0lGbl8wa3N3c0tUb2xwQkFTSzF3OQ"
+    },
+    "googlenews_799cb235": {
+      "id": "googlenews_799cb235",
+      "title": "Micron: My Main Bet Is On Physical AI By 2030 (NASDAQ:MU) - Seeking Alpha",
+      "category": "Business",
+      "source": "googlenews",
+      "time": "2026-12-27T22:00:35",
+      "read": "4 min read",
+      "mode": "long",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28202%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27522%27%20cy%3D%27290%27%20r%3D%27140%27%20fill%3D%27hsl%28242%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Micron Technology\u2019s shares have slipped more than 30\u202f% from their recent highs, yet some market observers argue the decline may signal a buying window as the company pivots toward \u201cphysical AI\u201d by 2030. The stock\u2019s drop follows a strong earnings report that, according to analysts, was not fully rewarded by investors, partly because of heightened scrutiny over AI\u2011related spending. [1]\n\nThe move matters because Micron is one of the world\u2019s largest producers of dynamic random\u2011access memory (DRAM) and NAND flash, components that are increasingly integral to artificial\u2011intelligence (AI) workloads. A sustained rise in AI demand could lift memory prices and volumes, potentially boosting Micron\u2019s revenue and margins. The recent price decline may therefore reflect short\u2011term market sentiment rather than a fundamental shift in the company\u2019s prospects. [1]\n\nAfter the company released its latest quarterly results, the stock fell sharply in after\u2011hours trading. While the earnings figures exceeded analysts\u2019 expectations, the market reaction was muted, suggesting investors were wary of the broader AI spending environment and its impact on memory demand. Micron\u2019s management highlighted a strategic focus on physical AI\u2014hardware\u2011centric solutions that promise higher performance and efficiency compared to purely software\u2011based approaches. [1]\n\nMicron\u2019s share price has fallen roughly 30\u202f% from its peak, a decline that has prompted discussions among investors about whether the current valuation represents an attractive entry point. The reaction to the earnings announcement was swift, with the stock trading below its pre\u2011market levels in the days that followed. The broader market context, including concerns about supply\u2011chain constraints and geopolitical tensions, has also influenced investor sentiment. [1]\n\nMicron\u2019s core business lies in the design and manufacture of memory chips used in a wide array of devices, from smartphones to data\u2011center servers. The company\u2019s recent emphasis on physical AI reflects a belief that specialized hardware will be essential to meet the performance demands of next\u2011generation AI applications. Memory chips are a critical component in these systems, providing the high\u2011bandwidth, low\u2011latency storage required for real\u2011time inference and training. [1]\n\nIndustry analysts note that AI spending has accelerated in recent years, with enterprises investing heavily in infrastructure to support machine\u2011learning workloads. This trend is expected to drive demand for memory, as AI models require large datasets and rapid data access. Physical AI, which integrates memory and processing units more tightly, is seen as a promising avenue for improving efficiency and reducing power consumption compared to traditional, software\u2011centric AI architectures. [1]\n\nThe company\u2019s performance is of interest to a range of stakeholders, including institutional investors, AI developers, and the broader semiconductor supply chain. Micron\u2019s ability to scale production and manage costs will influence its competitiveness in a market where memory prices can be volatile. Additionally, the company\u2019s exposure to international trade dynamics\u2014particularly the U.S.\u2013China trade relationship\u2014adds another layer of risk for investors. [1]\n\nMicron\u2019s operations are not insulated from the ongoing U.S.\u2013China trade war. Tariffs and export controls can affect the company\u2019s ability to sell components to Chinese customers and to source certain raw materials. These geopolitical factors have historically impacted the semiconductor industry, and they remain a concern for Micron\u2019s future revenue streams. [1]\n\nIf AI demand continues to rise, Micron could benefit from higher memory prices and increased volumes, potentially delivering upside to shareholders. However, trade tensions and market volatility could dampen growth prospects, underscoring the need for careful risk assessment. The company\u2019s current valuation may reflect these uncertainties, but it also suggests potential for a rebound if AI spending accelerates and trade conditions stabilize. [1]\n\nAnalysts who view the stock as undervalued point to Micron\u2019s strong earnings track record and its strategic positioning in the AI space as key drivers for a possible recovery. They argue that the current price discount could provide a margin of safety for long\u2011term investors, especially if the company can capitalize on the anticipated surge in AI\u2011related memory demand. [1]\n\nKey developments to watch include Micron\u2019s next earnings release, which will provide updated guidance on revenue, margins, and capital expenditures. Analysts will also monitor AI spending forecasts from major technology firms and the broader market to gauge demand for memory. In addition, any changes in U.S. trade policy toward China could materially affect Micron\u2019s export opportunities and supply\u2011chain dynamics. [1]\n\nMicron\u2019s forthcoming guidance will likely address its production capacity plans, pricing strategy, and investment in research and development for physical AI solutions. The company\u2019s ability to manage memory pricing\u2014balancing cost pressures against demand\u2014will be critical in sustaining profitability. Supply\u2011chain resilience, particularly in securing raw materials and manufacturing capacity, will also be a focal point for investors. [1]\n\nIn summary, Micron\u2019s recent stock decline, coupled with a strong earnings performance and a strategic bet on physical AI, has prompted debate among investors about the stock\u2019s valuation and future prospects. While the company faces risks from trade tensions and market volatility, its position in the memory market and its focus on AI\u2011centric hardware could offer upside if AI spending continues to accelerate. The next earnings cycle and evolving trade dynamics will be pivotal in determining whether the current price reflects a temporary dip or a longer\u2011term shift in investor sentiment. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWHY4N1JUT1pxQkdPcXpqLWNkZHpUdHVBQXptb05tTVhnUENXQUtxMVg0bXppWFJhTWpWcVJIWHZvTmNWWkItQXkxYVBTUzdia0l0YkhldDN6b3BibnpjRVZhMjBPYXlfR2NIR1NMTkR4dmhUWnJGaTNvQ0NobTJLUnQ1M2lmalZ3TmRjdXln?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWHY4N1JUT1pxQkdPcXpqLWNkZHpUdHVBQXptb05tTVhnUENXQUtxMVg0bXppWFJhTWpWcVJIWHZvTmNWWkItQXkxYVBTUzdia0l0YkhldDN6b3BibnpjRVZhMjBPYXlfR2NIR1NMTkR4dmhUWnJGaTNvQ0NobTJLUnQ1M2lmalZ3TmRjdXln?oc=5",
+      "guid": "CBMijgFBVV95cUxOWHY4N1JUT1pxQkdPcXpqLWNkZHpUdHVBQXptb05tTVhnUENXQUtxMVg0bXppWFJhTWpWcVJIWHZvTmNWWkItQXkxYVBTUzdia0l0YkhldDN6b3BibnpjRVZhMjBPYXlfR2NIR1NMTkR4dmhUWnJGaTNvQ0NobTJLUnQ1M2lmalZ3TmRjdXln"
+    },
+    "france24_289e58e8": {
+      "id": "france24_289e58e8",
+      "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+      "category": "World",
+      "source": "france24",
+      "time": "2026-12-27T22:00:39",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg",
+      "content": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday. The same day, Moldova and Poland reported that drones had crashed on their soil, indicating spillover of the conflict into neighboring countries.[1][1][1]\n\nThe incident underscores the growing use of long\u2011range aerial attacks by both sides as front\u2011line movement stalls, raising concerns about civilian safety and regional security.\n\nRussian forces launched strikes across multiple Ukrainian regions, resulting in at least 12 casualties. Officials confirmed the toll on Sunday.[1][1]\n\nThe same day, Moldova and Poland reported that drones had crashed on their soil, indicating spillover of the conflict into neighboring countries.[1]\n\nThe attacks reflect a strategic shift by Moscow toward long\u2011range strikes, a tactic that has become more prominent as ground advances have slowed.[1][1]\n\nKyiv has also increased its use of long\u2011range aerial capabilities, targeting Russian positions and infrastructure, further intensifying the aerial dimension of the war.[1][1]\n\nThe war in Ukraine began in February 2022 when Russia launched a full\u2011scale invasion, leading to a protracted conflict that has seen periods of intense fighting and relative stalemate along the front lines.\n\nLong\u2011range aerial strikes have been a key component of both sides\u2019 strategies, allowing them to target deep positions without committing ground forces.\n\nThe front line has remained largely static in many sectors, with neither side able to achieve decisive breakthroughs, prompting a reliance on air power to inflict damage and disrupt logistics.\n\nUkrainian civilians in the affected areas bear the brunt of the strikes, facing loss of life and damage to infrastructure.\n\nMoldova and Poland, while not directly involved in the fighting, face the risk of accidental incursions and the potential for escalation if drones or missiles cross their borders.\n\nThe continued use of long\u2011range strikes could lead to increased civilian casualties and may prompt neighboring countries to strengthen air defense systems, potentially raising regional tensions.\n\nUkrainian and Russian authorities will likely review the effectiveness of their aerial campaigns, while Moldova and Poland may seek additional support from NATO to monitor and intercept foreign drones.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "France 24",
+          "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+        }
+      ],
+      "original_url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+      "guid": "b2e44a7e-0231-11f2-bf77-158f48c54822"
+    },
+    "abcau_cea1ba5d": {
+      "id": "abcau_cea1ba5d",
+      "title": "Symbol on scrubs help patients communicate symptoms and needs - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+      "category": "World",
+      "source": "abcau",
+      "time": "2026-12-27T22:01:08",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28176%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27256%27%20cy%3D%2797%27%20r%3D%27140%27%20fill%3D%27hsl%28216%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "A new approach that places a symbol on medical staff scrubs is said to help patients communicate their symptoms and needs more effectively. [1]\n\nThe technique could benefit patients who have difficulty expressing pain or discomfort, potentially improving the quality and safety of care.\n\nAccording to ABC News, the symbol on scrubs helps patients communicate symptoms and needs. [1] The report does not specify the type of symbol, the clinical setting, or the methodology used to evaluate its effectiveness.\n\nScrubs are the standard uniform worn by nurses, doctors and other healthcare workers. Clear communication between staff and patients is a core component of safe, patient\u2011centered care. Visual cues can supplement verbal interaction, especially for patients with language barriers, cognitive impairment or limited mobility.\n\nPatients, nursing staff, physicians and hospital administrators are the primary stakeholders. If the symbol proves useful, it could change routine practice in wards, emergency departments and other clinical areas.\n\nThe potential benefits include faster symptom reporting, reduced risk of miscommunication, and more timely interventions. However, the limited information in the current report means that further research is required to confirm the symbol\u2019s impact and to determine best practices for its use.\n\nFuture coverage may detail pilot programs, data on patient outcomes, or guidance from professional bodies on adopting such visual aids in clinical settings.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "ABC News (Australia)",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTjRNTXFPLWJkYllsV082b1IzSldhRU1OSkRYdFp1ek10Mm9nUzlzbmpNa0pmdHg5ejFTR1B2cU5Ub2trcmxIc0VOdHpDUG9iekRTXzR3VW5wdURCcUlWV3NmRVRReWtKRW1QWmxnaG1yWDZLcXE2Tml6X3FsWWNscURucWY1amd2QnpPMWxrRVNRRmMzYWdhd1JIZ1NRNkVoLTdCTTBmYw?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTjRNTXFPLWJkYllsV082b1IzSldhRU1OSkRYdFp1ek10Mm9nUzlzbmpNa0pmdHg5ejFTR1B2cU5Ub2trcmxIc0VOdHpDUG9iekRTXzR3VW5wdURCcUlWV3NmRVRReWtKRW1QWmxnaG1yWDZLcXE2Tml6X3FsWWNscURucWY1amd2QnpPMWxrRVNRRmMzYWdhd1JIZ1NRNkVoLTdCTTBmYw?oc=5",
+      "guid": "CBMipwFBVV95cUxOTjRNTXFPLWJkYllsV082b1IzSldhRU1OSkRYdFp1ek10Mm9nUzlzbmpNa0pmdHg5ejFTR1B2cU5Ub2trcmxIc0VOdHpDUG9iekRTXzR3VW5wdURCcUlWV3NmRVRReWtKRW1QWmxnaG1yWDZLcXE2Tml6X3FsWWNscURucWY1amd2QnpPMWxrRVNRRmMzYWdhd1JIZ1NRNkVoLTdCTTBmYw"
+    },
+    "ap_941c4929": {
+      "id": "ap_941c4929",
+      "title": "Powerful nor\u2019easter poised to strike 14-state region to start year\u2019s final week - AP News",
+      "category": "News",
+      "source": "ap",
+      "time": "2026-12-27T22:01:50",
+      "read": "3 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28293%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27133%27%20cy%3D%27361%27%20r%3D%27140%27%20fill%3D%27hsl%28333%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "A powerful nor\u2019easter is poised to strike a 14\u2011state region at the start of the year\u2019s final week.\u202f[1] The storm, forecast to bring heavy snow, strong winds, and coastal flooding, is expected to affect millions of residents, businesses, and infrastructure along the East Coast.\n\nThe potential impact of the storm is significant. Residents in the affected states could face travel disruptions, power outages, and hazardous road conditions. Businesses may experience supply\u2011chain interruptions, and emergency services could be stretched thin as they prepare for a surge in calls and incidents. The storm\u2019s reach across a broad swath of the country amplifies its importance for state and local governments, utility companies, and the transportation sector.\n\nMeteorologists say the nor\u2019easter will develop over the Atlantic Ocean and move northeastward, gathering moisture and energy as it approaches the coast. The National Weather Service has issued a warning that the storm will arrive early in the final week of the year, bringing a combination of heavy snowfall, gale\u2011force winds, and the possibility of coastal flooding. The forecast models predict that the storm\u2019s core will pass near the mid\u2011Atlantic region, with secondary peaks of precipitation expected along the New England and southeastern coastal states.\n\nThe storm\u2019s projected path covers a 14\u2011state corridor that stretches from the mid\u2011Atlantic to the Northeast. While the exact list of states is not yet confirmed, the forecast indicates that the storm will impact a wide area, potentially affecting major metropolitan centers and rural communities alike. The National Weather Service will refine the storm\u2019s track and intensity as the event approaches.\n\nNor\u2019easters are a well\u2011known meteorological phenomenon that typically occur along the U.S. East Coast during the fall and winter months. They form when a low\u2011pressure system moves up the coast, drawing in cold air from the north and warm, moist air from the Atlantic. The resulting pressure gradient can produce strong winds, heavy precipitation, and, in some cases, storm surges that threaten coastal communities.\n\nThe mechanics of a nor\u2019easter involve the interaction of atmospheric fronts and the jet stream. As the low\u2011pressure center intensifies, it can tap into the energy of the jet stream, accelerating its forward motion. The storm\u2019s circulation pulls in moisture from the ocean, which condenses into snow or rain depending on the temperature profile of the atmosphere. The combination of wind, precipitation, and coastal dynamics defines the storm\u2019s overall impact.\n\nHistorically, nor\u2019easters have produced some of the most damaging winter storms in U.S. history. Notable events include the blizzard of 1978, the 1993 Storm of the Century, and the 2011 Superstorm Sandy, which caused widespread flooding and power outages along the coast. These storms have prompted improvements in forecasting technology, emergency planning, and infrastructure resilience.\n\nThe potential economic cost of a major nor\u2019easter can run into billions of dollars. Disruptions to transportation networks, loss of productivity, and damage to property and infrastructure all contribute to the overall burden. Insurance claims from previous storms have highlighted the vulnerability of coastal and inland communities to severe winter weather.\n\nResidents in the affected states are advised to monitor local weather updates, prepare emergency kits, and stay informed about evacuation orders or shelter locations. Utility companies are working to reinforce power lines and increase the availability of repair crews. Local governments are coordinating with state and federal agencies to ensure that emergency services are ready to respond to a surge in incidents.\n\nBusinesses, particularly those in the logistics, retail, and hospitality sectors, are preparing for potential supply\u2011chain disruptions and reduced customer traffic. Many companies are reviewing contingency plans, including remote work arrangements and alternative shipping routes, to mitigate the storm\u2019s impact on operations.\n\nEmergency services, including police, fire, and medical responders, are increasing staffing levels and stockpiling supplies in anticipation of a higher call volume. Coordination with state emergency management agencies is underway to streamline response efforts and share resources across jurisdictions.\n\nThe storm\u2019s arrival will test the resilience of the region\u2019s infrastructure. Power grids, transportation corridors, and communication networks will be under strain as they cope with the combined effects of wind, snow, and flooding. The long\u2011term implications may include increased investment in infrastructure upgrades and a reevaluation of emergency preparedness protocols.\n\nIn the coming days, the National Weather Service will issue updated forecasts and warnings as the storm\u2019s track and intensity become clearer. State and local authorities will likely issue advisories, and residents should stay tuned to official channels for the latest information. The next critical period will be the first 48 hours before the storm\u2019s arrival, when decisions about evacuation, resource allocation, and emergency response will be made.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQalh1bmRrZ2QxYkMtYl9yTmhjTlFodGZEcUVvUWMxVVpfbkpsdW15akZtZERFaXFoTzU0ZmEzYVQ5RFVLRHZTdlF3N25Bdi15ZUt3X0tUYnduOWZkaWYxMjRadXZGYjc4SUtlb1VRa0pDSTZULWxrWndxak0wS0tnQ1lCRWtuUVFHeHpKQTU1TXFRR2pESHc2dQ?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQalh1bmRrZ2QxYkMtYl9yTmhjTlFodGZEcUVvUWMxVVpfbkpsdW15akZtZERFaXFoTzU0ZmEzYVQ5RFVLRHZTdlF3N25Bdi15ZUt3X0tUYnduOWZkaWYxMjRadXZGYjc4SUtlb1VRa0pDSTZULWxrWndxak0wS0tnQ1lCRWtuUVFHeHpKQTU1TXFRR2pESHc2dQ?oc=5",
+      "guid": "CBMimAFBVV95cUxQalh1bmRrZ2QxYkMtYl9yTmhjTlFodGZEcUVvUWMxVVpfbkpsdW15akZtZERFaXFoTzU0ZmEzYVQ5RFVLRHZTdlF3N25Bdi15ZUt3X0tUYnduOWZkaWYxMjRadXZGYjc4SUtlb1VRa0pDSTZULWxrWndxak0wS0tnQ1lCRWtuUVFHeHpKQTU1TXFRR2pESHc2dQ"
+    },
+    "straitstimes_6d55f427": {
+      "id": "straitstimes_6d55f427",
+      "title": "India\u2019s AI data centre boom hits a crossroads as officials urge states to weigh costs - The Straits Times",
+      "category": "World",
+      "source": "straitstimes",
+      "time": "2026-12-27T22:02:24",
+      "read": "3 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2816%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27136%27%20cy%3D%27242%27%20r%3D%27140%27%20fill%3D%27hsl%2856%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "India\u2019s AI data centre boom has reached a turning point, with officials urging state governments to carefully weigh the costs involved in hosting new facilities. The Straits\u202fTimes reports that the government is calling for a more measured approach as the country\u2019s appetite for artificial\u2011intelligence infrastructure grows.\u202f[1]\n\nThe issue matters because data centres are a key component of the digital economy, providing the computational power that underpins cloud services, machine\u2011learning models, and a host of emerging applications. The decision of individual states to approve or reject new data\u2011centre projects will shape the distribution of investment, employment opportunities, and the environmental footprint of India\u2019s expanding technology sector.\n\nAccording to the report, the central government has highlighted the need for states to assess the financial, environmental, and social implications of hosting large\u2011scale data\u2011centre operations. The article does not detail which states are under consideration or the specific projects on the table, but it indicates that the central authorities are encouraging a more cautious stance.\u202f[1]\n\nData centres are large, energy\u2011intensive facilities that house servers, storage systems, and cooling infrastructure to support the processing of vast amounts of data. They are essential for the deployment of AI workloads, which require significant computational resources and low\u2011latency connectivity. The rapid growth of AI applications has spurred demand for new data\u2011centre capacity worldwide.\n\nIndia has positioned itself as a strategic location for global data\u2011centre investment, thanks to its large and growing digital user base, a relatively low cost of labor, and a supportive policy environment. The government has promoted digital infrastructure through initiatives such as the National Digital Communications Policy and various public\u2011private partnership models.\n\nTo attract investment, the central government has offered incentives such as tax breaks, simplified land acquisition procedures, and streamlined regulatory approvals. These measures aim to make India an attractive destination for multinational technology firms looking to expand their AI capabilities in the region.\n\nHowever, state governments have expressed concerns about the potential costs associated with hosting large data\u2011centre projects. These concerns include the strain on local power grids, the need for robust cooling solutions, and the impact on land use and local communities. The central authorities are urging states to conduct comprehensive cost\u2011benefit analyses before granting approvals.\n\nEnergy consumption is a primary factor in the debate. Data centres can consume millions of kilowatt\u2011hours per year, and the additional load can challenge existing power infrastructure, especially in regions with limited renewable energy penetration. The article does not specify projected energy demands for the proposed projects.\n\nProponents argue that data\u2011centre development can bring significant economic benefits, including job creation, skill development, and the attraction of ancillary services such as logistics and real\u2011estate. The presence of advanced AI infrastructure can also enhance the competitiveness of local businesses and support the growth of digital startups.\n\nOpponents raise environmental concerns, noting that the carbon footprint of data\u2011centres can be substantial if powered by fossil\u2011fuel\u2011based electricity. They also point to the potential for increased heat output and water usage, which could strain local resources. The article does not detail any specific environmental assessments that have been conducted.\n\nStakeholders in this debate include private technology firms seeking to expand their AI operations, state governments responsible for land and resource allocation, local communities that may be affected by new infrastructure, and environmental groups monitoring the ecological impact. The central government\u2019s role is to balance national economic objectives with the autonomy of states to manage local resources.\n\nThe implications of the current crossroads are that India\u2019s AI infrastructure strategy may shift toward a more decentralized model, with states exercising greater discretion over which projects to host. This could lead to uneven distribution of data\u2011centre facilities across the country, potentially concentrating investment in already developed regions while leaving others behind.\n\nWhat to watch next includes the release of detailed cost\u2011benefit studies by state governments, the announcement of any revised incentive packages from the central government, and the potential introduction of new regulatory frameworks to address energy and environmental concerns. The outcome of these developments will determine whether India can sustain its momentum in AI infrastructure while managing the associated risks.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWhiWmlCQlBhenFCX0cxZ214dnE3UGJBangxOUt4NnRCVTNMRDF1OTVXZnZjQ0xnbmwtMjlQU3B3dWtPZUtfdTlDQnpsVk9vdjRqVTFDcXRFVFp2RU84Z1NhS1pDX19FSnhxRHRUM01nVUxraE0xWEJqdENXdVhxX3pnZlQwUVlqSmRfdFo0MnJ1ZE5IemJnMlRhdWp3eFNfYUFhekE0STI1NVRnanhjb29iZEZrNGlvZC0zMjEtV2s1XzdIcVBWTA?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWhiWmlCQlBhenFCX0cxZ214dnE3UGJBangxOUt4NnRCVTNMRDF1OTVXZnZjQ0xnbmwtMjlQU3B3dWtPZUtfdTlDQnpsVk9vdjRqVTFDcXRFVFp2RU84Z1NhS1pDX19FSnhxRHRUM01nVUxraE0xWEJqdENXdVhxX3pnZlQwUVlqSmRfdFo0MnJ1ZE5IemJnMlRhdWp3eFNfYUFhekE0STI1NVRnanhjb29iZEZrNGlvZC0zMjEtV2s1XzdIcVBWTA?oc=5",
+      "guid": "CBMiyAFBVV95cUxPRWhiWmlCQlBhenFCX0cxZ214dnE3UGJBangxOUt4NnRCVTNMRDF1OTVXZnZjQ0xnbmwtMjlQU3B3dWtPZUtfdTlDQnpsVk9vdjRqVTFDcXRFVFp2RU84Z1NhS1pDX19FSnhxRHRUM01nVUxraE0xWEJqdENXdVhxX3pnZlQwUVlqSmRfdFo0MnJ1ZE5IemJnMlRhdWp3eFNfYUFhekE0STI1NVRnanhjb29iZEZrNGlvZC0zMjEtV2s1XzdIcVBWTA"
     }
   },
   "featured": {
-    "hero": "nasa_6c98b8d5",
+    "hero": "afp_1be75609",
     "stack": [
-      "japantimes_c582542a",
-      "googlenews_3e623ffd",
-      "googlenews_1d8ecc18"
+      "googlenews_799cb235",
+      "france24_289e58e8",
+      "abcau_cea1ba5d"
     ],
     "latest": [
+      "abcau_cea1ba5d",
+      "france24_289e58e8",
+      "googlenews_799cb235",
+      "nasa_6c98b8d5",
       "googlenews_1d8ecc18",
-      "googlenews_3e623ffd",
-      "japantimes_c582542a",
-      "pbs_0aa0aade",
-      "bangkokpost_63ef4622",
-      "bbc_04913b0c"
+      "googlenews_3e623ffd"
     ],
     "world": [
-      "japantimes_c582542a",
-      "bangkokpost_63ef4622",
-      "france24_a8df192f",
-      "irishtimes_793b54a8"
+      "afp_1be75609",
+      "france24_289e58e8",
+      "abcau_cea1ba5d",
+      "straitstimes_6d55f427"
     ]
   },
   "categoryIndex": {
     "News": [
+      "ap_941c4929",
+      "pbs_0aa0aade",
       "npr_e58e8634",
       "ap_65292d1c",
       "npr_811fac0d",
@@ -16032,23 +16034,22 @@
       "cjr_1b763727",
       "npr_1cb3699c",
       "ap_b17b938d",
-      "fullfact_0d6c6c8b",
-      "snopes_f5121936",
-      "ap_7e3ab47b"
+      "fullfact_0d6c6c8b"
     ],
     "World": [
+      "straitstimes_6d55f427",
+      "japantimes_c582542a",
+      "bangkokpost_63ef4622",
       "irishtimes_793b54a8",
       "france24_a8df192f",
       "irishtimes_a9313cbf",
       "bbc_c246ff5f",
       "bbc_516b8c20",
       "afp_c3916096",
-      "bangkokpost_e84660e2",
-      "abcau_2bc59948",
-      "reuters_adef1b22",
-      "dw_ed65ce08"
+      "bangkokpost_e84660e2"
     ],
     "Politics": [
+      "bbc_04913b0c",
       "bbc_3cee1ac9",
       "bbc_e9159127",
       "bbc_d24ab120",
@@ -16057,8 +16058,7 @@
       "bbc_b18748be",
       "bbc_71c3bd64",
       "bbc_1e04f4b5",
-      "bbc_396cb07e",
-      "bbc_eee70957"
+      "bbc_396cb07e"
     ],
     "Sports": [
       "googlenews_5996c2d1",
@@ -16109,7 +16109,7 @@
       "googlenews_12f532bf"
     ]
   },
-  "breaking": "Houthi attack kills two, injures dozens in Riyadh",
+  "breaking": "After U.S. Embassy Threat and Baghdad Arrests, Kataib Hezbollah Tells Fighters to Stand Down - Latin",
   "events": [
     {
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status - The Ne",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "Commanders keep playoff hopes alive by stunning Vikings with 17 unanswered point",
+    "Micron: My Main Bet Is On Physical AI By 2030 (NASDAQ:MU) - Seeking Alpha",
     "Houthi attack kills two, injures dozens in Riyadh",
-    "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-    "APOD: 2026 December 26 \u2013 Starry Night by Jean-Fran\u00e7ois Millet"
+    "Commanders keep playoff hopes alive by stunning Vikings with 17 unanswered point",
+    "After U.S. Embassy Threat and Baghdad Arrests, Kataib Hezbollah Tells Fighters t"
   ]
 }
