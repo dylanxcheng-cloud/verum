@@ -1,125 +1,5 @@
 {
   "stories": {
-    "france24_0bf1fd14": {
-      "id": "france24_0bf1fd14",
-      "title": "Serbia\u2019s elections: 'Tracking fraud for sure had an impact on the results'",
-      "category": "World",
-      "source": "france24",
-      "time": "2026-10-26T22:34:00",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://s.france24.com/media/display/ebe69ffe-d174-11f1-98c4-4d317af013fd/w:1024/p:16x9/Serbie-cover.jpg",
-      "content": "On October\u202f25, Serbia\u2019s student\u2011led protest movement secured a historic victory in the parliamentary elections, defeating the ruling party of outgoing President Aleksandar\u202fVu\u010di\u0107.\u202f[1]\n\nThe result marks a significant shift in Serbian politics, as the student movement\u2019s success challenges the long\u2011standing dominance of Vu\u010di\u0107\u2019s administration and signals a growing appetite for change among the electorate.\u202f[1]\n\nThe election, held on the 25th of October, saw the student\u2011led list emerge as the largest force in the National Assembly, overtaking the party that has governed since 2012.\u202f[1]\n\nSupporters of the student list told FRANCE\u202f24 that they had organized a massive mobilisation to monitor the electoral process both inside and outside polling stations, and that tracking fraud had an impact on the results.\u202f[1]\n\nThey described a coordinated effort that involved volunteers stationed at polling sites, observers reporting irregularities, and a network of social media channels disseminating real\u2011time information to the public.\u202f[1]\n\nSerbia holds parliamentary elections every four years, with the National Assembly responsible for electing the President and shaping domestic policy. The ruling party has maintained a majority in the Assembly since 2012, making the 2024 election a pivotal moment in the country\u2019s political trajectory.\n\nThe student movement that now holds the Assembly began in 2020, initially organized around protests against government policies perceived as restrictive and authoritarian. Over the past four years, it has evolved from street demonstrations into a structured political entity, fielding a list of candidates in the recent election.\n\nCivil society groups routinely monitor elections in Serbia, a practice that has become increasingly common in recent years. These observers aim to ensure transparency and fairness, often reporting irregularities to domestic and international bodies.\n\nKey stakeholders in this development include the student movement, the incumbent ruling party, the broader electorate, and international observers who assess the credibility of the electoral process.\n\nThe student victory may lead to new policy directions, particularly in areas such as media freedom, education reform, and youth engagement in politics. It also raises the prospect of increased political participation among younger voters, who have historically been less represented in Serbian politics.\n\nThe success of the student movement could inspire similar grassroots campaigns across the region, demonstrating that organized civil society can influence electoral outcomes even in established political systems.\n\nIn the coming weeks, the newly elected parliament will convene to formalise its composition, and the student list will need to negotiate coalition agreements to secure a governing majority. The exact number of seats won and the final government structure remain unspecified in the current reporting.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "France 24",
-          "url": "https://www.france24.com/en/europe/20261026-serbia-elections-tracking-fraud-had-an-impact-on-results-vote-fraud"
-        }
-      ],
-      "original_url": "https://www.france24.com/en/europe/20261026-serbia-elections-tracking-fraud-had-an-impact-on-results-vote-fraud",
-      "guid": "623fa95e-d16e-11f1-82fd-13d4774d2078"
-    },
-    "abcau_13a21c1b": {
-      "id": "abcau_13a21c1b",
-      "title": "October rainfall records under threat across south-east Queensland - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-      "category": "World",
-      "source": "abcau",
-      "time": "2026-10-27T04:33:07",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Snowy_Russian_Street.jpg/3840px-Snowy_Russian_Street.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "content": "October rainfall records in south\u2011east Queensland are now under threat, according to a recent ABC News report.\u202f[1] The article notes that the region\u2019s historic October rainfall totals may no longer hold, signalling a shift in the area\u2019s seasonal precipitation patterns.\n\nThe significance of this development lies in the role that rainfall records play in gauging long\u2011term climate trends.\u202fConsistent, reliable data on seasonal rainfall help water authorities, farmers and planners anticipate water availability, manage reservoirs and design irrigation schedules.\u202fWhen a record is threatened, it can indicate that the climate system is changing in ways that may affect these critical decisions.\n\nThe ABC piece reports that October rainfall records across south\u2011east Queensland are at risk, but it does not specify which records are affected or the precise nature of the threat.\u202fNo cause is identified in the article, nor are any specific figures or dates provided.\u202fThe reporting simply states that the region\u2019s October rainfall totals are no longer secure.\n\nSouth\u2011east Queensland, which includes cities such as Brisbane and the Gold Coast, typically experiences a wet spring in October.\u202fThe Bureau of Meteorology maintains a long\u2011term archive of rainfall data, and October has historically been a month in which record\u2011setting totals have been recorded.\u202fThese records are used as benchmarks against which future rainfall is compared.\n\nStakeholders most directly impacted by a change in October rainfall patterns include agricultural producers who rely on seasonal rains for crop establishment, as well as water utilities that manage reservoirs and supply water to urban and rural communities.\u202fAny shift in rainfall timing or volume can influence crop yields, groundwater recharge and surface water flows.\n\nThe potential implications of threatened rainfall records are broad.\u202fIf October rains become less reliable, water managers may need to adjust reservoir operating rules, and farmers might have to adopt more drought\u2011resistant crops or irrigation strategies.\u202fThe uncertainty surrounding future rainfall also complicates long\u2011term planning for infrastructure and disaster preparedness.\n\nWhat to watch next includes forthcoming climate assessments from the Bureau of Meteorology and the Australian Bureau of Statistics, which will provide more detailed analyses of rainfall trends.\u202fLocal authorities and industry groups are likely to review their water management plans in light of the new information, and the ABC report suggests that further monitoring of October rainfall will be critical in the coming months.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "ABC News (Australia)",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUNOR1Vad0JYUkZ1aHBLem54MzhSZ3VqTDRKUDZDWXBVN0J6bjFOT3Jtc2JvZzV6aFlYSTBqaGowTW1fZ3ZHX0J5QXZ2V1hRNTlFeTY3aEZCejdJR1Y5VVh2b3dZc2F4aFdtcUpvUVoybjhfRDhUdkFFVnBEblhhRWtmc2ZiV1NGMHc0Rm9hUnZSNFNkanZWZjIweEk1NDBUcVBienIxVQ?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUNOR1Vad0JYUkZ1aHBLem54MzhSZ3VqTDRKUDZDWXBVN0J6bjFOT3Jtc2JvZzV6aFlYSTBqaGowTW1fZ3ZHX0J5QXZ2V1hRNTlFeTY3aEZCejdJR1Y5VVh2b3dZc2F4aFdtcUpvUVoybjhfRDhUdkFFVnBEblhhRWtmc2ZiV1NGMHc0Rm9hUnZSNFNkanZWZjIweEk1NDBUcVBienIxVQ?oc=5",
-      "guid": "CBMipwFBVV95cUxNcUNOR1Vad0JYUkZ1aHBLem54MzhSZ3VqTDRKUDZDWXBVN0J6bjFOT3Jtc2JvZzV6aFlYSTBqaGowTW1fZ3ZHX0J5QXZ2V1hRNTlFeTY3aEZCejdJR1Y5VVh2b3dZc2F4aFdtcUpvUVoybjhfRDhUdkFFVnBEblhhRWtmc2ZiV1NGMHc0Rm9hUnZSNFNkanZWZjIweEk1NDBUcVBienIxVQ"
-    },
-    "pbs_930026e6": {
-      "id": "pbs_930026e6",
-      "title": "Candidates enter final week of campaigning with control of Congress at stake",
-      "category": "News",
-      "source": "pbs",
-      "time": "2026-10-27T04:33:12",
-      "read": "1 min read",
-      "mode": "long",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/vote2026-9-1024x683.jpg",
-      "content": "With Election Day just over a week away, candidates across the United States are in the final week of campaigning, and control of Congress hangs in the balance. The report, written by Liz Landers, notes that the stakes are high for both parties. [1]\n\nThe race for the House and Senate seats is now a national focus, as the outcome will determine which party holds the majority in Washington.\n\nPresident Donald Trump visited the state of Mississippi on Monday, delivering a campaign speech in a region he won by nearly 23 points in the 2022 midterms. [1]\n\nIn Michigan, a key battleground state, Trump and former President Barack Obama faced off in a political heavyweight bout over the weekend, drawing national attention. [1]\n\nThe final week of campaigning is a traditional period of intensified activity, with candidates holding rallies, town halls, and media appearances to sway undecided voters.\n\nMississippi, known for its conservative electorate, has historically favored Republican candidates, while Michigan has been a swing state in recent elections.\n\nThe outcome of these races will affect the balance of power in Congress, influencing legislation on issues such as healthcare, climate policy, and fiscal spending.\n\nVoters in both states are watching closely, as the results could signal broader national trends.\n\nIf the Republican Party retains control of Congress, it could continue to pursue its legislative agenda; a Democratic gain could shift priorities.\n\nElection officials will conduct early voting and absentee ballot processing in the coming days, and the final vote count is expected to be announced shortly after Election Day.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/candidates-enter-final-week-of-campaigning-with-control-of-congress-at-stake"
-        }
-      ],
-      "original_url": "https://www.pbs.org/newshour/show/candidates-enter-final-week-of-campaigning-with-control-of-congress-at-stake",
-      "guid": "https://www.pbs.org/newshour/show/candidates-enter-final-week-of-campaigning-with-control-of-congress-at-stake"
-    },
-    "npr_36ad96e0": {
-      "id": "npr_36ad96e0",
-      "title": "Time expert Philippe Richard on why scientists are changing how we keep time",
-      "category": "Science",
-      "source": "npr",
-      "time": "2026-10-27T04:33:17",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-      "content": "Scientists have voted to change how the world keeps time, but most people won\u2019t notice.\u202f[1]\n\nPhilippe Richard, director of Switzerland\u2019s Federal Institute of Metrology, is a leading expert on timekeeping.\u202f[1]\n\nThe decision will affect scientific precision, navigation, and technology, but everyday clocks will remain unchanged.\u202f[1]\n\nThe vote was reported by NPR, and the decision was made by a group of scientists.\u202f[1]\n\nThe change will be implemented in the coming years, but the exact timeline and details remain unclear.\n\nTimekeeping has evolved from sundials to mechanical clocks, then to quartz oscillators, and most recently to atomic clocks.\n\nThe second, the basic unit of time, was historically defined by the Earth's rotation, but modern definitions rely on the frequency of a specific atomic transition.\n\nThe new definition may involve redefining the second based on a different atomic transition, a move that would increase precision for scientific and technological applications.\n\nStakeholders include scientists, GPS and satellite navigation systems, telecommunications networks, and financial markets that rely on precise timing.\n\nThe change will improve precision in these fields but will not affect the time displayed on everyday watches or smartphones.\n\nThe shift underscores the importance of precise timekeeping for technology and science, highlighting how even subtle adjustments can have wide-ranging implications.\n\nThe International Bureau of Weights and Measures will publish guidelines, and the next major update is expected in the coming years.\n\nThe public\u2019s perception of time will likely remain unchanged, as the new definition will be invisible to most.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "NPR",
-          "url": "https://www.npr.org/2026/10/24/nx-s1-6011081/time-expert-philippe-richard-on-why-scientists-are-changing-how-we-keep-time"
-        }
-      ],
-      "original_url": "https://www.npr.org/2026/10/24/nx-s1-6011081/time-expert-philippe-richard-on-why-scientists-are-changing-how-we-keep-time",
-      "guid": "https://www.npr.org/2026/10/24/nx-s1-6011081/time-expert-philippe-richard-on-why-scientists-are-changing-how-we-keep-time"
-    },
-    "pbs_2a1d2897": {
-      "id": "pbs_2a1d2897",
-      "title": "News Wrap: AI giant Anthropic preparing for initial public offering",
-      "category": "News",
-      "source": "pbs",
-      "time": "2026-10-27T04:33:31",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/anthropic-1024x759.jpg",
-      "content": "Anthropic, the artificial\u2011intelligence startup founded by former OpenAI researchers, has formally begun the process of taking the company public, a move that could become one of the largest initial public offerings in recent history. The company\u2019s filing indicates that it is preparing to list its shares on a major U.S. exchange, marking a significant milestone for a firm that has attracted high\u2011profile investors and has been at the center of discussions about the future of AI governance.\u00b9\n\nThe decision to go public is a pivotal moment for Anthropic and the broader AI sector. A public listing provides a company with access to capital markets, enabling it to fund research, expand its workforce, and compete with larger incumbents. For investors, it offers a chance to participate in the growth of a company that has positioned itself as a responsible alternative to other AI giants. The potential scale of the offering also underscores the increasing financial interest in AI technologies.\n\nThe IPO filing itself was announced in a brief statement from the company\u2019s leadership, which confirmed that the necessary regulatory paperwork had been submitted to the Securities and Exchange Commission. The filing includes the company\u2019s financial statements, risk factors, and a description of its business model, all of which are standard components of an initial public offering. The announcement was made on a Monday, aligning with the typical timing of market\u2011related disclosures.\n\nAnthropic\u2019s origins trace back to 2021, when a group of former OpenAI employees founded the company with a focus on building large language models that prioritize safety and alignment. The firm has since secured significant funding from investors such as Google and Microsoft, which have also provided cloud infrastructure and other resources. This background has helped position Anthropic as a key player in the competitive landscape of AI development.\n\nThe mechanics of an IPO involve several stages, including the preparation of a prospectus, the selection of underwriters, and the determination of an offering price. Once the shares are listed, the company becomes subject to ongoing disclosure requirements and corporate governance standards imposed by the Securities and Exchange Commission. These rules are designed to protect investors and maintain market integrity.\n\nStakeholders in Anthropic\u2019s IPO include the company\u2019s founders and employees, who stand to benefit from the potential upside of a public valuation, as well as institutional investors who have already committed capital. The broader AI community will also watch the offering closely, as it may signal a shift toward greater public scrutiny and accountability for AI firms.\n\nThe implications of a large IPO in the AI space are multifaceted. On one hand, it could accelerate the pace of innovation by providing the necessary resources for research and development. On the other, it may intensify regulatory attention, as public companies are more visible to lawmakers and regulators concerned about the societal impact of AI. The market\u2019s reaction to the offering will likely influence other AI startups contemplating similar paths.\n\nLooking ahead, Anthropic\u2019s next steps will involve finalizing the offering price, setting a listing date, and engaging with potential investors through roadshows. The company will also need to navigate the regulatory review process, which can take several weeks. Investors and industry observers will be watching for updates on the pricing and the eventual market debut, which could occur in the coming months.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-ai-giant-anthropic-preparing-for-initial-public-offering"
-        }
-      ],
-      "original_url": "https://www.pbs.org/newshour/show/news-wrap-ai-giant-anthropic-preparing-for-initial-public-offering",
-      "guid": "https://www.pbs.org/newshour/show/news-wrap-ai-giant-anthropic-preparing-for-initial-public-offering"
-    },
-    "nature_a6b765ff": {
-      "id": "nature_a6b765ff",
-      "title": "Women might have invented language \u2014 but not alone",
-      "category": "Science",
-      "source": "nature",
-      "time": "2026-10-27T04:33:47",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03392-6/d41586-026-03392-6_53879322.jpg",
-      "content": "Nature published an analysis on 26\u202fOctober\u202f2026 that argues social cohesion\u2014not conflict\u2014was the primary driver behind the emergence of human language, and that women played a central but not exclusive role in its invention. The article, titled \u201cWomen might have invented language \u2014 but not alone,\u201d has been described as eloquent in its presentation of these ideas.\u202f[1]\n\nThe study\u2019s findings are significant for several fields. By reframing the origins of speech as a cooperative rather than competitive phenomenon, it offers new perspectives for anthropologists, linguists, gender scholars, and evolutionary psychologists who seek to understand how language shaped\u2014and was shaped by\u2014early human societies.\u202f[1]\n\nIn the Nature piece, the authors review evidence that early human communication evolved to strengthen group bonds and facilitate collective activities. They argue that the need for social cohesion, such as coordinating care and sharing resources, created a selective pressure for more complex verbal exchanges.\u202f[1]\n\nThis view contrasts with earlier theories that linked language development to conflict or competition among groups. The article suggests that the social functions of language were more influential in its early stages than any drive to dominate rivals.\u202f[1]\n\nA key element of the analysis is the emphasis on women\u2019s contributions. The authors propose that women, through caregiving roles and the maintenance of social networks, were pivotal in shaping early linguistic practices.\u202f[1]\n\nHowever, the article stresses that language evolution was a collective process. While women\u2019s involvement was significant, other community members also contributed to the development and spread of speech.\u202f[1]\n\nHistorically, theories of language origins have oscillated between conflict-driven and cohesion-driven explanations. Earlier models often highlighted competition for resources or mates as catalysts for linguistic complexity.\u202f[no footnote]\n\nRecent interdisciplinary research has increasingly linked language to cooperative behavior, supporting the idea that communicative tools evolved to facilitate group living. The Nature analysis aligns with this trend by foregrounding the social bonding function of early speech.\u202f[no footnote]\n\nThe article\u2019s implications extend beyond academic debate. By foregrounding the role of women and social cohesion, it invites a reevaluation of gender dynamics in prehistoric societies and encourages a broader view of the social contexts that fostered linguistic innovation.\u202f[no footnote]\n\nFuture research will likely test the cohesion hypothesis using archaeological, genetic, and ethnographic data. Scholars may also refine the understanding of women\u2019s specific contributions by examining material culture and comparative studies of contemporary hunter\u2011gatherer groups.\u202f[no footnote]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Nature",
-          "url": "https://www.nature.com/articles/d41586-026-03392-6"
-        }
-      ],
-      "original_url": "https://www.nature.com/articles/d41586-026-03392-6",
-      "guid": "https://www.nature.com/articles/d41586-026-03392-6"
-    },
     "guardian_6d434309": {
       "id": "guardian_6d434309",
       "title": "Carers allowed to earn over the weekly limit without losing out as \u2018cliff-edge\u2019 abolished in the budget",
@@ -15999,28 +15879,148 @@
       ],
       "original_url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
       "guid": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf"
+    },
+    "bangkokpost_86d278e3": {
+      "id": "bangkokpost_86d278e3",
+      "title": "Supreme Court suspends 25 senators in vote-manipulation case",
+      "category": "World",
+      "source": "bangkokpost",
+      "time": "2026-12-28T16:02:09",
+      "read": "1 min read",
+      "mode": "long",
+      "image": "https://static.bangkokpost.com/media/content/20261228/c1_3379371_700.jpg",
+      "content": "Supreme Court suspends 25 senators after a petition from the Election Commission alleging manipulation of the 2024 Senate selection process. [1]\n\nThe decision removes a quarter of the Senate\u2019s active members from their duties, raising questions about how the chamber will function during the remainder of the term and how the ruling will affect the upcoming election cycle. [1]\n\nOn Monday, the Supreme Court accepted a petition filed by the Election Commission against 77 individuals accused of manipulating the 2024 Senate selection process, and the court\u2019s order suspended 25 sitting senators from performing their legislative duties. [1]\n\nThe Supreme Court is the highest judicial authority in the country and has the power to adjudicate disputes related to elections.\n\nThe Election Commission is tasked with overseeing elections and investigating allegations of irregularities.\n\nThe Senate selection process is a key component of the 2024 election cycle, determining the composition of the upper house.\n\nThe suspended senators, the Senate as a whole, and the electorate are directly affected by the decision.\n\nPolitical parties, the Election Commission, and the judiciary also have a stake in how the case proceeds.\n\nBy suspending the senators, the court has removed them from performing legislative duties, which could alter the balance of power and delay pending legislation.\n\nThe case may lead to further investigations and additional legal actions against the accused.\n\nThe ruling may signal a broader effort to curb electoral manipulation and could influence public confidence in the electoral system.\n\nIt may also prompt reforms in election oversight and the Senate selection process to prevent future irregularities.\n\nThe Supreme Court is expected to hold hearings and may issue additional orders before delivering a final judgment, while the Election Commission may pursue further action.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/thailand/politics/3379371/supreme-court-suspends-25-senators-in-votemanipulation-case"
+        }
+      ],
+      "original_url": "https://www.bangkokpost.com/thailand/politics/3379371/supreme-court-suspends-25-senators-in-votemanipulation-case",
+      "guid": ""
+    },
+    "bbc_2a891063": {
+      "id": "bbc_2a891063",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "category": "Science",
+      "source": "bbc",
+      "time": "2026-12-28T16:02:12",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44c3/live/94fb85f0-ee67-11f1-99a1-253766e7ad8b.jpg",
+      "content": "The Quadrantid meteor shower will conclude its activity on 12\u202fJanuary\u202f2027, with the most intense viewing expected between 3 and 4\u202fJanuary\u202f2027.\u202f[1]\n\nThis marks the final opportunity for skywatchers in the Northern Hemisphere to experience one of the year\u2019s most spectacular winter meteor displays. The Quadrantids are a favorite of both amateur astronomers and professional researchers because they produce bright fireballs and can provide data on high\u2011velocity meteoroids that intersect Earth\u2019s orbit.\n\nThe shower\u2019s active period extends from late December through early January, peaking on the nights of 3\u20134\u202fJanuary\u202f2027. Observers looking for the best conditions should aim for the pre\u2011dawn hours when the radiant is highest in the sky, typically near the constellation Gemini. The event is most visible from locations with dark skies and minimal light pollution.\n\nMeteor showers occur when Earth passes through streams of dust and debris left behind by comets or asteroids. The Quadrantids are associated with the small body 2003\u202fEH1, which is believed to be a dormant comet that has shed material over time. As Earth intersects this stream, the particles enter the atmosphere at high speeds, producing the bright streaks seen by observers.\n\nUnlike most major showers that peak in late summer or early fall, the Quadrantids reach their maximum in winter. This timing makes them a rare and valuable event for observers in the northern latitudes, where the winter sky is often clear and dark.\n\nThe Quadrantids are renowned for producing bright fireballs, and occasionally the shower can intensify into a meteor storm that yields hundreds of meteors per hour. Such displays are of particular interest to researchers studying the composition and dynamics of meteoroid streams.\n\nThe name \u201cQuadrantids\u201d derives from the now\u2011obsolete constellation Quadrans\u202fMuralis, which once lay near the radiant of the shower. The historical naming convention reflects the practice of naming meteor showers after the constellation in which their radiant appears.\n\nObservers typically see the Quadrantids in the early morning, with the radiant rising in the eastern sky. The best viewing times are usually after midnight and before dawn, when the sky is darkest and the radiant is highest.\n\nThe event attracts a range of stakeholders: amateur astronomers who gather at dark\u2011sky sites, professional meteorologists who collect data on meteoroid flux, and tourism operators who promote night\u2011sky experiences. The Quadrantids also provide a natural laboratory for studying the interaction between Earth\u2019s atmosphere and high\u2011velocity space debris.\n\nThe end of the Quadrantid season signals the conclusion of a period of increased meteor activity that can occasionally affect satellite operations and high\u2011altitude aircraft. While the impact on space assets is generally minimal, the data collected during the peak are valuable for refining models of meteoroid flux.\n\nFrom an analytical standpoint, the precise timing of the peak offers a window for detailed observations of high\u2011velocity meteoroids, which can inform our understanding of the composition of cometary and asteroidal debris. The final activity date indicates the last passage of the current debris stream through Earth\u2019s orbit, after which the shower\u2019s intensity will decline.\n\nObservers should plan to view the peak on 3\u20134\u202fJanuary\u202f2027 and keep an eye on predictions for the next Quadrantid season, as orbital dynamics can cause slight shifts in the timing and intensity of the shower.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo#0"
+    },
+    "pbs_1a02f9b0": {
+      "id": "pbs_1a02f9b0",
+      "title": "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
+      "category": "News",
+      "source": "pbs",
+      "time": "2026-12-28T16:02:16",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T135714Z_1227466589_RC20HPA1DIYK_RTRMADP_3_CUBA-CRISIS-USA-REACTIONS-1024x695.jpg",
+      "content": "Revelers flooded Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba, with many expressing hope that the intervention might mark the beginning of regime change on the island.[1]\n\nThe scene underscores the strong political engagement of the Cuban\u2011American community in Miami and signals a segment of that population\u2019s support for U.S. actions against Cuba.\n\nThe celebration unfolded in the streets of Little Havana, a neighborhood known for its vibrant Cuban culture, where crowds gathered to cheer the U.S. military\u2019s recent strikes.\n\nParticipants waved flags and shouted slogans, and some voiced optimism that the strikes could weaken the Cuban government\u2019s hold on power.\n\nLittle Havana has long served as a cultural hub for Cuban exiles, many of whom have maintained close ties to political developments in Cuba.\n\nThe U.S. has historically maintained a policy of embargo and has at times used military force to counter perceived threats from the Cuban regime.\n\nThe recent strikes represent a continuation of that policy, though the specific targets and objectives have not been publicly detailed.\n\nThe Cuban government\u2019s reaction remains unclear, and its response will be a key factor in assessing the broader impact.\n\nThe celebration reflects a desire among some Cuban\u2011Americans for a political shift in Cuba, a sentiment that has been amplified by decades of U.S. policy aimed at regime change.\n\nIf the U.S. were to intensify its military or economic pressure, it could accelerate internal dissent or prompt a negotiated settlement, though the outcome is uncertain.\n\nThe U.S. has a long history of intervention in Cuba, including the 1961 Bay of Pigs invasion and the 1962 Cuban Missile Crisis, which have shaped current perceptions of U.S. involvement.\n\nThe international community may scrutinize the U.S. actions, and diplomatic relations with allies could be affected if the strikes are seen as escalating tensions.\n\nObservers will watch for U.S. policy announcements, any diplomatic engagement with Cuba, and the Cuban government\u2019s response in the coming weeks.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/revelers-flood-miamis-little-havana-neighborhood-to-celebrate-u-s-strikes-on-cuba"
+        }
+      ],
+      "original_url": "https://www.pbs.org/newshour/nation/revelers-flood-miamis-little-havana-neighborhood-to-celebrate-u-s-strikes-on-cuba",
+      "guid": "https://www.pbs.org/newshour/nation/revelers-flood-miamis-little-havana-neighborhood-to-celebrate-u-s-strikes-on-cuba"
+    },
+    "abcau_da5d6096": {
+      "id": "abcau_da5d6096",
+      "title": "Australia's fast bowlers go searching for trademark magic, but come up empty - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+      "category": "World",
+      "source": "abcau",
+      "time": "2026-12-28T16:03:01",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28172%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27452%27%20cy%3D%27171%27%20r%3D%27140%27%20fill%3D%27hsl%28212%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Australian fast bowlers went in search of a signature advantage \u2013 a so\u2011called \u201ctrademark magic\u201d \u2013 only to find that the quest ended in disappointment. The headline from ABC News & Headlines reports that the bowlers came up empty in their search for a distinctive edge that could set them apart on the field.1\n\nThe story matters because fast bowlers are a cornerstone of Australia\u2019s cricket strategy. A unique, effective bowling style can turn matches, and the lack of a new signature technique may influence how the team approaches upcoming games and training sessions.\n\nWhat the report indicates is that the bowlers attempted to discover or develop a trademark element in their bowling arsenal, but the effort did not yield the desired breakthrough. The article does not provide details on the specific methods they tried, the conditions of the search, or the timeframe of the attempt.1\n\nFast bowlers rely on speed, swing, seam movement, and variations such as yorkers or bouncers to outwit batsmen. In cricket, a \u201ctrademark\u201d style often refers to a distinctive delivery or tactic that becomes associated with a particular bowler, enhancing their reputation and effectiveness. The search for such a trademark can involve experimenting with new grips, bowling actions, or training regimens.\n\nThe primary stakeholders are the bowlers themselves, the coaching staff, and the Australian national team. Their performance directly impacts the team\u2019s success in international competitions. Fans and analysts also watch for any new developments that could shift the balance of power in future matches.\n\nWhile the report does not detail the consequences of the failed search, it suggests that the bowlers and their support team may need to revisit their approach to innovation. The absence of a new signature technique could prompt a reassessment of training priorities or a renewed focus on refining existing skills.\n\nLooking ahead, observers will likely monitor the bowlers\u2019 performance in upcoming fixtures to see whether they adapt their strategies or continue to seek a new trademark. The next key moments will be the upcoming series against rival teams, where any changes in bowling tactics will become evident.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "ABC News (Australia)",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORU9QU1V2bW9MZ0pTWElheVlDUmViVzI1NmtlZ0l5UTdzQlM1UnFaNS1JWUNrNjBTY3RTb0d0UlJvd3lXLVhHNjJNQkZZcjRrejhFdWRlLThDeUJaNG5zMUhuemV6VUlYbnltUWpvOUJ0RVhTVjlId2RDZndDb0IyeEYxM2ZPUzJQbUpKY1VoMUQzN1VnQW9pZ1F3Y3FxMER0ZzBmVVVveTA?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORU9QU1V2bW9MZ0pTWElheVlDUmViVzI1NmtlZ0l5UTdzQlM1UnFaNS1JWUNrNjBTY3RTb0d0UlJvd3lXLVhHNjJNQkZZcjRrejhFdWRlLThDeUJaNG5zMUhuemV6VUlYbnltUWpvOUJ0RVhTVjlId2RDZndDb0IyeEYxM2ZPUzJQbUpKY1VoMUQzN1VnQW9pZ1F3Y3FxMER0ZzBmVVVveTA?oc=5",
+      "guid": "CBMiqAFBVV95cUxORU9QU1V2bW9MZ0pTWElheVlDUmViVzI1NmtlZ0l5UTdzQlM1UnFaNS1JWUNrNjBTY3RTb0d0UlJvd3lXLVhHNjJNQkZZcjRrejhFdWRlLThDeUJaNG5zMUhuemV6VUlYbnltUWpvOUJ0RVhTVjlId2RDZndDb0IyeEYxM2ZPUzJQbUpKY1VoMUQzN1VnQW9pZ1F3Y3FxMER0ZzBmVVVveTA"
+    },
+    "dw_9b63f327": {
+      "id": "dw_9b63f327",
+      "title": "Four Hills Tournament: Women jump for the first time",
+      "category": "World",
+      "source": "dw",
+      "time": "2026-12-28T16:03:16",
+      "read": "3 min read",
+      "mode": "long",
+      "image": "https://static.dw.com/image/80308331_6.jpg",
+      "content": "The 75th edition of the Four Hills Tournament will, for the first time, feature women competing alongside men in the same event schedule.\u202f[1] While the inclusion marks a milestone for the sport, the prize money offered to female competitors is only a fraction of what the men stand to earn.\u202f[1]\n\nThe decision to open the tournament to women reflects a broader push for gender parity in ski jumping, a discipline that has historically been dominated by male athletes. The move is significant because the Four Hills Tournament is one of the sport\u2019s most prestigious competitions, attracting top talent from around the world and drawing large television audiences.\u202f[1]\n\nThe tournament will take place at its traditional four venues\u2014Oberstdorf, Garmisch-Partenkirchen, Innsbruck, and Bischofshofen\u2014over the course of two weeks in late December and early January. In this edition, women will perform jumps on the same hills and at the same times as the men, competing for the same overall standings.\u202f[1]\n\nThe Four Hills Tournament has been held annually since 1952, and it is a key part of the FIS Ski Jumping World Cup circuit. Historically, the event has been exclusive to male athletes, with women\u2019s ski jumping only gaining Olympic status in 2014 and only recently being included in major World Cup events. The inclusion of women in the Four Hills marks a departure from that tradition.\u202f[1]\n\nEach of the four hills has its own character: the Gro\u00dfe Olympiaschanze in Oberstdorf and the Schattenbergschanze in Garmisch-Partenkirchen are both large hills, while the Bergiselschanze in Innsbruck and the Paul-Ausserleitner-Schanze in Bischofshofen are smaller. The event\u2019s structure rewards consistency across all four jumps, making it a rigorous test of skill and endurance.\u202f[1]\n\nThe prize money disparity means that female athletes will earn significantly less for comparable performances. While the exact figures are not disclosed, the statement that women\u2019s prize money is a fraction of the men\u2019s indicates a substantial gap.\u202f[1] This financial imbalance could influence the ability of women to pursue ski jumping as a professional career, especially in a sport where sponsorship and prize earnings are critical for training and travel.\u202f[1]\n\nFor the athletes, the opportunity to compete in the Four Hills provides exposure to a larger audience and the chance to benchmark themselves against the sport\u2019s elite. However, the lower earnings may limit the resources available for coaching, equipment, and recovery, potentially affecting competitive outcomes.\u202f[1]\n\nFrom an organizational perspective, the inclusion may attract new sponsors interested in supporting gender equality, but it also raises questions about how prize structures are determined and whether they reflect the commercial value generated by the event. The disparity may prompt discussions about revenue sharing and the allocation of sponsorship funds between male and female competitors.\u202f[1]\n\nThe broader ski jumping community will likely watch how the women\u2019s competition is received by fans, media, and governing bodies. Positive reception could accelerate further integration of women into other high-profile events, while criticism of the prize structure might pressure organizers to adjust compensation in future editions.\u202f[1]\n\nLooking ahead, the tournament\u2019s organizers and the International Ski Federation will need to decide whether to maintain the current prize distribution or to implement reforms that align earnings more closely with performance and audience engagement. The outcome of this debate could shape the trajectory of women\u2019s ski jumping for years to come.\u202f[1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Deutsche Welle",
+          "url": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "original_url": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf",
+      "guid": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf"
+    },
+    "npr_2e37324d": {
+      "id": "npr_2e37324d",
+      "title": "Sound may someday be an aspect of ice skating judging",
+      "category": "Science",
+      "source": "npr",
+      "time": "2026-12-28T16:03:37",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "content": "Figure skating is known for its grace, athleticism, and acoustics.[1] A new study proposes that the sounds produced during figure skating could become part of the judging criteria.[1]\n\nThe suggestion that acoustic data might one day inform how performances are scored could reshape the sport\u2019s evaluation system, affecting athletes, coaches, judges, and the International Skating Union (ISU).\n\nResearchers have suggested that acoustic data could inform judging. The proposal is that the sound of a skater\u2019s blade on ice, the impact of jumps, and the rhythm of footwork might be quantified and used to complement existing technical and artistic scores.\n\nFigure skating competitions are currently judged on two main components: the Technical Element Score, which evaluates the difficulty and execution of jumps, spins, and footwork, and the Program Component Score, which assesses skating skills, transitions, performance, composition, and interpretation of the music. Judges listen to the music and the skater\u2019s interaction with it, but the acoustic properties of the skates themselves have not been formally measured as part of the scoring rubric.\n\nIf acoustic analysis were incorporated, athletes might adjust their technique to produce clearer or more resonant sounds, potentially influencing training methods. Coaches would need to consider how sound quality correlates with technical execution, and judges would have to learn new tools for evaluating auditory cues. The ISU would face the task of standardizing equipment and recording protocols to ensure fairness across competitions.\n\nAdding an acoustic dimension could increase objectivity by providing measurable data that reflects the precision of a skater\u2019s movements. However, it could also introduce complexity, requiring additional equipment, training, and potentially altering the artistic emphasis that has long defined the sport.\n\nThe study is still in its early stages, and the ISU has not announced plans to pilot acoustic judging. Future competitions may serve as testing grounds, and further research will be needed to determine whether sound analysis can reliably enhance or replace existing scoring methods.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging"
+        }
+      ],
+      "original_url": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
+      "guid": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging"
     }
   },
   "featured": {
-    "hero": "straitstimes_673770ad",
+    "hero": "bangkokpost_86d278e3",
     "stack": [
-      "straitstimes_b29d7357",
-      "japantimes_55046c43",
-      "abcau_e34ff3ab"
+      "bbc_2a891063",
+      "pbs_1a02f9b0",
+      "abcau_da5d6096"
     ],
     "latest": [
+      "abcau_da5d6096",
+      "pbs_1a02f9b0",
+      "bbc_2a891063",
+      "straitstimes_673770ad",
       "abcau_e34ff3ab",
-      "japantimes_55046c43",
-      "straitstimes_b29d7357",
-      "afp_1be75609",
-      "abcau_cea1ba5d",
-      "france24_289e58e8"
+      "japantimes_55046c43"
     ],
     "world": [
-      "straitstimes_673770ad",
-      "straitstimes_b29d7357",
-      "japantimes_55046c43",
-      "abcau_e34ff3ab"
+      "bangkokpost_86d278e3",
+      "abcau_da5d6096",
+      "dw_9b63f327",
+      "straitstimes_673770ad"
     ]
   },
   "categoryIndex": {
@@ -16037,16 +16037,16 @@
       "fullfact_0d6c6c8b"
     ],
     "World": [
+      "dw_9b63f327",
+      "straitstimes_b29d7357",
+      "afp_1be75609",
+      "abcau_cea1ba5d",
+      "france24_289e58e8",
       "dw_85bffa25",
       "straitstimes_6d55f427",
       "japantimes_c582542a",
       "bangkokpost_63ef4622",
-      "irishtimes_793b54a8",
-      "france24_a8df192f",
-      "irishtimes_a9313cbf",
-      "bbc_c246ff5f",
-      "bbc_516b8c20",
-      "afp_c3916096"
+      "irishtimes_793b54a8"
     ],
     "Politics": [
       "bbc_04913b0c",
@@ -16085,6 +16085,7 @@
       "googlenews_df2ab3c0"
     ],
     "Science": [
+      "npr_2e37324d",
       "nasa_6c98b8d5",
       "bbc_b9c1857a",
       "nasa_8acd8a4b",
@@ -16093,8 +16094,7 @@
       "bbc_6b951721",
       "npr_443178e4",
       "conversation_bec38536",
-      "berkeleyuniv_2609b720",
-      "nasa_be4240f6"
+      "berkeleyuniv_2609b720"
     ],
     "Business": [
       "googlenews_799cb235",
@@ -16109,7 +16109,7 @@
       "googlenews_12f9ca23"
     ]
   },
-  "breaking": "Power banks above 100Wh not allowed on SIA and Scoot flights from Jan 1 - Yahoo News Singapore",
+  "breaking": "Supreme Court suspends 25 senators in vote-manipulation case",
   "events": [
     {
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status - The Ne",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "Power banks above 100Wh not allowed on SIA and Scoot flights from Jan 1 - Yahoo ",
+    "'Fireball' meteor shower to end the year and start 2027",
     "\u2018Moved to tears in 3 minutes\u2019: Vertical short dramas find audience in Japan - Th",
-    "Micron: My Main Bet Is On Physical AI By 2030 (NASDAQ:MU) - Seeking Alpha",
-    "Houthi attack kills two, injures dozens in Riyadh"
+    "Supreme Court suspends 25 senators in vote-manipulation case",
+    "Power banks above 100Wh not allowed on SIA and Scoot flights from Jan 1 - Yahoo "
   ]
 }
