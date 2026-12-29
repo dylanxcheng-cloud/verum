@@ -1,105 +1,5 @@
 {
   "stories": {
-    "googlenews_9d35c2b8": {
-      "id": "googlenews_9d35c2b8",
-      "title": "Stock Market Today: Dow stays flat, Nasdaq and S&P 500 surge as oil prices fall and chip stocks bounce - MarketWatch",
-      "category": "Business",
-      "source": "googlenews",
-      "time": "2026-10-27T17:49:23",
-      "read": "3 min read",
-      "mode": "long",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28244%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27364%27%20cy%3D%27220%27%20r%3D%27140%27%20fill%3D%27hsl%28284%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
-      "content": "The Dow Industrial Average finished the day unchanged, while the Nasdaq Composite and the S&P\u202f500 posted gains that pushed the broader market higher. The rally was largely driven by a rebound in chip stocks and a decline in oil prices, with semiconductor names leading the technology sector and artificial\u2011intelligence\u2011related shares helping to buoy investor sentiment.\n\nThese movements matter because they signal how commodity prices, technology earnings, and monetary policy expectations are interacting in the current market environment. Investors are watching the indices for clues about the health of the economy, while companies in the tech and energy sectors are gauging how their stocks will perform in the coming earnings season and in light of the Federal Reserve\u2019s next policy decision.\n\nThe Dow Industrial Average closed the session flat, showing no net change in value.\n\nThe Nasdaq Composite and the S&P\u202f500 both recorded gains, with the Nasdaq posting a larger percentage rise.\n\nOil prices fell during the day, easing from earlier highs.\n\nChip stocks bounced for a second consecutive day, adding momentum to the technology sector.\n\nSemiconductor names led the tech sector higher, outperforming many of their peers.\n\nArtificial\u2011intelligence\u2011related stocks maintained momentum as investors anticipated key earnings reports from major tech firms.\n\nThe Federal Reserve\u2019s upcoming decision on monetary policy was a key backdrop to the market\u2019s performance.\n\nBroadcom and other AI\u2011related stocks helped support the market, providing a lift to the technology index.\n\nThe Dow is a price\u2011weighted index that tracks 30 large, publicly traded companies in the United States. The Nasdaq Composite is a market\u2011cap\u2011weighted index that includes more than 3,000 companies, many of which are technology\u2011focused. The S&P\u202f500 is a market\u2011cap\u2011weighted index of 500 large\u2011cap U.S. stocks and is often used as a benchmark for overall market performance.\n\nOil prices influence the market through their impact on corporate earnings, inflation expectations, and consumer spending. A decline in oil prices can reduce input costs for many businesses and lower inflationary pressure, which often supports equity valuations.\n\nChip stocks, particularly those involved in semiconductor manufacturing and design, have become a barometer for technology demand. Their performance can reflect broader trends in consumer electronics, automotive, and data\u2011center growth.\n\nArtificial\u2011intelligence\u2011related shares have attracted significant investor attention in recent months, as advances in machine learning and large\u2011language models have raised expectations for future revenue streams in software and hardware companies.\n\nInvestors in the technology sector are closely monitoring earnings reports from major chipmakers and AI firms, as these results can confirm or challenge the growth narrative that has driven recent price gains.\n\nEnergy companies and oil producers are affected by the decline in oil prices, which can squeeze margins and reduce capital expenditures.\n\nThe Federal Reserve\u2019s policy decision will influence market expectations for interest rates, liquidity, and the broader economic outlook, thereby affecting investor risk appetite across all sectors.\n\nThe current market rally suggests that investors are balancing concerns about inflation and monetary tightening with optimism about technology earnings and commodity price relief. However, the flat performance of the Dow indicates that gains are not yet widespread across all sectors.\n\nIn the coming days, market participants will look to the Fed\u2019s decision for guidance on future rate moves, the earnings releases of key technology and chip companies for validation of growth expectations, and the trajectory of oil prices for clues about inflationary pressures.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZkdLT0QtQ2p0YTIwUkRTRWRJSFF1VUVxRW43RjRfZldlcFhtdFdjeVJmMVQzVUxhdWRnSXU2c19RWlBKY2paSW1vRFJ3SjhDaXdHc1hyWFlVMnV2a3ZUZkk0c1dXdkdra00zVmFYTlZKbXBWNWtxTGxsV2FFZnR6YzgtN3NzeUVJcmJackxfOGcyMUZhZXBPMkZIN0dGUVhmWHZWbVlwcjZwLWtSRjZrY1d0NUE2UQ?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZkdLT0QtQ2p0YTIwUkRTRWRJSFF1VUVxRW43RjRfZldlcFhtdFdjeVJmMVQzVUxhdWRnSXU2c19RWlBKY2paSW1vRFJ3SjhDaXdHc1hyWFlVMnV2a3ZUZkk0c1dXdkdra00zVmFYTlZKbXBWNWtxTGxsV2FFZnR6YzgtN3NzeUVJcmJackxfOGcyMUZhZXBPMkZIN0dGUVhmWHZWbVlwcjZwLWtSRjZrY1d0NUE2UQ?oc=5",
-      "guid": "CBMitgFBVV95cUxNZkdLT0QtQ2p0YTIwUkRTRWRJSFF1VUVxRW43RjRfZldlcFhtdFdjeVJmMVQzVUxhdWRnSXU2c19RWlBKY2paSW1vRFJ3SjhDaXdHc1hyWFlVMnV2a3ZUZkk0c1dXdkdra00zVmFYTlZKbXBWNWtxTGxsV2FFZnR6YzgtN3NzeUVJcmJackxfOGcyMUZhZXBPMkZIN0dGUVhmWHZWbVlwcjZwLWtSRjZrY1d0NUE2UQ"
-    },
-    "bbc_c9233769": {
-      "id": "bbc_c9233769",
-      "title": "Nanotyrannus skeleton sells for $47.3m in New York auction",
-      "category": "Science",
-      "source": "bbc",
-      "time": "2026-10-27T17:49:38",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a42/live/20bef180-d22a-11f1-b441-2b33b063138f.jpg",
-      "content": "The rare Nanotyrannus skeleton sold for $47.3\u202fmillion at a New\u202fYork auction, setting a record for dinosaur fossils and sparking debate over private ownership versus public display. [1]\n\nThe sale highlights the growing market for dinosaur fossils and raises questions about scientific access and cultural heritage, as experts argue that such specimens should remain in public institutions. [1]\n\nThe auction, held in New\u202fYork, drew attention from collectors and scientists alike. The skeleton, a specimen of the controversial Nanotyrannus species, fetched $47.3\u202fmillion, the highest price paid for a dinosaur fossil to date. [1]\n\nThe buyer remains undisclosed, and the auction house did not reveal details about the transaction, leaving the future location of the skeleton uncertain. The available reporting does not specify the auction house or the buyer. [1]\n\nNanotyrannus is a small tyrannosaurid dinosaur that lived in what is now North America during the Late Cretaceous. Its classification has been debated, with some scientists considering it a juvenile form of *Tyrannosaurus rex*. The specimen in question is one of the few complete skeletons of this species.\n\nFossil specimens are often sold at auction to private collectors, museums, or foundations. The market for dinosaur fossils has expanded in recent years, with prices rising as demand grows among wealthy collectors.\n\nThe debate over private versus public ownership of dinosaur fossils centers on scientific research, public education, and cultural heritage. When fossils are held privately, access for researchers can be limited, and the public may miss the opportunity to view and learn from these specimens.\n\nScientists and paleontologists argue that the skeleton should be housed in a museum where it can be studied and displayed for public benefit. They point to the importance of open access to data and the educational value of dinosaur fossils.\n\nPrivate collectors and auction houses emphasize the right to own and display rare specimens, citing the financial investment required to acquire and preserve them. They argue that private ownership can provide resources for conservation and research.\n\nThe sale may set a precedent for future dinosaur fossil auctions, potentially encouraging more high\u2011value transactions and influencing the market for paleontological specimens.\n\nIf the skeleton ends up in a private collection, scientists may face challenges in accessing the specimen for study, which could slow research on the species and its evolutionary significance.\n\nThe scientific community will likely monitor the sale's aftermath, as researchers seek to determine whether the skeleton will be made available for study or displayed privately. Future auctions and potential legislation on fossil ownership may also be influenced by this high\u2011profile transaction.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmx28de233r2o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/cmx28de233r2o?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/cmx28de233r2o#0"
-    },
-    "straitstimes_e3b55f39": {
-      "id": "straitstimes_e3b55f39",
-      "title": "Alleged Israeli spy company heavily targeted Starlink users, sources say - The Straits Times",
-      "category": "World",
-      "source": "straitstimes",
-      "time": "2026-10-27T17:49:56",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/en/8/89/The_Straits_Times_%28January_20%2C_2026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "An alleged Israeli spy company has reportedly targeted users of the satellite\u2011internet service Starlink, according to sources cited by The Straits Times.\u202f[1]\n\nThe claim raises questions about the security of a rapidly expanding global broadband network that reaches remote and conflict\u2011affected regions. If a foreign intelligence agency is actively monitoring or disrupting Starlink traffic, it could compromise the privacy and operational integrity of millions of customers worldwide.\n\nThe report does not disclose how the alleged targeting was carried out, when it began, or which users were affected. No evidence, such as intercepted communications or technical data, is presented, and the name of the alleged company remains undisclosed. The source also does not indicate whether the activity was limited to a particular geographic area or was part of a broader campaign.\n\nStarlink is a satellite\u2011internet constellation operated by SpaceX, designed to deliver high\u2011speed broadband through a network of thousands of low\u2011Earth orbit satellites and ground terminals. The service has been deployed in a wide range of settings, from rural communities to military installations, and has become a key communications platform for users who lack reliable terrestrial infrastructure.\n\nIsrael has a long history of cyber operations and intelligence gathering. Agencies such as the Mossad and Unit 8200 have been involved in covert operations worldwide, often employing advanced cyber capabilities to collect information or disrupt adversaries. While the alleged company is described as an \u201cIsraeli spy company,\u201d the report does not confirm its official affiliation or mandate.\n\nSatellite internet can be an attractive target for intelligence agencies because it provides a global, low\u2011latency communication channel that can be monitored or interfered with. Disrupting or intercepting traffic on such a network could yield strategic advantages, especially in regions where conventional communication infrastructure is limited or contested.\n\nUsers of Starlink, particularly those in remote or conflict zones, could be directly affected by surveillance or interference. Commercial and governmental entities that rely on satellite broadband for critical operations\u2014such as disaster response, scientific research, or military logistics\u2014may also face heightened risk.\n\nThe United States, where Starlink is headquartered, and other allies may scrutinize the alleged activity, given that the service serves U.S. citizens and partners. If the targeting is confirmed, it could prompt regulatory reviews of satellite internet security and lead to tighter oversight of foreign intelligence operations in cyberspace.\n\nThe Straits Times has not provided additional details beyond the initial claim. Stakeholders will likely await confirmation from Starlink, relevant intelligence agencies, or independent technical investigations. Future reports may clarify the identity of the alleged company, the methods employed, and the scope of the alleged targeting.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSGEzZ0ZyQldacVFRdzJUc2thTVFIMHNlMjExb2U1aUMxOVVKOGR4U04xR2ZncVAzRElfNzZuUjBVYUp3MWstVmhabVgxZ21xcGhqM3gxdHFNUi10MVo2bnFjdzc1TnhVa2VyakFrajBWajk5ZlpGTTBSb1Q3NHJ0aWNEWWN5cmw5amdwVk03RmxjV1NHOS1QV1NJcVNpdDJDVlJCanR4TGRrdTdYbnNoMlBkWXFpTXZZOVE?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSGEzZ0ZyQldacVFRdzJUc2thTVFIMHNlMjExb2U1aUMxOVVKOGR4U04xR2ZncVAzRElfNzZuUjBVYUp3MWstVmhabVgxZ21xcGhqM3gxdHFNUi10MVo2bnFjdzc1TnhVa2VyakFrajBWajk5ZlpGTTBSb1Q3NHJ0aWNEWWN5cmw5amdwVk03RmxjV1NHOS1QV1NJcVNpdDJDVlJCanR4TGRrdTdYbnNoMlBkWXFpTXZZOVE?oc=5",
-      "guid": "CBMiugFBVV95cUxQSGEzZ0ZyQldacVFRdzJUc2thTVFIMHNlMjExb2U1aUMxOVVKOGR4U04xR2ZncVAzRElfNzZuUjBVYUp3MWstVmhabVgxZ21xcGhqM3gxdHFNUi10MVo2bnFjdzc1TnhVa2VyakFrajBWajk5ZlpGTTBSb1Q3NHJ0aWNEWWN5cmw5amdwVk03RmxjV1NHOS1QV1NJcVNpdDJDVlJCanR4TGRrdTdYbnNoMlBkWXFpTXZZOVE"
-    },
-    "guardian_55a9378d": {
-      "id": "guardian_55a9378d",
-      "title": "Homes across UK to get low- or no-interest loans to fund solar panels and heat pumps",
-      "category": "Politics",
-      "source": "guardian",
-      "time": "2026-10-27T17:50:53",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/17b54a4bae860244d70120676fcb8af95df60102/433_0_4624_3701/master/4624.jpg?width=140&quality=85&auto=format&fit=max&s=b79170ac28ac970e7b0f802c440e0459",
-      "content": "Homes across the United Kingdom can now apply for government\u2011backed loans to install low\u2011carbon heating and energy\u2011generation systems, a move that could lower household energy bills by hundreds of pounds a year without any upfront cost. The new Warm Home Loans scheme, launched on Tuesday, offers interest\u2011free or low\u2011interest loans ranging from \u00a37,500 to \u00a335,000 to fund upgrades such as heat pumps, batteries and solar panels.\u00b9\n\nThe scheme is designed to help households reduce their energy consumption and carbon footprint while easing the financial burden of installing modern, efficient technologies. By providing loans that do not require an initial payment, the government aims to make low\u2011carbon upgrades more accessible to a broader segment of the population.\u00b9\n\nOn Tuesday, the Department for Energy Security and Net Zero announced the launch of the Warm Home Loans scheme, a government\u2011backed initiative that will allow households to borrow money at either zero or a low interest rate to finance energy\u2011saving improvements.\u00b9\n\nThe loans available under the scheme can be as low as \u00a37,500 or as high as \u00a335,000, depending on the size and scope of the proposed upgrades.\u00b9\n\nEligible upgrades include the installation of heat pumps, which replace traditional boilers; batteries, which store renewable energy for later use; and solar panels, which generate electricity from sunlight.\u00b9\n\nBecause the loans are offered at no upfront cost, households can immediately start saving on their energy bills, with the potential to reduce annual costs by several hundred pounds.\u00b9\n\nThe Warm Home Loans scheme is part of the UK government\u2019s broader climate strategy, which seeks to accelerate the transition to low\u2011carbon energy sources and improve energy efficiency across the country.\n\nStakeholders in the scheme include homeowners, energy suppliers, and contractors who install heat pumps, batteries and solar panels. The availability of low\u2011cost financing could increase demand for these services and support the growth of the renewable energy sector.\n\nBy making low\u2011carbon technologies more affordable, the scheme could enable thousands more households to adopt heat pumps, batteries and solar panels, thereby contributing to the country\u2019s emissions\u2011reduction targets.\n\nThe long\u2011term implications of the scheme include a potential acceleration in the deployment of heat pumps and other renewable technologies, which could help the UK meet its net\u2011zero commitments and reduce reliance on fossil fuels.\n\nHouseholds interested in the Warm Home Loans scheme should monitor the Department for Energy Security and Net Zero\u2019s website for application details, eligibility criteria, and any upcoming deadlines.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/environment/2026/oct/27/homes-across-uk-to-get-low--or-no-interest-loans-to-fund-solar-panels-and-heat-pumps"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/environment/2026/oct/27/homes-across-uk-to-get-low--or-no-interest-loans-to-fund-solar-panels-and-heat-pumps",
-      "guid": "https://www.theguardian.com/environment/2026/oct/27/homes-across-uk-to-get-low--or-no-interest-loans-to-fund-solar-panels-and-heat-pumps"
-    },
-    "conversation_59a2aa24": {
-      "id": "conversation_59a2aa24",
-      "title": "School librarians are vanishing from Michigan schools just when they are needed most",
-      "category": "Science",
-      "source": "conversation",
-      "time": "2026-10-27T22:00:50",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://images.theconversation.com/files/765729/original/file-20261013-50-pcklkk.jpg?ixlib=rb-4.1.1&amp;rect=0%2C548%2C6566%2C3283&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop",
-      "content": "School librarians are vanishing from Michigan schools just when they are needed most[1].\n\nThe loss of certified librarians threatens to erode students\u2019 reading proficiency and technological literacy, skills that educators say are essential for success in the 21st\u2011century classroom[1].\n\nMichigan\u2019s public schools are not required to employ certified librarians, a policy that has left many districts without dedicated library staff[1].\n\nIn the United States, school librarians traditionally curate reading lists, facilitate research skills, and provide guidance on digital resources. Their presence is often linked to higher student engagement with books and improved academic outcomes.\n\nMichigan\u2019s policy differs from many other states that mandate a librarian or library specialist in each school. The absence of a statutory requirement means districts can choose to allocate funds elsewhere, sometimes leaving libraries understaffed or even closed.\n\nStudents are the most immediate beneficiaries of a well\u2011run school library. A librarian can help students navigate complex research databases, teach critical evaluation of sources, and foster a love of reading that extends beyond the classroom.\n\nTeachers also rely on librarians to support curriculum goals, especially in subjects that demand extensive research or digital media production. Without a librarian, teachers may need to take on additional responsibilities that could detract from instructional time.\n\nThe broader impact of librarian shortages may manifest in lower reading scores and reduced digital fluency among students, potentially widening existing achievement gaps.\n\nStakeholders\u2014including parents, educators, and policy makers\u2014are watching for any legislative or budgetary changes that could address the gap. Some school boards have begun to explore partnerships with local libraries or volunteer programs to fill the void.\n\nThe next steps will likely involve discussions at the state level about whether to mandate librarian positions or provide targeted funding to support library services in schools that currently lack them.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Conversation",
-          "url": "https://theconversation.com/school-librarians-are-vanishing-from-michigan-schools-just-when-they-are-needed-most-291339"
-        }
-      ],
-      "original_url": "https://theconversation.com/school-librarians-are-vanishing-from-michigan-schools-just-when-they-are-needed-most-291339",
-      "guid": "tag:theconversation.com,2011:article/291339"
-    },
     "googlenews_a2b20540": {
       "id": "googlenews_a2b20540",
       "title": "S&P 500 posts back-to-back winning days as chips rally and oil prices slide: Live updates - CNBC",
@@ -15999,32 +15899,133 @@
       ],
       "original_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96eW5PTG1ob2t0UW15cUtPdU5xcmNzVkE2bGVRLTJaVjlfSHNuSVNjNnBSRFRMTS1RWGNVbkY0OVUwV0JqbDhVYWFvY3BNQ0oybG5aOVdFQ0I2bEtVVkswU3l3UVpSTi1TN3ZKOWFuT3RnaklSRjUzaHBFOWcwVDQ?oc=5",
       "guid": "CBMif0FVX3lxTE96eW5PTG1ob2t0UW15cUtPdU5xcmNzVkE2bGVRLTJaVjlfSHNuSVNjNnBSRFRMTS1RWGNVbkY0OVUwV0JqbDhVYWFvY3BNQ0oybG5aOVdFQ0I2bEtVVkswU3l3UVpSTi1TN3ZKOWFuT3RnaklSRjUzaHBFOWcwVDQ"
+    },
+    "france24_1803645d": {
+      "id": "france24_1803645d",
+      "title": "Trump plans to ban money transfers from the US to Somalia",
+      "category": "World",
+      "source": "france24",
+      "time": "2026-12-29T23:19:53",
+      "read": "1 min read",
+      "mode": "long",
+      "image": "https://s.france24.com/media/display/b9e507a0-03cb-11f2-acfa-59ec80bf33d0/w:1024/p:16x9/DL00006236-VOD-00023727-01.jpg",
+      "content": "The Trump administration has announced plans to block remittance transfers from the United States to Somalia, a move that Somalia has urged to be reversed.\u202f[1]\n\nThe proposed ban would cut off a vital source of income for millions of Somalis who rely on money sent from relatives in the United States to support families and sustain the economy.\u202f[1]\n\nThe announcement came from the U.S. Treasury Department, specifically the Office of Foreign Assets Control, as part of a broader sanctions strategy.\u202f[1] Somalia\u2019s government has publicly called for the U.S. to reconsider the policy, citing humanitarian concerns.\u202f[1]\n\nRemittances from the diaspora are a key component of Somalia\u2019s foreign exchange earnings, often exceeding official aid. The United States has historically allowed remittances to flow to many developing nations, but has occasionally imposed restrictions on countries under sanctions.\n\nMoney transfers to Somalia typically go through banks and money\u2011transfer operators, which are subject to U.S. anti\u2011money\u2011laundering and sanctions compliance. A ban would require those operators to halt all transactions to Somalia.\n\nSomalis living in the United States, their families in Somalia, remittance companies, and the Somali economy are directly affected. The U.S. Treasury\u2019s enforcement would also impact banks and transfer services that rely on the Somali market.\n\nThe ban could reduce the flow of funds that support household consumption, education, and health services in Somalia. It could also strain diplomatic relations between the United States and Somalia, which has been a key partner in counter\u2011terrorism efforts.\n\nAnalysts warn that cutting remittances could destabilize an already fragile economy and exacerbate poverty. The policy may also undermine U.S. efforts to maintain good relations with Somalia and to counter extremist groups.\n\nThe U.S. Treasury is expected to issue a formal notice detailing the scope of the ban, while Somalia may file diplomatic protests or seek a waiver. The timeline for implementation and any potential appeals remain unclear.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "France 24",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia"
+        }
+      ],
+      "original_url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+      "guid": "a51c5f44-03d0-11f2-9df8-95a35284d0f0"
+    },
+    "snopes_3776ce75": {
+      "id": "snopes_3776ce75",
+      "title": "Is Hakeem Jeffries under investigation for warning Cuban leaders of US strikes?",
+      "category": "News",
+      "source": "snopes",
+      "time": "2026-12-29T23:19:57",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2026/12/hakeem_jeffries_cuba.png",
+      "content": "House Speaker nominee Hakeem Jeffries said the Trump administration did not inform Congress of U.S. strikes on Cuba, raising questions about whether he is under investigation for warning Cuban leaders of the attacks. [1]\n\nThe claim has sparked speculation about congressional oversight of foreign policy and the role of the Speaker nominee in decisions that may have bypassed the legislative branch. The available reporting does not specify whether an investigation has been formally opened. [1]\n\nJeffries, a senior Democrat from New York, publicly stated that the Trump administration carried out strikes on Cuba without notifying Congress before they occurred. [1]\n\nThe House Speaker is the presiding officer of the House of Representatives, responsible for setting the legislative agenda and overseeing committee work. Jeffries has served in Congress since 2013 and was nominated by his party to succeed Nancy Pelosi.\n\nThe United States has a long history of conducting military strikes against Cuba, often without public disclosure. Congressional oversight of foreign policy is codified in statutes that require the President to inform Congress of military actions.\n\nJeffries, as Speaker nominee, faces scrutiny from both parties. Cuban officials, if warned, would be directly affected by the strikes. The question of an investigation would involve congressional committees with jurisdiction over executive conduct.\n\nIf an investigation were to find that Jeffries acted improperly, it could undermine his credibility and the House's ability to hold the executive accountable. Conversely, if no wrongdoing were found, it may reinforce the narrative that the Trump administration overstepped its authority.\n\nThe next steps will depend on whether any formal inquiry is launched. Key developments will include statements from the House Oversight Committee and any official response from the administration.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Snopes",
+          "url": "https://www.snopes.com/fact-check/hakeem-jeffries-warn-cuba-strikes/"
+        }
+      ],
+      "original_url": "https://www.snopes.com/fact-check/hakeem-jeffries-warn-cuba-strikes/",
+      "guid": "https://www.snopes.com/fact-check/hakeem-jeffries-warn-cuba-strikes/"
+    },
+    "japantimes_e96828c6": {
+      "id": "japantimes_e96828c6",
+      "title": "Experts warn against kids\u2019 excessive smartphone use during winter break",
+      "category": "World",
+      "source": "japantimes",
+      "time": "2026-12-29T23:20:36",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581699.JPG",
+      "content": "Experts have cautioned that children\u2019s extended use of smartphones and tablets during winter break could impede brain development, according to a statement from Ryuta Kawashima, professor of brain science at Tohoku University. Kawashima warned that prolonged screen time may hinder the maturation of neural circuits that underpin learning and memory.\u00b9\n\nThe warning is timely as parents and educators grapple with how to balance holiday leisure with healthy developmental habits. If the claim holds, it could influence school policies, parental guidance, and even the design of child\u2011focused technology.\n\nDuring the winter break period, Kawashima publicly expressed concern that the high volume of time children spend on mobile devices may have a negative impact on their brain growth. The statement was delivered in a context that highlighted the surge in screen use as families gather for holidays.\u00b9\n\nWhile the report does not detail the specific mechanisms, it echoes a broader trend of increasing screen exposure among children. Many families report that smartphones and tablets become central to holiday entertainment, with children engaging in gaming, social media, and streaming services for extended periods.\n\nNeuroscience research indicates that children\u2019s brains undergo rapid development during early childhood and adolescence, with critical periods for language, executive function, and social cognition. Disruptions to these processes\u2014whether through environmental factors or behavioral patterns\u2014can alter developmental trajectories. The available reporting does not specify how smartphone use might interfere with these processes.\n\nStakeholders include parents who must decide how much screen time is appropriate, schools that may adjust curricula to accommodate digital habits, pediatricians who advise on developmental health, and technology companies that design child\u2011targeted products. Each group faces competing interests: parental desire for convenient entertainment, educational goals, health concerns, and commercial incentives.\n\nThe potential impact of excessive smartphone use on children\u2019s cognition remains uncertain, as the current statement does not cite empirical data or longitudinal studies. The lack of concrete evidence underscores the need for caution and further research.\n\nIf the claim is substantiated, it could prompt policy makers to consider guidelines on screen time, encourage the development of educational apps that promote active engagement, and motivate parents to set limits during holiday periods. The implications also extend to the broader debate over digital well\u2011being and the role of technology in child development.\n\nWhat to watch next includes forthcoming studies that may quantify the relationship between screen time and neurodevelopmental outcomes, as well as any official recommendations from health authorities or educational bodies. Parents and educators will likely seek clear, evidence\u2011based guidelines to navigate holiday screen use.\n\nThe warning from Professor Kawashima highlights a growing concern about the intersection of technology and child development, but it also points to a gap in the evidence base. Continued research will be essential to determine whether and how prolonged smartphone use during winter break\u2014or any period\u2014affects children\u2019s brain growth.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/society/children-winter-break-excessive-smartphone/"
+        }
+      ],
+      "original_url": "https://www.japantimes.co.jp/news/2026/12/29/japan/society/children-winter-break-excessive-smartphone/",
+      "guid": "https://www.japantimes.co.jp/article/650890/"
+    },
+    "ap_63cdfc21": {
+      "id": "ap_63cdfc21",
+      "title": "Anthony Davis going to Warriors, Draymond Green to Wizards in blockbuster trade, AP source says - AP News",
+      "category": "News",
+      "source": "ap",
+      "time": "2026-12-29T23:20:49",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28153%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27313%27%20cy%3D%27314%27%20r%3D%27140%27%20fill%3D%27hsl%28193%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Anthony Davis will move to the Golden\u202fState\u202fWarriors, and Draymond Green will move to the Washington\u202fWizards in a blockbuster trade, according to an AP source. [1]\n\nThe deal reshapes the rosters of three NBA franchises and could alter the competitive balance in both the Western and Eastern Conferences. It involves two high\u2011profile players and signals a major shift in team strategies.\n\nThe trade was reported by an AP source. It involves Anthony Davis, a star center for the Los\u202fAngeles\u202fLakers, moving to the Golden\u202fState\u202fWarriors, and Draymond Green, a key forward for the Golden\u202fState\u202fWarriors, moving to the Washington\u202fWizards. The trade is described as a blockbuster trade. [1]\n\nThe Lakers, Warriors, and Wizards will all adjust to new rosters. Fans, front offices, and the players themselves will be directly impacted. The trade could influence playoff positioning and future draft considerations.\n\nAnthony Davis has been a dominant presence for the Lakers, known for his scoring and defensive prowess. Draymond Green has been a cornerstone for the Warriors, recognized for his versatility and leadership. These players have been central to their respective franchises' successes.\n\nThe NBA trade process allows teams to exchange players, draft picks, and other assets, subject to salary\u2011cap rules and league approval. Blockbuster trades often involve multiple teams and significant player movement.\n\nAdding Davis could bolster the Warriors\u2019 frontcourt and provide a new dynamic in the paint. Green\u2019s departure may affect the Warriors\u2019 defensive schemes and leadership structure.\n\nGreen\u2019s arrival could add veteran experience and defensive intensity to Washington\u2019s lineup. The Wizards may also gain draft assets or other considerations as part of the trade.\n\nLosing Davis may open opportunities for other players and alter the Lakers\u2019 championship aspirations. The Lakers may receive draft picks or other assets in return.\n\nThe trade could shift the balance of power in the NBA, with the Warriors potentially becoming a more formidable contender and the Wizards adding a high\u2011profile player to their roster. The Lakers may need to rebuild or reconfigure their roster.\n\nThe trade will need to be approved by the NBA and the players will need to sign contracts. Fans and analysts will watch how the new rosters shape up and how the teams perform in the upcoming season.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGlUU2pmVngxVF9mS09ONnJ2S1pldVRGQkdZMzNIek1KMV9Kb281NUM3azFNZXN4ZW00MHJlLVM5SVExMXMxbFk5Ql9SRFN3VzQtelIxSTNCZExvdG5tN1daYUk2ZlpkZ1lXQ3VaY1RIRDktSXNxVkprUEdaNW9JS2s3Z2dVMnEtQURBaW5YR3Atdmx4d19Oc3BjX2VOQjRMSi1GbWNB?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGlUU2pmVngxVF9mS09ONnJ2S1pldVRGQkdZMzNIek1KMV9Kb281NUM3azFNZXN4ZW00MHJlLVM5SVExMXMxbFk5Ql9SRFN3VzQtelIxSTNCZExvdG5tN1daYUk2ZlpkZ1lXQ3VaY1RIRDktSXNxVkprUEdaNW9JS2s3Z2dVMnEtQURBaW5YR3Atdmx4d19Oc3BjX2VOQjRMSi1GbWNB?oc=5",
+      "guid": "CBMipgFBVV95cUxQaGlUU2pmVngxVF9mS09ONnJ2S1pldVRGQkdZMzNIek1KMV9Kb281NUM3azFNZXN4ZW00MHJlLVM5SVExMXMxbFk5Ql9SRFN3VzQtelIxSTNCZExvdG5tN1daYUk2ZlpkZ1lXQ3VaY1RIRDktSXNxVkprUEdaNW9JS2s3Z2dVMnEtQURBaW5YR3Atdmx4d19Oc3BjX2VOQjRMSi1GbWNB"
+    },
+    "googlenews_ed95b264": {
+      "id": "googlenews_ed95b264",
+      "title": "NFL Power Rankings, Week 17: Bills and Bears leapfrog 49ers at top; Steelers coming apart - NFL.com",
+      "category": "Sports",
+      "source": "googlenews",
+      "time": "2026-12-29T23:22:08",
+      "read": "3 min read",
+      "mode": "long",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28281%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27641%27%20cy%3D%27345%27%20r%3D%27140%27%20fill%3D%27hsl%28321%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "The NFL.com power rankings for Week\u202f17 placed the Buffalo Bills and Chicago Bears above the San\u202fFrancisco 49ers at the top of the league, while the Pittsburgh Steelers were described as \u201ccoming apart.\u201d[1]\n\nThese rankings, updated each week, serve as a key barometer for fans, analysts, and bettors as the season heads into its final week before the playoffs. The shift in the top spot signals a changing landscape in the NFL\u2019s power dynamics. [1]\n\nIn the Week\u202f17 rankings, the Bills and Bears leapfrogged the 49ers to claim the top two positions, with the Steelers falling behind in the rankings, described as \u201ccoming apart.\u201d The 49ers, who had previously been at the top in other outlets, were not ranked first in this update.[1]\n\nPower rankings are compiled by NFL.com staff and are based on recent performance, injuries, and schedule difficulty. They are updated each week to reflect the evolving fortunes of teams as the regular season concludes.\n\nThe NFL\u2019s 17\u2011week regular season culminates in Week\u202f17, after which the playoffs begin. Rankings in this final week are particularly influential as they can affect playoff seeding and public perception.\n\nThe Bills and Bears, now ranked at the top, may see increased confidence and media attention as they approach the playoffs. Conversely, the Steelers, described as \u201ccoming apart,\u201d may face scrutiny from fans and analysts regarding their playoff prospects. [1]\n\nThe shift in rankings suggests that the Bills and Bears have improved relative to the 49ers, potentially altering the narrative around the NFC West\u2019s dominance. The Steelers\u2019 decline may prompt questions about their roster health and coaching decisions. [1]\n\nAs the playoffs loom, teams will focus on securing favorable seedings. The NFL.com rankings will likely be updated again after the Week\u202f17 games, and analysts will monitor how the Bills, Bears, 49ers, and Steelers perform in the final stretch. [1]\n\nThe NFL.com rankings are part of a broader ecosystem of sports analytics that includes advanced metrics, player statistics, and injury reports. These rankings provide a snapshot that is easy for fans to digest.\n\nHistorically, the Bills have been a rising franchise, while the Bears have had a storied past but struggled in recent years. Their rise to the top in Week\u202f17 marks a notable moment in the league\u2019s competitive balance.\n\nThe 49ers, a team that has consistently been a playoff contender, have faced a challenging schedule in the final weeks. Their position outside the top spot in this ranking may reflect the impact of injuries and recent performance.\n\nThe Steelers, once a dominant force in the AFC North, have experienced a decline in recent seasons. The \u201ccoming apart\u201d description underscores a broader trend of roster instability and coaching changes that could affect their postseason trajectory.\n\nAnalysts will likely examine the underlying data that led to the shift in rankings, including win\u2011loss records, point differentials, and strength of schedule. These factors help explain why the Bills and Bears have surged.\n\nFor fans, the rankings can influence betting lines and fantasy football decisions. A higher ranking can boost a team\u2019s perceived value in these markets.\n\nAs the NFL moves into the playoffs, the final rankings will be less relevant, but they will remain a reference point for evaluating team performance over the season.\n\nThe Week\u202f17 rankings also serve as a historical record, capturing the state of the league at the cusp of the postseason. Future analysts may look back at these rankings to assess how preseason expectations matched reality.\n\nThe NFL.com rankings are updated weekly, and the next update will likely",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuY05GZXRJZmo2a2x2S2ZNcm5zSF9rVnR1dVdnSlJBdTI1UjYtZXJRVHBEZkUxZlNNZURmc3MzQ2pSZlhRNGF2U3NabjJ5LWRSdFRPN3BuX2lTQjlEN19kODdyNmRTNDFQLXU0XzlPSzYweXFQcXc?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuY05GZXRJZmo2a2x2S2ZNcm5zSF9rVnR1dVdnSlJBdTI1UjYtZXJRVHBEZkUxZlNNZURmc3MzQ2pSZlhRNGF2U3NabjJ5LWRSdFRPN3BuX2lTQjlEN19kODdyNmRTNDFQLXU0XzlPSzYweXFQcXc?oc=5",
+      "guid": "CBMidkFVX3lxTFBuY05GZXRJZmo2a2x2S2ZNcm5zSF9rVnR1dVdnSlJBdTI1UjYtZXJRVHBEZkUxZlNNZURmc3MzQ2pSZlhRNGF2U3NabjJ5LWRSdFRPN3BuX2lTQjlEN19kODdyNmRTNDFQLXU0XzlPSzYweXFQcXc"
     }
   },
   "featured": {
-    "hero": "france24_bc90c1fb",
+    "hero": "france24_1803645d",
     "stack": [
-      "cna_08662b11",
-      "npr_e02fbee4",
-      "straitstimes_f7552521"
+      "snopes_3776ce75",
+      "japantimes_e96828c6",
+      "ap_63cdfc21"
     ],
     "latest": [
+      "ap_63cdfc21",
+      "japantimes_e96828c6",
+      "snopes_3776ce75",
+      "france24_bc90c1fb",
       "straitstimes_f7552521",
-      "npr_e02fbee4",
-      "cna_08662b11",
-      "ap_2a7ec7e0",
-      "bbc_6703d293",
-      "bbc_aa53651c"
+      "npr_e02fbee4"
     ],
     "world": [
+      "france24_1803645d",
+      "japantimes_e96828c6",
       "france24_bc90c1fb",
-      "cna_08662b11",
-      "straitstimes_f7552521",
-      "abcau_3abf349a"
+      "cna_08662b11"
     ]
   },
   "categoryIndex": {
     "News": [
+      "ap_2a7ec7e0",
       "pbs_1a02f9b0",
       "ap_941c4929",
       "pbs_0aa0aade",
@@ -16033,10 +16034,11 @@
       "npr_811fac0d",
       "cjr_920167cb",
       "cjr_1b763727",
-      "npr_1cb3699c",
-      "ap_b17b938d"
+      "npr_1cb3699c"
     ],
     "World": [
+      "cna_08662b11",
+      "bbc_6703d293",
       "abcau_3abf349a",
       "bangkokpost_86d278e3",
       "abcau_da5d6096",
@@ -16044,11 +16046,10 @@
       "straitstimes_673770ad",
       "abcau_e34ff3ab",
       "japantimes_55046c43",
-      "dw_9b63f327",
-      "straitstimes_b29d7357",
-      "afp_1be75609"
+      "dw_9b63f327"
     ],
     "Politics": [
+      "bbc_aa53651c",
       "bbc_04913b0c",
       "bbc_3cee1ac9",
       "bbc_e9159127",
@@ -16057,10 +16058,10 @@
       "bbc_de34aa05",
       "bbc_b18748be",
       "bbc_71c3bd64",
-      "bbc_1e04f4b5",
-      "bbc_396cb07e"
+      "bbc_1e04f4b5"
     ],
     "Sports": [
+      "googlenews_ed95b264",
       "googlenews_5996c2d1",
       "googlenews_b03c1409",
       "googlenews_6f4798fd",
@@ -16069,8 +16070,7 @@
       "googlenews_9cf6fc71",
       "googlenews_755addd4",
       "googlenews_b13a494e",
-      "googlenews_775a6cdd",
-      "googlenews_72e80a87"
+      "googlenews_775a6cdd"
     ],
     "Health": [
       "googlenews_3e623ffd",
@@ -16109,7 +16109,7 @@
       "googlenews_12f9ca23"
     ]
   },
-  "breaking": "Crans-Montana fire: One year on, survivors struggle to rebuild",
+  "breaking": "Trump plans to ban money transfers from the US to Somalia",
   "events": [
     {
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status - The Ne",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
+    "Trump plans to ban money transfers from the US to Somalia",
     "'Fireball' meteor shower to end the year and start 2027",
-    "Crans-Montana fire: One year on, survivors struggle to rebuild",
-    "Dolphins shutting down quarterback Malik Willis, who needs surgery, AP source sa",
-    "Endowus customer data downloaded without authorisation in third-party security b"
+    "Is Hakeem Jeffries under investigation for warning Cuban leaders of US strikes?",
+    "Crans-Montana fire: One year on, survivors struggle to rebuild"
   ]
 }
