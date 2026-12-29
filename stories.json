@@ -1,105 +1,5 @@
 {
   "stories": {
-    "guardian_6d434309": {
-      "id": "guardian_6d434309",
-      "title": "Carers allowed to earn over the weekly limit without losing out as \u2018cliff-edge\u2019 abolished in the budget",
-      "category": "Health",
-      "source": "guardian",
-      "time": "2026-10-27T04:34:26",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/f76a9a9e99db01ac0ebb04555c9b3585407accd3/889_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=6716ff5cb14e4e83705fff30a04d5c9a",
-      "content": "Unpaid carers in the United Kingdom will no longer face the steep \u201ccliff\u2011edge\u201d penalties that had forced many to give up their benefits, after the chancellor announced a new digital taper system in the budget. The change ends a rule that had been described as one of the most feared and unfair administrative practices in the UK benefit system, according to a Guardian investigation. The new system will replace the old mechanism, which had imposed penalties amounting to thousands of pounds on carers who earned above a certain threshold. The chancellor, John Healey, will detail the new approach in Wednesday\u2019s budget speech.\n\nThe reform matters because unpaid carers are a vital part of the health and social care system, providing care to relatives or friends who are ill, disabled or elderly. The old rule had created a financial trap: when a carer\u2019s earnings rose even slightly above the limit, the entire allowance could be clawed back, leaving many with a sudden loss of income that could be crippling. The Guardian\u2019s investigation highlighted how the penalties were disproportionate and often triggered by small, unavoidable increases in earnings, such as overtime or a one\u2011off payment. The abolition of the rule is therefore a significant relief for thousands of carers who had previously faced the risk of losing their support.\n\nThe \u201ccliff\u2011edge\u201d rule was part of the broader framework that governs the Carer\u2019s Allowance, a means\u2011tested benefit that provides financial support to people who spend at least 35 hours a week caring for someone with a long\u2011term health condition. The allowance is capped at a weekly limit, and if a carer\u2019s other income exceeds that limit, the allowance is reduced or withdrawn. The old system applied a hard cut\u2011off: once earnings crossed the threshold, the entire allowance was lost, regardless of how much the earnings exceeded the limit. This created a punitive effect that was difficult to navigate and often led to large, sudden penalties.\n\nThe new digital taper system will gradually reduce",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/society/2026/oct/26/carers-allowance-cliff-edge-abolished-in-the-budget"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/society/2026/oct/26/carers-allowance-cliff-edge-abolished-in-the-budget",
-      "guid": "https://www.theguardian.com/society/2026/oct/26/carers-allowance-cliff-edge-abolished-in-the-budget"
-    },
-    "bbc_e460ef36": {
-      "id": "bbc_e460ef36",
-      "title": "UK and EU officials to discuss freedom of movement",
-      "category": "Politics",
-      "source": "bbc",
-      "time": "2026-10-27T11:54:51",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9def/live/df52aa20-d1f7-11f1-93e1-3b657b665bcf.jpg",
-      "content": "UK and EU officials are expected to begin discussions on a range of options for the future UK\u2011EU relationship, with a focus on freedom of movement, before a summit scheduled for next month. [1]\n\nThe issue of freedom of movement is central to the post\u2011Brexit relationship between the United Kingdom and the European Union. It determines how easily citizens of each side can live, work, study, and travel across borders, and it has wide\u2011ranging implications for labour markets, education, and bilateral trade.\n\nOfficials are slated to start talks on the future UK\u2011EU relationship before the upcoming summit, with the aim of exploring different scenarios for how the two sides might handle movement rights. [1]\n\nThe United Kingdom formally left the European Union on 31\u202fJanuary\u202f2020, ending its membership in the EU\u2019s single market and customs union. Since then, negotiations have addressed trade, security cooperation, and the status of citizens who lived in each jurisdiction before the exit. The freedom of movement issue has been a recurring point of contention throughout these talks.\n\nFreedom of movement was one of the core benefits of EU membership, allowing citizens to move freely for work, study, or residence. The UK\u2019s departure removed that automatic right, leading to new visa rules and restrictions that have affected thousands of workers and students on both sides of the Channel.\n\nStakeholders in the forthcoming discussions include UK and EU governments, as well as the millions of citizens who rely on cross\u2011border mobility. Businesses that depend on a flexible workforce, educational institutions that host international students, and public services that support migrants are all likely to feel the impact of any new agreement.\n\nThe outcome of the summit could shape migration flows, labour supply in key sectors, and the economic integration of the two economies. A more permissive arrangement could ease labour shortages in the UK and restore some of the pre\u2011Brexit mobility that many businesses and individuals valued. Conversely, a stricter stance could tighten borders further and complicate cross\u2011border cooperation.\n\nObservers will be watching the summit next month for concrete proposals and timelines. The discussions are expected to set the agenda for how the UK and EU will negotiate the freedom of movement issue in the months that follow.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmqlngkz0elxo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/cmqlngkz0elxo?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/cmqlngkz0elxo#0"
-    },
-    "ap_36c1ccbc": {
-      "id": "ap_36c1ccbc",
-      "title": "Localized ceasefire brokered by Melania Trump starts as Nordic leaders speak to Putin and Zelenskyy - AP News",
-      "category": "News",
-      "source": "ap",
-      "time": "2026-10-27T11:54:55",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Melania_Trump_at_Fort_Bragg%2C_Friday%2C_February_13%2C_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "content": "A localized ceasefire in the Russia\u2011Ukraine conflict was brokered by Melania Trump[1] according to AP[1] and it began as Nordic leaders spoke with Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy[1].\n\nThe ceasefire, limited to specific areas[1], signals a rare moment of diplomatic engagement amid ongoing hostilities. It involves high\u2011profile figures[1] and may influence future negotiations.\n\nThe AP reported[1] that Melania Trump, former First Lady of the United States, facilitated an agreement that would pause fighting in designated zones[1]. The ceasefire commenced concurrently with talks between Nordic leaders and the presidents of Russia and Ukraine[1].\n\nA localized ceasefire differs from a full truce by targeting particular sectors, often to allow humanitarian aid or to create a window for dialogue. Such agreements are typically negotiated by third parties who can appeal to both sides.\n\nThe war between Russia and Ukraine has persisted since 2022, with intermittent attempts at ceasefires and peace talks. International actors, including Nordic countries, have sought to mediate, given their reputation for neutrality.\n\nAs a former U.S. First Lady, Trump has engaged in diplomatic outreach, though her involvement in this ceasefire is unusual and not part of official U.S. policy.\n\nThe ceasefire directly affects combatants and civilians in the affected zones, while the broader conflict remains unchanged. Nordic leaders, Russia, and Ukraine all have vested interests in the outcome.\n\nThe agreement may provide a limited respite for civilians and could set a precedent for further negotiations, but its scope is narrow and its durability uncertain.\n\nObservers will monitor the implementation of the ceasefire, the continuation of talks between the Nordic delegation and the two presidents, and any subsequent steps toward a broader settlement.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVkZvYUdad3FWZ0VGLUk4emZUR3RUODJqUlhVbEJzSkdIU25PaGgzU2ZhNUN5c0dzY3dLcXpDOU5ZUU5kRUU4TEFtSTdVVUZKTlBTNUpESldXYXMxaW1RZy0wTnc4MjFpY21DZTh1S0l5dHNDbU43TmVIb01UUzFDdFRDSmpyajZMalhCdg?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVkZvYUdad3FWZ0VGLUk4emZUR3RUODJqUlhVbEJzSkdIU25PaGgzU2ZhNUN5c0dzY3dLcXpDOU5ZUU5kRUU4TEFtSTdVVUZKTlBTNUpESldXYXMxaW1RZy0wTnc4MjFpY21DZTh1S0l5dHNDbU43TmVIb01UUzFDdFRDSmpyajZMalhCdg?oc=5",
-      "guid": "CBMijAFBVV95cUxQVkZvYUdad3FWZ0VGLUk4emZUR3RUODJqUlhVbEJzSkdIU25PaGgzU2ZhNUN5c0dzY3dLcXpDOU5ZUU5kRUU4TEFtSTdVVUZKTlBTNUpESldXYXMxaW1RZy0wTnc4MjFpY21DZTh1S0l5dHNDbU43TmVIb01UUzFDdFRDSmpyajZMalhCdg"
-    },
-    "dw_ae9baffc": {
-      "id": "dw_ae9baffc",
-      "title": "DR Congo reports over 10,000 Ebola cases as the outbreak spreads abroad, with no approved vaccine or specific treatment for the Bundibugyo virus",
-      "category": "World",
-      "source": "dw",
-      "time": "2026-10-27T11:55:07",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://static.dw.com/image/79742506_6.jpg",
-      "content": "The Democratic Republic of Congo (DR\u202fCongo) has reported more than 10,000 confirmed cases of Ebola virus disease and nearly 4,900 deaths, a toll that has prompted alarm as the Bundibugyo strain spreads beyond its borders. No approved vaccine or specific treatment exists for this virus, complicating efforts to curb its spread.\u202f[1]\n\nThe outbreak represents a significant public\u2011health challenge, especially given the lack of medical countermeasures. Its potential to cross borders raises concerns about strain on regional and international health systems if containment fails.\u202f[1]\n\nDR\u202fCongo\u2019s health authorities have documented over 10,000 confirmed cases of the Bundibugyo strain of Ebola virus, with the death count approaching 4,900. The virus has crossed national borders, prompting international attention.\u202f[1]\n\nBecause there is no licensed vaccine or targeted antiviral therapy for Bundibugyo, containment relies on traditional public\u2011health measures such as case isolation, contact tracing, and community education.\u202f[1]\n\nEbola virus disease is a severe hemorrhagic fever caused by viruses in the Filoviridae family. The Bundibugyo strain was first identified in 2007 and has caused sporadic outbreaks in Central Africa.\u202f[1]\n\nBundibugyo is one of several Ebola virus species, distinct from the Zaire strain that caused the 2014\u20132016 West African outbreak. While generally considered less transmissible, it remains lethal.\u202f[1]\n\nDR\u202fCongo has experienced multiple Ebola outbreaks over the past two decades, with varying severity and geographic reach.\u202f[1]\n\nHealth workers on the front lines face high infection risk, and affected communities confront disruptions to daily life and economic activity. International partners, including WHO and NGOs, are monitoring the situation closely.\u202f[1]\n\nThe absence of an approved vaccine or specific treatment means patients rely on supportive care, and the effectiveness of containment depends on rapid case identification, isolation, and contact tracing.\u202f[1]\n\nWithout a vaccine, the outbreak could persist longer, increasing the chance of further spread. The lack of a specific antiviral limits therapeutic options, potentially leading to higher mortality.\u202f[1]\n\nThe situation underscores the need for investment in research for vaccines and therapeutics against all Ebola species, not just the most well\u2011known strains.\u202f[1]\n\nHealth authorities are likely to intensify surveillance and support for affected communities, while international partners may seek to accelerate development of countermeasures. The next few weeks will determine whether containment can be achieved before the virus spreads further.\u202f[1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Deutsche Welle",
-          "url": "https://www.dw.com/en/dr-congo-reports-over-10-000-ebola-cases-as-the-outbreak-spreads-abroad-with-no-approved-vaccine-or-specific-treatment-for-the-bundibugyo-virus/a-79773667?maca=en-rss-en-all-1573-rdf"
-        }
-      ],
-      "original_url": "https://www.dw.com/en/dr-congo-reports-over-10-000-ebola-cases-as-the-outbreak-spreads-abroad-with-no-approved-vaccine-or-specific-treatment-for-the-bundibugyo-virus/a-79773667?maca=en-rss-en-all-1573-rdf",
-      "guid": "https://www.dw.com/en/dr-congo-reports-over-10-000-ebola-cases-as-the-outbreak-spreads-abroad-with-no-approved-vaccine-or-specific-treatment-for-the-bundibugyo-virus/a-79773667?maca=en-rss-en-all-1573-rdf"
-    },
-    "irishtimes_9b8f3450": {
-      "id": "irishtimes_9b8f3450",
-      "title": "Galway race meeting cancelled after heavy rain as winds and widespread showers persist",
-      "category": "World",
-      "source": "irishtimes",
-      "time": "2026-10-27T11:55:10",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://www.irishtimes.com/resizer/v2/I3BBWQCURZ2FL32A3643RZASMY.jpg?auth=207f93153d20e908876069ed5c26d19391f8592633bd00b657fc441b64ef321f&smart=true&width=630&height=350",
-      "content": "The Galway race meeting was cancelled after heavy rain, with winds and widespread showers continuing across the region.\u202f[1]\n\nThe decision to call off the event has implications for the racing calendar, local businesses, and fans who had planned to attend.\u202f[1]\n\nThe meeting, scheduled for Tuesday, was called off by race officials after a sudden downpour made the track unsafe.\u202f[1]\n\nMet\u202f\u00c9ireann issued a forecast for Tuesday that described the weather as cool and blustery, noting that the conditions were a direct aftermath of Storms Austen and Boelo.\u202f[1]\n\nGalway\u2019s race meeting is a long\u2011standing fixture in the Irish racing calendar, traditionally drawing trainers, jockeys, and spectators from across the country.\n\nThe Irish meteorological service, Met\u202f\u00c9ireann, provides daily forecasts and severe weather warnings to the public and to sporting authorities.\n\nStorms Austen and Boelo were part of a series of low\u2011pressure systems that brought heavy rainfall and strong winds to Ireland in late October.\n\nThe cancellation affected a range of stakeholders: owners and trainers who had prepared horses for the race, jockeys who had booked travel, staff at the racecourse, and local vendors who rely on race day crowds.\n\nFinancially, the loss of a race meeting can be significant for the racecourse and nearby hospitality businesses that depend on the influx of visitors.\n\nRacing authorities must balance the economic benefits of holding an event against the safety risks posed by wet, slippery tracks, while local businesses seek to mitigate revenue loss.\n\nThe incident underscores the importance of robust weather contingency plans within the racing industry, including clear protocols for when to cancel or postpone events.\n\nRace officials are likely to review the decision and may consider rescheduling the meeting for a later date, pending future weather forecasts.\n\nSafety remains paramount; wet track conditions increase the risk of injury to both horses and jockeys, a factor that often drives cancellations.\n\nThe broader trend of more frequent extreme weather events, attributed to climate change, is increasingly affecting the scheduling of sporting events worldwide.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Irish Times",
-          "url": "https://www.irishtimes.com/environment/2026/10/27/heavy-showers-thunder-and-possibly-hail-due-and-wind-warning-in-place-for-two-counties/"
-        }
-      ],
-      "original_url": "https://www.irishtimes.com/environment/2026/10/27/heavy-showers-thunder-and-possibly-hail-due-and-wind-warning-in-place-for-two-counties/",
-      "guid": "https://www.irishtimes.com/environment/2026/10/27/heavy-showers-thunder-and-possibly-hail-due-and-wind-warning-in-place-for-two-counties/"
-    },
     "aljazeera_5eaae997": {
       "id": "aljazeera_5eaae997",
       "title": "Former PLO official says Netanyahu-Eisenkot coalition could be possible",
@@ -15999,28 +15899,128 @@
       ],
       "original_url": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
       "guid": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging"
+    },
+    "ap_2a7ec7e0": {
+      "id": "ap_2a7ec7e0",
+      "title": "Dolphins shutting down quarterback Malik Willis, who needs surgery, AP source says - AP News",
+      "category": "News",
+      "source": "ap",
+      "time": "2026-12-29T01:39:39",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28294%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27574%27%20cy%3D%27116%27%20r%3D%27140%27%20fill%3D%27hsl%28334%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "The Miami Dolphins have announced that quarterback Malik\u202fWillis will be shut down for the season, with surgery required to address an undisclosed injury. The decision was reported by an AP source. [1]\n\nThe move signals a significant setback for the Dolphins\u2019 offensive plans, as Willis had been expected to compete for a starting role after a strong college career. The team\u2019s decision to shut him down indicates that the injury is serious enough to preclude him from returning in the current season. [1]\n\nWillis, a former first\u2011round pick, had spent the 2023 season on the Dolphins\u2019 practice squad and was promoted to the active roster in the offseason. The injury that led to his shutdown was not publicly detailed, and the team has not released a statement outlining the nature of the damage or the expected recovery timeline. [1]\n\nIn the NFL, a player who is \u201cshut down\u201d is typically placed on the non\u2011football injury list or the injured reserve list, depending on the timing and severity of the injury. This status removes the player from the active roster and allows the team to add a replacement without using a roster spot. [1]\n\nThe Dolphins\u2019 coaching staff and front\u2011office will now need to adjust their depth chart, potentially elevating other quarterbacks such as Tua Tagovailoa or rookie prospects. The injury also raises questions about the team\u2019s offensive strategy for the remainder of the season. [1]\n\nWillis\u2019s injury and subsequent surgery will affect not only the Dolphins\u2019 roster but also the player\u2019s career trajectory. A successful operation could see him return in the next season, but the recovery process will be closely monitored by the team\u2019s medical staff. [1]\n\nThe Dolphins have not yet announced a specific date for Willis\u2019s return or the type of surgery he will undergo. The lack of detail means that fans and analysts must wait for further updates from the team\u2019s medical department. [1]\n\nLooking ahead, the Dolphins will likely focus on maintaining roster flexibility while ensuring that Willis receives the necessary medical care. The team\u2019s next steps will involve determining whether to place him on injured reserve and how to manage the quarterback position in the interim. [1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0Jta0p1UFhIZjFMbWlNaWJLRmpSanZ4YXA0VS1NdS1vUEtOQW1zRy1LMDNtRDJ4RWpYODE4TGhBN1hqQUtNSk8zZ0MtUEl4VjVLT3FybE04YWZvb1J0THB5RDdYQ3NPcjNzN1FqNV9LRzNNbllrWTRvcElZc1hNRU5MNk1tNm81WFQ3QzdR?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0Jta0p1UFhIZjFMbWlNaWJLRmpSanZ4YXA0VS1NdS1vUEtOQW1zRy1LMDNtRDJ4RWpYODE4TGhBN1hqQUtNSk8zZ0MtUEl4VjVLT3FybE04YWZvb1J0THB5RDdYQ3NPcjNzN1FqNV9LRzNNbllrWTRvcElZc1hNRU5MNk1tNm81WFQ3QzdR?oc=5",
+      "guid": "CBMijgFBVV95cUxQN0Jta0p1UFhIZjFMbWlNaWJLRmpSanZ4YXA0VS1NdS1vUEtOQW1zRy1LMDNtRDJ4RWpYODE4TGhBN1hqQUtNSk8zZ0MtUEl4VjVLT3FybE04YWZvb1J0THB5RDdYQ3NPcjNzN1FqNV9LRzNNbllrWTRvcElZc1hNRU5MNk1tNm81WFQ3QzdR"
+    },
+    "abcau_3abf349a": {
+      "id": "abcau_3abf349a",
+      "title": "Remembering the public figures and celebrities who died in 2026 - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+      "category": "World",
+      "source": "abcau",
+      "time": "2026-12-29T01:39:48",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%2877%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27317%27%20cy%3D%27144%27%20r%3D%27140%27%20fill%3D%27hsl%28117%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "ABC News & Headlines released a list of public figures and celebrities who died in 2026, marking the year\u2019s most notable losses in a single, searchable document.\u202f[1]\n\nThe publication serves as a memorial and a public record, offering readers a consolidated view of the individuals whose careers and lives had a visible impact on society.\u202f[1]\n\nOn the day of release, the ABC article presented the names of deceased personalities from a variety of fields\u2014including politics, entertainment, sports, and the arts\u2014without providing detailed biographies. The piece was framed as part of a broader remembrance series that the network has maintained for years.\u202f[1]\n\nABC\u2019s tradition of compiling such lists stems from its long history of obituary coverage. By aggregating deaths in a single resource, the broadcaster aims to preserve public memory and provide a reference point for journalists, researchers, and the general public. This practice aligns with the network\u2019s broader commitment to comprehensive news reporting.\n\nThe families of the deceased, fans, and the wider community are the primary stakeholders affected by the list. For many, the article offers a moment of collective remembrance and a way to acknowledge the contributions of those who have passed. The list also serves as a starting point for further exploration of each individual\u2019s legacy.\n\nWhile the article itself does not delve into the specifics of each death, its existence underscores the importance of documenting public figures\u2019 passing in a timely and accessible manner. The list may prompt discussions about the cultural and societal impact of these individuals, as well as the role of media in shaping public remembrance.\n\nLooking ahead, ABC may expand upon the initial list by publishing more detailed obituaries or retrospectives for each name. The network\u2019s audience can expect additional coverage that provides context, highlights achievements, and offers personal reflections from colleagues and friends. The next steps will likely involve deeper dives into the lives and careers of the individuals named in the 2026 remembrance list.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "ABC News (Australia)",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjZRU1FvaDU5cVBrY2R2YnZKOGVjc0NDYlh5ckZtdkk1cXJhUFF4dHpDcjh0V0pmaUNHd0tNbHVnRFNTbks3RTFiaE5rZk9HMTViN2ZhZnJDM3JTbmdhb05RejFOcVBfeTNXRWlzNjlNX3ZieHREUjV2X2JQZmNGVWx1eFVtcUI4RVNvREVqUDBCOVU?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjZRU1FvaDU5cVBrY2R2YnZKOGVjc0NDYlh5ckZtdkk1cXJhUFF4dHpDcjh0V0pmaUNHd0tNbHVnRFNTbks3RTFiaE5rZk9HMTViN2ZhZnJDM3JTbmdhb05RejFOcVBfeTNXRWlzNjlNX3ZieHREUjV2X2JQZmNGVWx1eFVtcUI4RVNvREVqUDBCOVU?oc=5",
+      "guid": "CBMikwFBVV95cUxOcjZRU1FvaDU5cVBrY2R2YnZKOGVjc0NDYlh5ckZtdkk1cXJhUFF4dHpDcjh0V0pmaUNHd0tNbHVnRFNTbks3RTFiaE5rZk9HMTViN2ZhZnJDM3JTbmdhb05RejFOcVBfeTNXRWlzNjlNX3ZieHREUjV2X2JQZmNGVWx1eFVtcUI4RVNvREVqUDBCOVU"
+    },
+    "bbc_aa53651c": {
+      "id": "bbc_aa53651c",
+      "title": "England faces more water restrictions this summer unless heavy rain falls",
+      "category": "Politics",
+      "source": "bbc",
+      "time": "2026-12-29T01:41:32",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg",
+      "content": "England faces more water restrictions this summer unless heavy rain falls.\u202f[1]\n\nThe potential extension of restrictions comes as most of England remains in drought for the second consecutive year, with many southern reservoirs less than half full, raising concerns for households, farmers and industry.\u202f[1]\n\nThe latest assessment shows that most of England is in drought for the second year in a row, and many reservoirs in the south are operating at less than half capacity. As a result, authorities warn that additional restrictions could be imposed unless a significant rainfall event occurs.\u202f[1]\n\nDrought is defined by prolonged periods of below\u2011average precipitation that reduce water availability. In the UK, drought conditions are monitored by the Met Office and the Environment Agency, which assess rainfall, river flows and reservoir levels to determine the severity of water shortages.\n\nReservoirs are engineered lakes that store water for domestic, industrial and agricultural use. They are replenished by rainfall and river inflows, and their levels are closely watched by water authorities to ensure a reliable supply during dry periods.\n\nWhen reservoir levels fall below critical thresholds, local authorities may impose restrictions that limit the amount of water households can use, prohibit lawn watering, or restrict car washing. These measures are designed to conserve water until supply improves.\n\nThe restrictions affect a wide range of stakeholders, including private households that must adjust daily routines, farmers who rely on irrigation, and businesses that depend on a steady water supply. Local councils and water companies coordinate to enforce and communicate the restrictions.\n\nFor households, restrictions may mean fewer days for garden watering and longer waiting periods for water deliveries. Farmers could face reduced irrigation capacity, potentially affecting crop yields. Industries may need to adjust production schedules to accommodate lower water availability.\n\nAuthorities are monitoring rainfall forecasts and working with the Environment Agency to assess whether the current drought conditions warrant further restrictions. If heavy rain does not arrive, authorities may extend the current restrictions or introduce new measures.\n\nThe frequency of droughts in the UK has increased in recent decades, a trend that scientists attribute to broader changes in weather patterns. While the current drought is a natural variation, it highlights the vulnerability of the water supply system to prolonged dry spells.\n\nContinued low reservoir levels could lead to prolonged restrictions, affecting economic activity and daily life. The situation underscores the need for water conservation measures and may prompt discussions about long\u2011term water management strategies.\n\nWater authorities will release updated guidance as rainfall forecasts evolve. Key dates include the next assessment of reservoir levels and the potential announcement of new restrictions. Residents and businesses should stay informed through local council communications.\n\nThe Environment Agency and local water companies are collaborating to monitor reservoir levels and to plan for possible emergency measures, such as water rationing or the deployment of mobile water treatment units.\n\nThe summer\u2019s water supply hinges on rainfall; without a significant precipitation event, England may face further restrictions that will shape daily life and economic activity for months to come.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo#0"
+    },
+    "bbc_6703d293": {
+      "id": "bbc_6703d293",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "category": "World",
+      "source": "bbc",
+      "time": "2026-12-29T01:42:04",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "content": "Donald Trump has said he will not sign a bill that would impose tight limits on the export of artificial\u2011intelligence chips, but he will allow the measure to move forward without his signature. He warned that the bill would damage the United States\u2019 relationship with China.\u202f[1]\n\nThe decision matters because the legislation would restrict the sale of advanced semiconductor technology that powers AI systems, a sector in which U.S. firms dominate and China is a major customer. The outcome could influence U.S. trade policy, national\u2011security priorities, and the pace of AI development on both sides of the Pacific.\n\nTrump\u2019s statement came after the bill was introduced in Congress. He said the limits would harm U.S.\u2013China ties and that he would let the bill pass even though he would not sign it.\u202f[1]\n\nArtificial\u2011intelligence chips are a key component of modern AI applications, from language models to autonomous vehicles. U.S. companies manufacture the most advanced chips, while China has become a large market for those products. In recent years the United States has tightened export controls on high\u2011performance computing hardware to prevent technology transfer that could enhance China\u2019s military or commercial capabilities.\n\nThe bill under discussion seeks to extend those controls by setting stricter thresholds for exporting AI\u2011related semiconductor technology. It is part of a broader U.S. strategy to limit the flow of advanced technology to China, a policy that has been a source of friction between the two nations.\n\nStakeholders include U.S. chip manufacturers, Chinese technology firms, policymakers, and national\u2011security agencies. U.S. companies could face reduced revenue from Chinese customers, while Chinese firms may seek alternative suppliers or develop domestic capabilities. Policymakers on both sides will weigh the trade\u2011off between economic interests and security concerns.\n\nIf the bill passes, it could slow the growth of AI in China and alter the competitive landscape for U.S. semiconductor firms. The measure may also intensify trade tensions, prompting China to seek its own export controls or to accelerate domestic chip production.\n\nThe bill\u2019s future hinges on congressional action. While Trump\u2019s refusal to sign may delay its implementation, the measure could still become law if Congress passes it with a sufficient majority. The next steps will involve a vote in both chambers and potential executive\u2011level adjustments to the final text.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo#0"
+    },
+    "dw_076d59c8": {
+      "id": "dw_076d59c8",
+      "title": "Why South Korea's students have lost faith in another leader",
+      "category": "World",
+      "source": "dw",
+      "time": "2026-12-29T01:42:08",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://static.dw.com/image/80304529_6.jpg",
+      "content": "Students across South Korea have staged a wave of protests against President Lee\u202fJae\u202fMyung, a move that signals a growing loss of faith in his leadership.\u202f[1]\n\nThe demonstrations are driven by two main concerns: the country\u2019s worsening economic conditions and worries that the judiciary may not remain independent of executive influence.\u202f[1]\n\nIn recent weeks, students from several universities have organized marches, occupied campus spaces, and disrupted traffic to demand reforms and greater accountability.\u202f[1]\n\nStudent activism has long been a hallmark of South Korean politics, often serving as a barometer for public sentiment and a catalyst for policy change.\n\nIn a democratic system, the judiciary is expected to operate without undue influence from the executive branch, ensuring fair adjudication of disputes.\n\nRising unemployment, inflation, and the cost of living have disproportionately affected young adults, fueling frustration among the student population.\n\nThe protests affect the president, the ruling party, educational institutions, and the broader electorate, potentially reshaping the political landscape.\n\nIf the demonstrations reflect a wider erosion of confidence in Lee\u2019s leadership, they could influence upcoming electoral dynamics and policy priorities.\u202f[1]\n\nObservers will look for the government\u2019s response, any policy proposals aimed at addressing economic and judicial concerns, and whether further student mobilization follows. The available reporting does not specify upcoming actions.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "Deutsche Welle",
+          "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "original_url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf",
+      "guid": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf"
     }
   },
   "featured": {
-    "hero": "bangkokpost_86d278e3",
+    "hero": "ap_2a7ec7e0",
     "stack": [
-      "bbc_2a891063",
-      "pbs_1a02f9b0",
-      "abcau_da5d6096"
+      "abcau_3abf349a",
+      "bbc_aa53651c",
+      "bbc_6703d293"
     ],
     "latest": [
-      "abcau_da5d6096",
-      "pbs_1a02f9b0",
-      "bbc_2a891063",
-      "straitstimes_673770ad",
-      "abcau_e34ff3ab",
-      "japantimes_55046c43"
-    ],
-    "world": [
+      "bbc_6703d293",
+      "bbc_aa53651c",
+      "abcau_3abf349a",
       "bangkokpost_86d278e3",
       "abcau_da5d6096",
-      "dw_9b63f327",
-      "straitstimes_673770ad"
+      "pbs_1a02f9b0"
+    ],
+    "world": [
+      "abcau_3abf349a",
+      "bbc_6703d293",
+      "dw_076d59c8",
+      "bangkokpost_86d278e3"
     ]
   },
   "categoryIndex": {
@@ -16037,16 +16037,16 @@
       "fullfact_0d6c6c8b"
     ],
     "World": [
+      "dw_076d59c8",
+      "straitstimes_673770ad",
+      "abcau_e34ff3ab",
+      "japantimes_55046c43",
       "dw_9b63f327",
       "straitstimes_b29d7357",
       "afp_1be75609",
       "abcau_cea1ba5d",
       "france24_289e58e8",
-      "dw_85bffa25",
-      "straitstimes_6d55f427",
-      "japantimes_c582542a",
-      "bangkokpost_63ef4622",
-      "irishtimes_793b54a8"
+      "dw_85bffa25"
     ],
     "Politics": [
       "bbc_04913b0c",
@@ -16085,6 +16085,7 @@
       "googlenews_df2ab3c0"
     ],
     "Science": [
+      "bbc_2a891063",
       "npr_2e37324d",
       "nasa_6c98b8d5",
       "bbc_b9c1857a",
@@ -16093,8 +16094,7 @@
       "nasa_4f29cea3",
       "bbc_6b951721",
       "npr_443178e4",
-      "conversation_bec38536",
-      "berkeleyuniv_2609b720"
+      "conversation_bec38536"
     ],
     "Business": [
       "googlenews_799cb235",
@@ -16109,7 +16109,7 @@
       "googlenews_12f9ca23"
     ]
   },
-  "breaking": "Supreme Court suspends 25 senators in vote-manipulation case",
+  "breaking": "Remembering the public figures and celebrities who died in 2026 - ABC News & Headlines \u2013 Australian ",
   "events": [
     {
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status - The Ne",
@@ -16124,8 +16124,8 @@
   ],
   "mostRead": [
     "'Fireball' meteor shower to end the year and start 2027",
+    "Dolphins shutting down quarterback Malik Willis, who needs surgery, AP source sa",
     "\u2018Moved to tears in 3 minutes\u2019: Vertical short dramas find audience in Japan - Th",
-    "Supreme Court suspends 25 senators in vote-manipulation case",
-    "Power banks above 100Wh not allowed on SIA and Scoot flights from Jan 1 - Yahoo "
+    "Remembering the public figures and celebrities who died in 2026 - ABC News & Hea"
   ]
 }
