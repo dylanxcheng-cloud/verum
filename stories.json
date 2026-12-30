@@ -1,105 +1,5 @@
 {
   "stories": {
-    "snopes_8b1852cf": {
-      "id": "snopes_8b1852cf",
-      "title": "Did Trump post 'Why are we wasting time counting ballots?' Don't be fooled",
-      "category": "News",
-      "source": "snopes",
-      "time": "2026-10-28T05:06:39",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2026/10/trump_wasting_time_ballots_satire_feature.png",
-      "content": "A screenshot purporting to show a tweet from former President Donald Trump has circulated on social media. The image was first posted by a Facebook page called Branson Area Breaking News. [1]\n\nThe claim has attracted attention because it suggests Trump is dismissing the ballot\u2011counting process, a statement that could influence public perception of the 2024 election. The fact\u2011checker has examined the page\u2019s history and found it has shared misleading content before. [1]\n\nThe screenshot was shared on Facebook on an unspecified date. It shows a text that reads \u201cWhy are we wasting time counting ballots?\u201d The post was attributed to Trump but no official source confirms it. [1]\n\nThe fact\u2011checker notes that the page has been the subject of previous fact\u2011checking efforts. The page\u2019s content has often been flagged for inaccuracies. [1]\n\nSocial media platforms allow users to share images that appear to be official communications. Without verification, such images can spread quickly. [1]\n\nThe fact\u2011checking process involves verifying the source of the image, checking the original account, and cross\u2011referencing with reputable databases. [1]\n\nThe public, election officials, and political analysts are the primary audiences for this claim. Misinformation can affect voter trust. [1]\n\nThe page\u2019s repeated history of sharing questionable content raises concerns about the reliability of its posts. [1]\n\nIf the screenshot is not authentic, it could contribute to confusion about the legitimacy of the electoral process. [1]\n\nThe fact\u2011checker will continue to monitor the page for further claims and may investigate the origin of the screenshot. [1]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Snopes",
-          "url": "https://www.snopes.com/fact-check/trump-wasting-time-ballots-post/"
-        }
-      ],
-      "original_url": "https://www.snopes.com/fact-check/trump-wasting-time-ballots-post/",
-      "guid": "https://www.snopes.com/fact-check/trump-wasting-time-ballots-post/"
-    },
-    "guardian_de65d08b": {
-      "id": "guardian_de65d08b",
-      "title": "Chancellor targets cost of living crisis in budget for a \u2018difficult moment\u2019",
-      "category": "Politics",
-      "source": "guardian",
-      "time": "2026-10-28T05:06:58",
-      "read": "3 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/1f01f687ba484049be0fb12e06268ef777858455/1242_1688_4092_3275/master/4092.jpg?width=140&quality=85&auto=format&fit=max&s=fe79a0542156eeca5bbd8ff0186ff7f2",
-      "content": "John Healey, the newly appointed chancellor, delivered his first budget on Wednesday, acknowledging that the United Kingdom is facing a \u201cdifficult moment\u201d and promising modest measures to ease the cost\u2011of\u2011living crisis that has gripped households across the country.\u202f[1]\n\nThe budget, presented against a backdrop of global economic turbulence, aims to give citizens a brief respite from rising prices while deferring more substantial policy decisions to a later stage.\u202f[1]\n\nIn his speech, Healey stressed that the government\u2019s priority is to put the country on a better path, signalling a \u201cfresh hope for the future\u201d even as he admitted that the immediate challenges remain steep.\u202f[1]\n\nHe outlined a plan to provide households with breathing space from the escalating cost of living, a move intended to soften the impact of inflation and energy price hikes that have been a central concern for many families.\u202f[1]\n\nThe chancellor made clear that the budget will feature only modest policies, with significant reforms and decisions postponed until a more favourable economic environment can be secured.\u202f[1]\n\nKey decisions, such as potential changes to tax rates or welfare spending, were deliberately deferred, allowing the government to maintain fiscal flexibility amid uncertain global markets.\u202f[1]\n\nHealey\u2019s remarks came as the world grapples with volatile commodity prices, supply\u2011chain disruptions, and shifting monetary policy, all of which contribute to the turbulent economic backdrop facing the UK.\u202f[1]\n\nA national budget is an annual statement that outlines the government\u2019s fiscal strategy, including revenue forecasts, spending plans, and economic policy priorities.\u202fIt is traditionally presented by the chancellor of the Exchequer and serves as a roadmap for the country\u2019s financial future.\n\nThe cost\u2011of\u2011living crisis, driven largely by inflation and high energy costs, has placed significant strain on households, prompting widespread calls for government intervention to protect consumers from escalating expenses.\u202fIt has become a central theme in recent political discourse and a key focus of fiscal policy discussions.\n\nHouseholds are the primary stakeholders in this budget, as the measures proposed aim to reduce the immediate burden of rising prices and provide a temporary cushion against economic pressure.\u202fThe chancellor\u2019s emphasis on breathing space reflects an attempt to address the most urgent concerns of ordinary citizens.\n\nBusinesses, particularly small and medium\u2011sized enterprises, also feel the impact of the cost\u2011of\u2011living crisis through increased operating costs and reduced consumer spending.\u202fThe budget\u2019s modest approach may limit the extent to which the government can support these firms directly in the short term.\n\nWhile the budget offers some relief for households, the deferral of major policy decisions means that long\u2011term structural issues\u2014such as housing affordability, wage growth, and public sector investment\u2014remain unresolved.\u202fThe government\u2019s cautious stance may be seen as a pragmatic response to current economic volatility.\n\nThe chancellor\u2019s strategy signals a preference for incremental change over sweeping reforms, a move that could preserve fiscal stability but may also delay necessary adjustments to the economic framework.\u202fThis approach reflects a balancing act between immediate relief and the need to maintain a sustainable fiscal trajectory.\n\nLooking ahead, Parliament will debate the budget\u2019s provisions, and the government will likely announce more detailed measures in subsequent sessions.\u202fKey dates include the scheduled parliamentary vote on the budget and the deadline for implementing any announced fiscal adjustments.\u202fThe public and political opposition will closely monitor how the deferred decisions are eventually addressed.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/uk-news/2026/oct/27/john-healey-budget-help-with-cost-of-living-deferring-decisions-on-tax-and-spending"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/uk-news/2026/oct/27/john-healey-budget-help-with-cost-of-living-deferring-decisions-on-tax-and-spending",
-      "guid": "https://www.theguardian.com/uk-news/2026/oct/27/john-healey-budget-help-with-cost-of-living-deferring-decisions-on-tax-and-spending"
-    },
-    "googlenews_8b07cb5b": {
-      "id": "googlenews_8b07cb5b",
-      "title": "Fed meeting live updates: No hike expected, but all eyes on Warsh for what's next - CNBC",
-      "category": "Business",
-      "source": "googlenews",
-      "time": "2026-10-28T12:30:55",
-      "read": "3 min read",
-      "mode": "long",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/3840px-Hollywood_sign_%288485145044%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "content": "The Federal Reserve\u2019s October policy meeting concluded with a decision to keep interest rates unchanged, a move that surprised some market participants who had expected a modest hike. The meeting\u2019s outcome was closely watched because it comes at a time when the Fed is balancing persistent inflationary pressures against the backdrop of an upcoming midterm election. In addition, the meeting\u2019s focus on Governor Christopher Warsh\u2019s comments has drawn attention to the potential for future policy shifts.\u00a0[1]\n\nThe decision matters for a broad range of stakeholders. For households, the cost of borrowing for mortgages, auto loans, and credit cards will remain at current levels, which could influence spending and saving decisions. For businesses, the stability of rates provides a predictable environment for investment and financing. For the political landscape, the Fed\u2019s stance may affect campaign narratives around the economy and influence voter sentiment as the midterms approach.\u00a0[3]\n\nDuring the meeting, Fed officials reiterated that the current policy rate remains too high to curb inflation but not high enough to trigger a recession. The central bank\u2019s statement emphasized that the decision to hold rates steady reflects a cautious approach to monetary policy, given the uncertainty surrounding inflation trends and the economic impact of the election cycle. Governor Warsh\u2019s remarks, which highlighted the need for continued vigilance, were singled out by analysts as a potential signal that the Fed may revisit its stance in the coming months.\u00a0[5]\n\nIn a separate development, a federal judge in Los Angeles ruled that a prosecutor appointed by former President Donald Trump is not serving legally. The ruling centers on questions of appointment authority and the legality of the prosecutor\u2019s tenure. While the case is distinct from monetary policy, it underscores ongoing legal challenges related to appointments made during the Trump administration.\u00a0[2]\n\nThe Federal Reserve\u2019s primary mandate is to promote maximum employment, stable prices, and moderate long\u2011term interest rates. The institution meets quarterly to assess economic data and decide on the federal funds target rate, a key lever that influences borrowing costs across the economy. The policy decision is typically announced with a statement that outlines the Fed\u2019s assessment of economic conditions and its outlook for future policy.\u00a0[4]\n\nChristopher Warsh has served as a member of the Federal Open Market Committee since 2019 and is known for his data\u2011driven approach to monetary policy. His comments during the October meeting were interpreted by some as an indication that the Fed may consider tightening policy more aggressively if inflation does not show signs of easing. Warsh\u2019s role as a senior policymaker places him at the center of discussions about the Fed\u2019s future path.\u00a0[5]\n\nThe Fed\u2019s decision to hold rates steady has implications for financial markets. Bond yields, which are sensitive to expectations of future policy, may adjust in response to the Fed\u2019s stance, while equity markets could interpret the decision as a sign of continued economic resilience or, conversely, as a warning of potential tightening. Investors will be watching the Fed\u2019s subsequent communications for clues about the timing and magnitude of any future rate changes.\u00a0[1]\n\nThe judge\u2019s ruling on the Los Angeles prosecutor has ramifications for the legal community and the broader debate over the legitimacy of appointments made during the Trump administration. The decision may prompt further scrutiny of other appointments and could influence ongoing investigations into the conduct of former officials. The outcome of the case will likely be monitored by legal scholars and policymakers concerned with the rule of law and the integrity of federal appointments.\u00a0[2]\n\nLooking ahead, the Fed\u2019s next meeting will be a key event for markets and policymakers. Analysts expect the central bank to provide more detail on its inflation outlook and to clarify whether it intends to maintain the current stance or shift toward tightening. The political calendar will also play a role, as the midterm elections could influence the Fed\u2019s assessment of labor market conditions and fiscal policy expectations.\u00a0[3]\n\nThe legal case involving the Los Angeles prosecutor will continue to unfold as the court considers the arguments presented by both sides. The outcome could set a precedent for how appointment authority is interpreted in future cases and may affect the functioning of the Department of Justice. Observers will be watching for any appeals or further judicial decisions that could alter the ruling\u2019s impact.\u00a0[2]",
-      "sources": [
-        {
-          "n": 1,
-          "label": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMUlxMlhyZGowTmtxUW9oU1NrQjU1UzBWd0pobmpmdG83UHBURXhSSkgydEdTZnFJY2J2VFpJOGZGOWJlMGc5VEhxaW5EVmRYZ2NHZHJPZXhhV3NSazdDb0NpSWZMc3hBMnBYS210Nm5PNzRJTWfSAXtBVV95cUxPRWNadTVHenE4RU90Q0FxX0lOWjJWamVmRm4xUnk1cVJlZkFaeDRjX21iX1FKZEhYRmZVWFBPWDhUQks0elVQbjU5U2NVbTdGNWdsS1Y0Slo2SE9zTFhjc2EwQU9EaHRoR3pWN3Y2UmM2TmswVUxTODJObXc?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMUlxMlhyZGowTmtxUW9oU1NrQjU1UzBWd0pobmpmdG83UHBURXhSSkgydEdTZnFJY2J2VFpJOGZGOWJlMGc5VEhxaW5EVmRYZ2NHZHJPZXhhV3NSazdDb0NpSWZMc3hBMnBYS210Nm5PNzRJTWfSAXtBVV95cUxPRWNadTVHenE4RU90Q0FxX0lOWjJWamVmRm4xUnk1cVJlZkFaeDRjX21iX1FKZEhYRmZVWFBPWDhUQks0elVQbjU5U2NVbTdGNWdsS1Y0Slo2SE9zTFhjc2EwQU9EaHRoR3pWN3Y2UmM2TmswVUxTODJObXc?oc=5",
-      "guid": "CBMidkFVX3lxTE1tMUlxMlhyZGowTmtxUW9oU1NrQjU1UzBWd0pobmpmdG83UHBURXhSSkgydEdTZnFJY2J2VFpJOGZGOWJlMGc5VEhxaW5EVmRYZ2NHZHJPZXhhV3NSazdDb0NpSWZMc3hBMnBYS210Nm5PNzRJTWfSAXtBVV95cUxPRWNadTVHenE4RU90Q0FxX0lOWjJWamVmRm4xUnk1cVJlZkFaeDRjX21iX1FKZEhYRmZVWFBPWDhUQks0elVQbjU5U2NVbTdGNWdsS1Y0Slo2SE9zTFhjc2EwQU9EaHRoR3pWN3Y2UmM2TmswVUxTODJObXc"
-    },
-    "conversation_7f4fd8f9": {
-      "id": "conversation_7f4fd8f9",
-      "title": "How religion collided with race and politics in Brazil\u2019s presidential election",
-      "category": "Science",
-      "source": "conversation",
-      "time": "2026-10-28T12:31:00",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://images.theconversation.com/files/768433/original/file-20261027-52-3kiu9g.jpg?ixlib=rb-4.1.1&amp;rect=0%2C270%2C3239%2C1619&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop",
-      "content": "Religion has become an important factor in Brazilian politics, but to see the whole picture, one must analyze diversity within churches, a political scientist writes. [1]\n\nThe growing influence of religious affiliation on voting patterns and political endorsements has made the internal composition of religious communities a key variable for understanding electoral outcomes.\n\nThe political scientist\u2019s recent analysis highlights that while religion is a significant factor, the heterogeneity of beliefs and priorities within major churches can lead to divergent political preferences among their members.\n\nBrazil\u2019s religious landscape is dominated by Catholicism, but evangelical Protestantism has expanded rapidly over the past few decades, alongside smaller streams of Pentecostalism, Afro\u2011Brazilian religions, and indigenous faiths.\n\nHistorically, the Catholic Church has played a prominent role in social and political life, but the rise of evangelical denominations has shifted the balance of religious influence, with leaders often publicly endorsing candidates and mobilizing congregations.\n\nThe electoral system in Brazil allows for broad participation, and religious leaders can use their platforms to shape public opinion, though they do not have formal political power.\n\nPoliticians seek the support of religious groups to secure votes, while religious leaders aim to protect their communities\u2019 interests and promote moral agendas; voters navigate these influences when deciding whom to support.\n\nCivil society organizations monitor the intersection of faith and politics to ensure that religious influence does not undermine democratic principles or marginalize minority voices.\n\nThe diversity within churches means that a single religious endorsement does not guarantee uniform support; internal debates over social issues such as abortion, education, and economic policy can split congregations.\n\nThis fragmentation may reduce the predictability of religious voting blocs, prompting political parties to tailor messages to specific subgroups within larger denominations.\n\nUpcoming national elections will test how religious diversity shapes campaign strategies; observers will look for patterns in endorsements, voter turnout among different faith communities, and any shifts in policy priorities.\n\nUnderstanding the nuanced composition of Brazil\u2019s religious communities is essential for accurately assessing the role of faith in politics and for anticipating how these dynamics will influence future electoral outcomes.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Conversation",
-          "url": "https://theconversation.com/how-religion-collided-with-race-and-politics-in-brazils-presidential-election-294761"
-        }
-      ],
-      "original_url": "https://theconversation.com/how-religion-collided-with-race-and-politics-in-brazils-presidential-election-294761",
-      "guid": "tag:theconversation.com,2011:article/294761"
-    },
-    "japantimes_654f482e": {
-      "id": "japantimes_654f482e",
-      "title": "Takaichi and Merz pledge to boost economic security and tech cooperation",
-      "category": "World",
-      "source": "japantimes",
-      "time": "2026-10-28T12:31:40",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/10/28/571022.jpg",
-      "content": "Japanese Economy Minister Takaichi and German official Merz announced a joint commitment to strengthen economic security and technology cooperation, while expressing grave concern over economic coercion. [1]\n\nThe pledge signals a coordinated effort by two of the world\u2019s largest economies to protect supply chains for critical minerals and advanced technologies amid growing geopolitical tensions. [1]\n\nIn the announcement, the leaders outlined plans to deepen collaboration in research, development, and policy coordination, aiming to reduce reliance on external suppliers for essential materials. [1]\n\nThey also warned that arbitrary export restrictions and retaliatory measures on critical minerals threaten the stability of global trade and could undermine the resilience of both nations\u2019 industrial bases. [1]\n\nEconomic security generally refers to a country\u2019s capacity to maintain access to essential goods and services, especially when faced with political pressure or market disruptions.\n\nCritical minerals\u2014such as lithium, cobalt, and rare earth elements\u2014are indispensable for batteries, electronics, and defense systems, making their supply chains a strategic priority for industrialized nations.\n\nIn recent years, several countries have employed export controls as a tool of coercion, prompting concerns about the vulnerability of global supply chains and the potential for trade disputes.\n\nStakeholders in this initiative include technology firms, mining companies, and defense contractors in both Japan and Germany, as well as consumers who depend on a stable flow of advanced components.\n\nBy fostering joint research and development, the two governments hope to create domestic capabilities that lessen dependence on foreign sources for critical materials.\n\nThe pledge also raises questions about how the governments will navigate existing trade agreements and regulatory frameworks, particularly in the context of multilateral commitments.\n\nStrengthening cooperation could enhance resilience against supply chain shocks, but it may also prompt other nations to adopt similar protective measures, potentially intensifying economic competition.\n\nBoth governments are expected to outline concrete steps\u2014such as joint research initiatives or policy alignment\u2014within the coming months, with key milestones likely set for the end of the fiscal year.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Japan Times",
-          "url": "https://www.japantimes.co.jp/business/2026/10/28/takaichi-merz-meeting/"
-        }
-      ],
-      "original_url": "https://www.japantimes.co.jp/business/2026/10/28/takaichi-merz-meeting/",
-      "guid": "https://www.japantimes.co.jp/article/648371/"
-    },
     "bbc_41bc3761": {
       "id": "bbc_41bc3761",
       "title": "Chris Mason: Budget needs to go some way towards delivering PM's promises",
@@ -15999,32 +15899,133 @@
       ],
       "original_url": "https://www.snopes.com/news/2026/12/29/trump-congress-approval-cuba-strikes/",
       "guid": "https://www.snopes.com/news/2026/12/29/trump-congress-approval-cuba-strikes/"
+    },
+    "irishtimes_3277e5d4": {
+      "id": "irishtimes_3277e5d4",
+      "title": "Muslim Sisters of \u00c9ire soup run \u2018can\u2019t be stopped\u2019 despite Islamophobic abuse",
+      "category": "World",
+      "source": "irishtimes",
+      "time": "2026-12-30T13:56:42",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://www.irishtimes.com/resizer/v2/KKGU5GTMGY4Q7SI52K7TR2I6GU.jpg?auth=24f98e8a87d87d0fc6d2b8c3207d7c770e68717defa541b2c6dbf1339b56c0d9&smart=true&width=630&height=350",
+      "content": "The soup run run by the Muslim Sisters of \u00c9ire is continuing, the charity says, \u201ccan\u2019t be stopped\u201d despite Islamophobic abuse. [1]\n\nThe persistence of the soup run underscores how hate can be met with community resilience and the importance of public support for vulnerable groups. [1]\n\nThe Muslim Sisters of \u00c9ire have been distributing free hot meals to people in need through a regular soup run. The charity has faced a wave of Islamophobic messages and harassment, yet the volunteers and staff have maintained the service. The founder of the charity has publicly addressed the situation, noting that the outpouring of supportive messages outweighs the negative ones. [1]\n\nThe founder said that messages of support hold far more weight than those of hate. [1]\n\nSoup runs are a common form of charitable work in Ireland, often organized by local community groups to provide free meals to those experiencing food insecurity. Volunteers typically prepare and serve hot dishes to individuals and families in the neighbourhood.\n\nIslamophobia refers to prejudice, hostility, or discrimination directed at Muslims or those perceived to be Muslim. In recent years, it has manifested in online hate speech, targeted harassment, and, in some cases, physical intimidation.\n\nThe stakeholders in this situation include the Muslim Sisters of \u00c9ire, its volunteers, the recipients of the soup run, and the broader Muslim community in the area. The charity\u2019s staff and volunteers are directly affected by the harassment, while the recipients benefit from the continued provision of meals.\n\nThe continued operation of the soup run demonstrates the charity\u2019s resilience and the power of supportive community messages. By maintaining the service, the Muslim Sisters of \u00c9ire provide a tangible example of how collective goodwill can counteract hate.\n\nThe incident highlights the need for stronger protections against hate speech and for mechanisms that allow charities to report and address harassment. It also points to the importance of public solidarity in sustaining community initiatives that serve vulnerable populations.\n\nLooking ahead, the charity may seek legal or police assistance to address the harassment it has received. Community groups and local authorities may also consider additional support measures to protect the volunteers and ensure the soup run can continue safely.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Irish Times",
+          "url": "https://www.irishtimes.com/ireland/social-affairs/2026/12/30/muslim-sisters-of-eire-soup-run-cant-be-stopped-despite-islamophobic-abuse/"
+        }
+      ],
+      "original_url": "https://www.irishtimes.com/ireland/social-affairs/2026/12/30/muslim-sisters-of-eire-soup-run-cant-be-stopped-despite-islamophobic-abuse/",
+      "guid": "https://www.irishtimes.com/ireland/social-affairs/2026/12/30/muslim-sisters-of-eire-soup-run-cant-be-stopped-despite-islamophobic-abuse/"
+    },
+    "bbc_7e6ad34a": {
+      "id": "bbc_7e6ad34a",
+      "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+      "category": "Health",
+      "source": "bbc",
+      "time": "2026-12-30T13:56:44",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0aaa/live/d25d2d20-0377-11f2-857b-116d6e26972c.jpg",
+      "content": "The National Health Service (NHS) has issued a public health advisory warning that the end\u2011of\u2011year festive period may see a rise in heart attacks, urging people to be alert to the signs of a cardiac event.\u202f[1]\n\nThe warning is significant because heart attacks remain a leading cause of death in the United Kingdom, and any seasonal increase could strain emergency services and affect patient outcomes.\u202f[1]\n\nIn the advisory, the NHS specifically cautions that the holiday season appears to heighten the risk of heart attacks and lists the key symptoms that should prompt immediate medical attention.\u202f[1] The notice, aimed at the general public, was released in the weeks leading up to Christmas and New Year\u2019s Day.\n\nHeart attacks, or acute myocardial infarctions, occur when blood flow to a part of the heart muscle is blocked, often by a blood clot.\u202fThe NHS routinely monitors cardiovascular health and publishes guidance on risk factors such as diet, physical inactivity, and stress.\u202fThe festive period can exacerbate these factors through increased alcohol consumption, late meals, and heightened social and emotional stress, all of which are known contributors to cardiac events.\u202f(General context)\n\nThe NHS has a long history of issuing seasonal health advisories.\u202fThese notices typically include background on the health issue, recommended preventive measures, and a list of warning signs.\u202fPrevious advisories have addressed flu outbreaks, heat\u2011wave related illnesses, and seasonal allergies.\u202f(General context)\n\nPatients with known heart disease, as well as the broader population, are the primary audience for this warning.\u202fHealthcare providers, including general practitioners and emergency department staff, are also advised to be vigilant for an anticipated uptick in cardiac presentations during the holidays.\u202f(General context)\n\nEmergency services may experience increased demand for ambulance dispatches and hospital admissions for suspected heart attacks.\u202fThe NHS\u2019s capacity to manage this potential surge is a concern for policymakers and frontline staff alike.\u202f(General context)\n\nBy highlighting the symptoms early, the NHS hopes to encourage individuals to seek care promptly, which can improve survival rates and reduce complications.\u202fThe advisory also serves to remind the public that lifestyle choices during the holidays can have immediate health consequences.\u202f(Analysis)\n\nThe NHS has not yet outlined specific follow\u2011up actions or a timetable for monitoring the situation.\u202fIt remains to be seen whether additional guidance will be issued as the holiday season progresses.\u202f[1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo#0"
+    },
+    "japantimes_033389c2": {
+      "id": "japantimes_033389c2",
+      "title": "Sumitomo Mitsui to take control of Yes Bank in $5.7 billion deal",
+      "category": "World",
+      "source": "japantimes",
+      "time": "2026-12-30T13:58:04",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581879.JPG",
+      "content": "Sumitomo Mitsui will take control of Yes Bank in a $5.7\u202fbillion deal.\u202f[1]\n\nThe acquisition marks a significant entry for a Japanese bank into India\u2019s banking sector, potentially reshaping competition and providing Yes Bank with much\u2011needed capital.\u202f[1]\n\nThe transaction, announced by both banks, will see Sumitomo Mitsui acquire a controlling stake in Yes Bank for $5.7\u202fbillion.\u202f[1] As part of the agreement, SMBC India\u2019s four onshore branches in India will be merged into Yes Bank\u2019s network.\u202f[1]\n\nYes Bank, a private Indian bank, has faced regulatory scrutiny in recent years. Sumitomo Mitsui is a Japanese financial group with a global presence.\n\nIn a typical bank takeover, the acquiring institution purchases a majority of shares, gaining control over operations. The merging of branches consolidates physical presence.\n\nThe deal affects shareholders of both banks, employees, and customers. Shareholders of Yes Bank will receive a premium for their shares. Employees at SMBC India\u2019s four branches will transition to Yes Bank.\n\nThe acquisition could increase Yes Bank\u2019s capital base, helping it meet regulatory requirements. It also expands Sumitomo Mitsui\u2019s footprint in India.\n\nAnalysts suggest the move could improve liquidity and broaden product offerings. It may also prompt other foreign banks to consider entry.\n\nThe transaction will require regulatory approval from Indian authorities and the Japanese regulator. The closing date is expected in the next quarter.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/30/sumitomo-mitsui-yes-bank-deal/"
+        }
+      ],
+      "original_url": "https://www.japantimes.co.jp/business/2026/12/30/sumitomo-mitsui-yes-bank-deal/",
+      "guid": "https://www.japantimes.co.jp/article/650924/"
+    },
+    "pbs_41ae3f8e": {
+      "id": "pbs_41ae3f8e",
+      "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
+      "category": "News",
+      "source": "pbs",
+      "time": "2026-12-30T13:58:29",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26364351567245-1024x683.jpg",
+      "content": "Pope Leo XIV has urged that the United States and Cuba engage in urgent talks, insisting that the well\u2011being of the Cuban people be the central focus and that the island\u2019s national sovereignty be respected.\u202f[1]\n\nThe statement comes at a time when U.S.\u2011Cuba relations remain one of the longest\u2011standing diplomatic standoffs in the Western Hemisphere. By highlighting the Cuban populace and sovereignty, the Pope signals that any negotiation should prioritize human welfare over political posturing, a stance that could influence both governments\u2019 approaches to the stalled dialogue.\n\nIn a recent address, Pope Leo XIV called for immediate U.S.-Cuba negotiations, stressing that the Cuban people\u2019s interests must guide any discussion and that Cuba\u2019s sovereignty must be upheld.\u202f[1]\n\nThe Pope, as the spiritual leader of the worldwide Catholic Church, has historically used his platform to comment on international affairs, particularly when human rights or humanitarian concerns are at stake. His remarks reflect a tradition of the papacy engaging in diplomatic outreach, though the Pope does not hold formal political power in any nation.\n\nU.S. and Cuban relations have been strained since the 1960s, when the U.S. imposed a trade embargo following Cuba\u2019s alignment with the Soviet bloc. The Obama administration briefly eased restrictions, but the Trump administration reinstated many of the earlier sanctions. The current status remains a mix of limited engagement and ongoing economic constraints.\n\nCuban sovereignty refers to the island nation\u2019s right to self\u2011governance and control over its internal affairs without external interference. The issue has been central to U.S. policy, which has historically viewed the Cuban government as a target for intervention.\n\nKey stakeholders in this situation include the U.S. federal government, the Cuban state apparatus, the Cuban citizenry, the Catholic Church, and the broader international community. Each group has distinct interests: the U.S. seeks to promote democratic values and counter perceived communist influence; Cuba aims to preserve its political system and economic independence; the Church seeks to protect its congregants and advocate for peace.\n\nFor Cuban citizens, the Pope\u2019s emphasis on their welfare underscores the human dimension of the diplomatic impasse. It reminds policymakers that any resolution must address everyday concerns such as access to medicine, economic opportunity, and civil liberties.\n\nU.S. policymakers may view the Pope\u2019s appeal as a moral impetus to revisit the embargo or to open new channels of communication. The call could also affect public opinion, potentially increasing pressure on elected officials to engage in dialogue.\n\nThe Vatican maintains diplomatic relations with many countries, including Cuba, and often acts as a neutral intermediary in international disputes. While the Pope\u2019s statements are not binding, they can carry significant moral weight and encourage dialogue among parties that might otherwise remain isolated.\n\nThe Pope\u2019s remarks may prompt both governments to reassess their positions, especially if the Vatican offers to facilitate meetings or provide a platform for discussion. However, the practical impact will depend on the willingness of U.S. and Cuban officials to translate moral appeals into concrete policy steps.\n\nObservers should watch for any forthcoming diplomatic initiatives, such as the reopening of embassies, the resumption of trade talks, or the Vatican\u2019s involvement in mediating a new round of negotiations. Key dates will likely hinge on upcoming U.S. congressional sessions and Cuban leadership meetings, while the Vatican may announce further outreach efforts in the coming weeks.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty"
+        }
+      ],
+      "original_url": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty",
+      "guid": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty"
+    },
+    "straitstimes_53a5f3a8": {
+      "id": "straitstimes_53a5f3a8",
+      "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - The Straits Times",
+      "category": "World",
+      "source": "straitstimes",
+      "time": "2026-12-30T13:58:57",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28221%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27541%27%20cy%3D%2782%27%20r%3D%27140%27%20fill%3D%27hsl%28261%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "India has directed its banking sector to conduct cyberattack simulations in response to a surge in AI\u2011powered threats.\u202f[1]\n\nThe directive underscores the growing concern that artificial\u2011intelligence tools are being used by cybercriminals to craft more sophisticated phishing campaigns, automate malware deployment, and bypass traditional security controls. Banks, which hold vast amounts of customer data and are integral to the nation\u2019s financial stability, are therefore being asked to test and strengthen their defenses.\n\nAccording to sources, Indian authorities have asked banks to run simulated attacks that mimic the tactics, techniques, and procedures of AI\u2011driven adversaries. The move is intended to improve the sector\u2019s ability to detect, respond to, and recover from such incidents. The directive comes amid reports that AI\u2011powered threats are mounting.\u202f[1]\n\nWhile the specific requirements of the directive are not yet public, it is expected to encourage banks to adopt more rigorous testing regimes. These could include penetration testing, tabletop exercises, and other forms of red\u2011team/blue\u2011team drills that focus on AI\u2011enabled attack vectors.\n\nCyberattack simulations are a common practice in the banking industry worldwide. They involve creating controlled, realistic scenarios to evaluate the effectiveness of security controls, incident\u2011response teams, and recovery procedures. By exposing weaknesses before a real attack occurs, institutions can reduce the likelihood of data breaches and financial losses.\n\nAI\u2011powered threats refer to attacks that leverage machine learning to automate the discovery of vulnerabilities, generate convincing phishing content, or adapt malware to evade detection. The rapid evolution of these tools has prompted regulators in several countries to call for stronger preparedness measures.\n\nThe primary stakeholders in this initiative are the banks themselves, which must allocate resources for testing and training. Customers benefit from stronger security, while regulators gain confidence that the financial system is resilient against emerging cyber risks. The broader economy also stands to gain from reduced systemic risk.\n\nImplementing comprehensive simulation programs may require banks to invest in new technologies, hire specialized staff, and develop detailed playbooks. While the upfront costs could be significant, the potential savings from preventing a breach\u2014both in terms of direct financial loss and reputational damage\u2014are likely to outweigh them.\n\nIf banks adopt rigorous simulation practices, India could set a benchmark for cyber resilience in emerging markets. Such a standard may influence other sectors, prompting a wider adoption of AI\u2011aware security testing across the economy.\n\nThe next steps for banks will likely involve the release of detailed guidelines, a timeline for implementation, and monitoring mechanisms to assess compliance. The available reporting does not specify when banks must begin simulations or how compliance will be measured.\n\nThe directive also raises broader questions about the dual role of AI in both threat and defense. Banks will need to balance the use of AI for security\u2014such as automated threat detection\u2014with the risk that adversarial AI could undermine those same defenses.\n\nIn the coming months, regulators may issue further instructions or conduct audits to ensure banks meet the new expectations. The outcome of these efforts will shape India\u2019s cybersecurity posture and its reputation as a secure financial hub.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWU1BekVaWnBldi11aDRhUG85S05oNU04ZEhRTENObWRVUkZMb1l4UFM0cWhmY1JBVXQ5UWVTVGF6R19obXVEXzZrNUgyM3FXTTdJQ1BCWV9UdXlXeUIzSHNTR0MtWlZvMjJ2U05DMUJvWUpTZUhRU3p5QnY2WFZzWUVuZ09oOS1yZ05QX0hudzByZGVsd0E5WV9ZY0k5OUkzaW9Dbzh4WDhYb1lVZGU1SnRKM0ZYZHp1SUpoTkpKRHVMNnlk?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWU1BekVaWnBldi11aDRhUG85S05oNU04ZEhRTENObWRVUkZMb1l4UFM0cWhmY1JBVXQ5UWVTVGF6R19obXVEXzZrNUgyM3FXTTdJQ1BCWV9UdXlXeUIzSHNTR0MtWlZvMjJ2U05DMUJvWUpTZUhRU3p5QnY2WFZzWUVuZ09oOS1yZ05QX0hudzByZGVsd0E5WV9ZY0k5OUkzaW9Dbzh4WDhYb1lVZGU1SnRKM0ZYZHp1SUpoTkpKRHVMNnlk?oc=5",
+      "guid": "CBMixAFBVV95cUxNWU1BekVaWnBldi11aDRhUG85S05oNU04ZEhRTENObWRVUkZMb1l4UFM0cWhmY1JBVXQ5UWVTVGF6R19obXVEXzZrNUgyM3FXTTdJQ1BCWV9UdXlXeUIzSHNTR0MtWlZvMjJ2U05DMUJvWUpTZUhRU3p5QnY2WFZzWUVuZ09oOS1yZ05QX0hudzByZGVsd0E5WV9ZY0k5OUkzaW9Dbzh4WDhYb1lVZGU1SnRKM0ZYZHp1SUpoTkpKRHVMNnlk"
     }
   },
   "featured": {
-    "hero": "pbs_d2104b3e",
+    "hero": "irishtimes_3277e5d4",
     "stack": [
-      "cna_dce4c5e1",
-      "npr_90570568",
-      "bangkokpost_4a728b25"
+      "bbc_7e6ad34a",
+      "japantimes_033389c2",
+      "pbs_41ae3f8e"
     ],
     "latest": [
+      "pbs_41ae3f8e",
+      "japantimes_033389c2",
+      "bbc_7e6ad34a",
+      "pbs_d2104b3e",
       "bangkokpost_4a728b25",
-      "npr_90570568",
-      "cna_dce4c5e1",
-      "france24_1803645d",
-      "ap_63cdfc21",
-      "japantimes_e96828c6"
+      "npr_90570568"
     ],
     "world": [
-      "cna_dce4c5e1",
-      "bangkokpost_4a728b25",
-      "france24_1803645d",
-      "japantimes_e96828c6"
+      "irishtimes_3277e5d4",
+      "japantimes_033389c2",
+      "straitstimes_53a5f3a8",
+      "cna_dce4c5e1"
     ]
   },
   "categoryIndex": {
     "News": [
+      "ap_63cdfc21",
       "snopes_648cb1b8",
       "snopes_3776ce75",
       "npr_e02fbee4",
@@ -16033,20 +16034,19 @@
       "ap_941c4929",
       "pbs_0aa0aade",
       "npr_e58e8634",
-      "ap_65292d1c",
-      "npr_811fac0d"
+      "ap_65292d1c"
     ],
     "World": [
+      "straitstimes_53a5f3a8",
+      "cna_dce4c5e1",
+      "france24_1803645d",
+      "japantimes_e96828c6",
       "france24_bc90c1fb",
       "straitstimes_f7552521",
       "cna_08662b11",
       "bbc_6703d293",
       "abcau_3abf349a",
-      "bangkokpost_86d278e3",
-      "abcau_da5d6096",
-      "dw_076d59c8",
-      "straitstimes_673770ad",
-      "abcau_e34ff3ab"
+      "bangkokpost_86d278e3"
     ],
     "Politics": [
       "bbc_aa53651c",
@@ -16109,7 +16109,7 @@
       "googlenews_12f9ca23"
     ]
   },
-  "breaking": "Oracle borrowing up to $16 billion to buy OpenAI's Jalape\u00f1o chips, the Information reports - CNA",
+  "breaking": "Muslim Sisters of \u00c9ire soup run \u2018can\u2019t be stopped\u2019 despite Islamophobic abuse",
   "events": [
     {
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status - The Ne",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
-    "Experts assess fallout and stakes of U.S. strikes on Cuba",
     "Trump plans to ban money transfers from the US to Somalia",
-    "Oracle borrowing up to $16 billion to buy OpenAI's Jalape\u00f1o chips, the Informati",
-    "'Fireball' meteor shower to end the year and start 2027"
+    "Be vigilant for end-of-year heart attack spike, NHS warns",
+    "Muslim Sisters of \u00c9ire soup run \u2018can\u2019t be stopped\u2019 despite Islamophobic abuse",
+    "Experts assess fallout and stakes of U.S. strikes on Cuba"
   ]
 }
