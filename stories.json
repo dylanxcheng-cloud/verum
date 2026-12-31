@@ -1,85 +1,5 @@
 {
   "stories": {
-    "guardian_ef655072": {
-      "id": "guardian_ef655072",
-      "title": "Perimenopause is everywhere. How do you know if you\u2019re in it? - video",
-      "category": "Science",
-      "source": "guardian",
-      "time": "2026-10-28T22:26:14",
-      "read": "2 min read",
-      "mode": "long",
-      "image": "https://i.guim.co.uk/img/media/fe27c5981dc3cb88af36503d0f6724e622bdb1e2/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=4e89f78d5b31b10a0104dff21b30d5c8",
-      "content": "Perimenopause has become a hot topic, with celebrities sharing their experiences and doctors offering tips and advice online. Yet, alongside the growing awareness, a rising number of women are encountering misinformation about treatments such as hormone\u2011replacement therapy (HRT). [1]\n\nThe surge in public discussion matters because the information women receive can shape their health choices. When guidance is unclear or inaccurate, it can lead to unnecessary anxiety or the use of ineffective or harmful therapies. [1]\n\nThe video in question follows journalist Madeleine Finlay as she interviews two experts. Dr\u202fPaula Briggs, a consultant in sexual and reproductive health, explains why experts have raised an alarm about misinformation. Science correspondent Nicola\u202fDavis provides the facts on symptoms, tests and treatments. [1]\n\nDr\u202fBriggs points out that the proliferation of online content has made it easier for myths to spread, especially regarding HRT. She stresses that professional guidance is essential to navigate the complex landscape of perimenopausal care. [1]\n\nDavis outlines the core medical facts that underpin treatment decisions. She discusses the range of symptoms women may experience, the diagnostic tests that can confirm perimenopause, and the evidence\u2011based options for managing symptoms. [1]\n\nPerimenopause is the transitional phase before menopause, during which a woman\u2019s ovaries gradually produce less estrogen. This hormonal shift can last several years and marks the beginning of the final stage of reproductive life. (General context)\n\nWomen in perimenopause often report a variety of symptoms, from hot flashes and night sweats to mood changes and sleep disturbances. Doctors typically use a combination of medical history, symptom diaries, and blood tests to assess hormone levels and confirm the diagnosis. (General context)\n\nTreatment options vary. While HRT can effectively alleviate many symptoms, it is not suitable for everyone. Alternatives such as lifestyle changes, non\u2011hormonal medications, and complementary therapies are also discussed in clinical settings. (General context)\n\nThe primary stakeholders in this conversation are women experiencing perimenopause, healthcare providers who diagnose and treat the condition, and the pharmaceutical industry that develops HRT products. (General context)\n\nWhen misinformation spreads, women may either avoid beneficial treatments or pursue unproven remedies that carry risks. This can lead to prolonged discomfort and a loss of trust in medical advice. (General context)\n\nThe situation underscores the need for clear, evidence\u2011based public health messaging. Media outlets, professional societies, and patient advocacy groups all have a role in ensuring that accurate information reaches those who need it. (Analysis)\n\nLooking ahead, clinicians and researchers are working on refining guidelines for diagnosing and treating perimenopause. Upcoming studies and updated recommendations will likely shape how women and doctors approach this common yet often misunderstood phase of life. (What to watch next)",
-      "sources": [
-        {
-          "n": 1,
-          "label": "The Guardian",
-          "url": "https://www.theguardian.com/science/video/2026/oct/27/perimenopause-is-everywhere-how-do-you-know-if-youre-in-it-video"
-        }
-      ],
-      "original_url": "https://www.theguardian.com/science/video/2026/oct/27/perimenopause-is-everywhere-how-do-you-know-if-youre-in-it-video",
-      "guid": "https://www.theguardian.com/science/video/2026/oct/27/perimenopause-is-everywhere-how-do-you-know-if-youre-in-it-video"
-    },
-    "bbc_96413248": {
-      "id": "bbc_96413248",
-      "title": "Bloodied, dazed and angry - how passengers' rail journey turned to disaster in Spain",
-      "category": "World",
-      "source": "bbc",
-      "time": "2026-10-28T22:26:18",
-      "read": "2 min read",
-      "mode": "compact",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2148/live/b9f2de90-d31d-11f1-b441-2b33b063138f.jpg",
-      "content": "Survivors of a train crash in Toledo province, Spain, described the incident as shocking, panicked, and angry. [1]\n\nThe accident, which occurred on a Wednesday, has drawn attention to rail safety and the authorities\u2019 response to such incidents.\n\nThe crash took place in Toledo province, a region located south of Madrid. Survivors reported feeling shocked by the sudden event, panicked as the train came to an abrupt halt, and angry at the circumstances that led to the disaster.\n\nSpain operates one of the densest rail networks in Europe, with high\u2011speed lines connecting major cities and regional services serving smaller towns. The country\u2019s rail system is governed by stringent safety regulations that include advanced signaling, speed limits, and emergency protocols designed to prevent accidents.\n\nTrain operators are required to maintain rigorous maintenance schedules and to train staff in emergency response. Passengers are typically briefed on safety procedures before departure, and emergency exits are clearly marked throughout the carriages.\n\nThe crash has affected a range of stakeholders: passengers who were on board, the train operator responsible for the service, local authorities who manage emergency response, and the families of those who were injured or lost. The incident has disrupted travel plans and caused emotional distress among those involved.\n\nThe event is likely to prompt an investigation by national rail safety regulators and local law enforcement. The train operator may issue statements regarding the cause of the crash and the measures it will take to prevent future incidents.\n\nThe accident underscores the importance of continuous oversight of rail safety and transparent communication with the public during emergencies. It also highlights the need for ongoing investment in infrastructure and staff training to maintain high safety standards.\n\nAuthorities are expected to release preliminary findings in the coming days, and the train operator is likely to provide updates on service restoration and support for affected passengers. The public will be watching for the official investigation report and any policy changes that may result from this tragedy.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm9qzd47ng98o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "original_url": "https://www.bbc.co.uk/news/articles/cm9qzd47ng98o?at_medium=RSS&at_campaign=rss",
-      "guid": "https://www.bbc.co.uk/news/articles/cm9qzd47ng98o#0"
-    },
-    "npr_f5cbfc20": {
-      "id": "npr_f5cbfc20",
-      "title": "Trump administration wants to remove regulations on a super planet-heating gas",
-      "category": "News",
-      "source": "npr",
-      "time": "2026-10-28T22:26:48",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5751x3235+0+300/resize/1400/quality/85/format/webp/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F59%2Ff8%2F279a0562421d99fc8fa1bcc883cb%2Fap22314703965213.jpg",
-      "content": "The Trump administration has announced plans to roll back a Biden\u2011era rule that aimed to cut methane emissions from the oil and gas sector. [1]\n\nThe move could undermine progress on climate targets and affect the industry\u2019s compliance costs and environmental impact. [1]\n\nIn a recent statement, the administration signaled its intent to remove the regulation, which would have required oil and gas operators to reduce methane leaks. [1] The rule was part of the Biden administration\u2019s broader climate strategy. [1]\n\nMethane is a potent greenhouse gas, roughly 28 times more effective than carbon dioxide over a 100\u2011year period. The oil and gas industry is a major source of methane emissions, and the rule was designed to address this by setting limits and requiring monitoring.\n\nOil and gas companies would face fewer regulatory burdens if the rule is removed, while environmental groups argue the regulation is essential for meeting climate goals.\n\nRemoving the rule could lead to higher methane emissions, potentially slowing progress toward national and international climate commitments.\n\nThe rollback could signal a shift in federal climate policy and affect investor confidence in clean energy initiatives.\n\nThe administration will likely formalize the change in upcoming regulatory filings, and the EPA may issue a notice of proposed rulemaking. Stakeholders will monitor the timeline and potential legal challenges.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "NPR",
-          "url": "https://www.npr.org/2026/10/28/nx-s1-5995910/trump-wants-remove-regulations-planet-heating-methane"
-        }
-      ],
-      "original_url": "https://www.npr.org/2026/10/28/nx-s1-5995910/trump-wants-remove-regulations-planet-heating-methane",
-      "guid": "https://www.npr.org/2026/10/28/nx-s1-5995910/trump-wants-remove-regulations-planet-heating-methane"
-    },
-    "ap_f7081c1f": {
-      "id": "ap_f7081c1f",
-      "title": "US warns allies to prepare for possible Iran strikes, retaliation after elections, AP sources say - AP News",
-      "category": "News",
-      "source": "ap",
-      "time": "2026-10-29T05:17:32",
-      "read": "1 min read",
-      "mode": "compact",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Associated_Press_logo_2012.svg/120px-Associated_Press_logo_2012.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "content": "The United States has warned its allies to prepare for possible Iranian strikes and retaliation following the recent elections, according to AP sources. [1]\n\nThe warning signals a sharp uptick in U.S. concerns about Iran\u2019s potential for military action in the volatile post\u2011election period. It is relevant to U.S. partners in the Middle East, to regional security dynamics, and to the broader international community that monitors Iran\u2019s strategic behavior.\n\nIn a statement reported by AP, Washington urged allied governments to be ready for potential Iranian military actions and retaliatory measures after the Iranian presidential election. The report does not specify which allies were addressed, the exact date of the warning, or the precise nature of the anticipated strikes or retaliation. [1]\n\nThe United States has long pursued a deterrence strategy toward Iran, citing concerns over its nuclear program and regional influence. Historically, the U.S. has issued similar cautions after major political events in Iran, such as the 2009 and 2013 elections, to signal readiness for possible escalation. This approach is part of a broader strategy to protect U.S. interests and those of its allies in the region.\n\nU.S. allies in the Middle East\u2014including Israel, Saudi Arabia, and Gulf Cooperation Council states\u2014are directly affected by such warnings. They may need to adjust defense postures, increase intelligence sharing, and prepare contingency plans. The Iranian government, meanwhile, may interpret the warning as a threat, potentially influencing its strategic calculations.\n\nThe warning could prompt a reassessment of security arrangements in the region, potentially leading to increased military readiness or diplomatic engagement. It also underscores the fragility of the post\u2011election period in Iran, where internal political shifts can trigger external responses.\n\nThe U.S. is expected to issue further guidance to allies in the coming weeks, and diplomatic channels may open to address concerns. Monitoring Iran\u2019s official statements and any changes in its military posture will be key to assessing whether the threat materializes.",
-      "sources": [
-        {
-          "n": 1,
-          "label": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSjBaT3BqdnFQYS1UeUNSUWJLTUljTWt3NnBfQkxBUmtGMUVYSXNCaEFBc1djNkhnZXl2SnFHTDNXZ2taRzlVc0FPSmVmb1k2WG45clBiMVdWQ3lYRFRtWTA5Zk5ySGdjcnBJNzBhNFJDQU5iRWlsSXYwMWRpTW1jRlBGVzgxYTJuanlYc3d5dkRDaFoycnBLVWIydFY?oc=5"
-        }
-      ],
-      "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSjBaT3BqdnFQYS1UeUNSUWJLTUljTWt3NnBfQkxBUmtGMUVYSXNCaEFBc1djNkhnZXl2SnFHTDNXZ2taRzlVc0FPSmVmb1k2WG45clBiMVdWQ3lYRFRtWTA5Zk5ySGdjcnBJNzBhNFJDQU5iRWlsSXYwMWRpTW1jRlBGVzgxYTJuanlYc3d5dkRDaFoycnBLVWIydFY?oc=5",
-      "guid": "CBMinAFBVV95cUxQSjBaT3BqdnFQYS1UeUNSUWJLTUljTWt3NnBfQkxBUmtGMUVYSXNCaEFBc1djNkhnZXl2SnFHTDNXZ2taRzlVc0FPSmVmb1k2WG45clBiMVdWQ3lYRFRtWTA5Zk5ySGdjcnBJNzBhNFJDQU5iRWlsSXYwMWRpTW1jRlBGVzgxYTJuanlYc3d5dkRDaFoycnBLVWIydFY"
-    },
     "cna_ff7510e9": {
       "id": "cna_ff7510e9",
       "title": "NCS opens AI Mission Centre in Ang Mo Kio, to triple embedded AI engineers to over 300 - CNA",
@@ -15999,32 +15919,113 @@
       ],
       "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVU2MWZXcHpRTHBteElFUG1HcFZBcEx6b0RfSmxTSWVHakxmWnRuay1mUUduSVFUTDQzVmxVMzlXTVk0OFYtbHV6OGc2b2F1QmJrMnBDYzAzVEowY3dXTjJ5UzFiSWRVSUFqNE9mUnQ5eFJyU2tDSlpadjV4ZFJPell6RE5BckR4OTlsSDFoN2RCRjR2M1pGbVhWOGpFeHF0U0NNTUw2YnhqNGxBQk1V?oc=5",
       "guid": "CBMirwFBVV95cUxOdVU2MWZXcHpRTHBteElFUG1HcFZBcEx6b0RfSmxTSWVHakxmWnRuay1mUUduSVFUTDQzVmxVMzlXTVk0OFYtbHV6OGc2b2F1QmJrMnBDYzAzVEowY3dXTjJ5UzFiSWRVSUFqNE9mUnQ5eFJyU2tDSlpadjV4ZFJPell6RE5BckR4OTlsSDFoN2RCRjR2M1pGbVhWOGpFeHF0U0NNTUw2YnhqNGxBQk1V"
+    },
+    "bbc_d85228ca": {
+      "id": "bbc_d85228ca",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "category": "Science",
+      "source": "bbc",
+      "time": "2026-12-31T05:50:02",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+      "content": "The Rose Parade in California was postponed for the first time in its 137\u2011year history after a relentless storm forced organizers to cancel the event on New Year\u2019s Day.\u202f[1] The decision marked an unprecedented interruption of a long\u2011standing tradition that has drawn millions of spectators and tourists to the city every January.\u202f[1]\n\nThe parade, renowned for its elaborate floats covered in fresh flowers, was scheduled to begin on January\u202f1 but was halted when weather officials warned of severe conditions.\u202f[1] The storm\u2019s intensity prompted the parade\u2019s organizers to postpone the event, a move that surprised many who had expected the parade to proceed as usual.\u202f[1] The postponement was announced after assessments of the storm\u2019s trajectory and potential hazards indicated that the safety of participants and the public could not be guaranteed.\u202f[1]\n\nThe Rose Parade has a 137\u2011year history, making it one of the oldest and most celebrated New Year\u2019s Day parades in the United States.\u202f[1] Over the decades it has become a symbol of California\u2019s cultural heritage, featuring floats that showcase the state\u2019s agricultural bounty and artistic creativity.\u202f[1] The parade is organized by a non\u2011profit group that works closely with local businesses, volunteers, and municipal authorities to coordinate the event\u2019s logistics and safety measures.\u202f[1]\n\nThe postponement affects thousands of spectators, vendors, and performers who rely on the parade for income and exposure.\u202f[1] Many vendors, who set up stalls along the route, face financial losses due to the sudden cancellation, while performers who have rehearsed for months must adjust their schedules.\u202f[1] The event also has significant economic implications for the city, as the parade attracts visitors who spend on hotels, restaurants, and retail.\u202f[1]\n\nThe decision to postpone may prompt a review of the parade\u2019s contingency plans and weather monitoring protocols.\u202f[1] Organizers are likely to evaluate whether additional measures\u2014such as more robust real\u2011time weather tracking or earlier decision thresholds\u2014could prevent future disruptions.\u202f[1] The incident also raises questions about how the parade\u2019s long\u2011standing traditions can adapt to increasingly unpredictable weather patterns.\u202f[1]\n\nIn the coming days, parade officials are expected to announce a new date or rescheduling plan, while weather agencies continue to monitor the storm\u2019s path.\u202f[1] Spectators and participants will need to stay informed through official channels for updates on the parade\u2019s status and any changes to the event\u2019s schedule.\u202f[1]",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo#0"
+    },
+    "bbc_204a9659": {
+      "id": "bbc_204a9659",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "category": "Science",
+      "source": "bbc",
+      "time": "2026-12-31T05:51:54",
+      "read": "2 min read",
+      "mode": "compact",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d14/live/a1b81590-fd46-11f1-846a-eb263a05727a.jpg",
+      "content": "England\u2019s record\u2011breaking coastal path is being rerouted inland as the forces of nature increasingly threaten its viability.1\n\nThe path, a major attraction for walkers and a vital ecological corridor, will see its future altered, with implications for local economies, conservation efforts, and the broader strategy for protecting England\u2019s shoreline.\n\nThe decision comes after a series of incidents in which sections of the path were washed away or rendered unsafe by erosion and storm damage. The authorities responsible for the path\u2019s maintenance have therefore begun to explore options for moving vulnerable stretches further inland.1\n\nThese incidents are part of a broader pattern of coastal degradation that has affected many parts of England\u2019s shoreline in recent years. The path\u2019s management has had to respond to the changing conditions in order to preserve public access and safety.\n\nManaged coastal paths are maintained by national bodies that balance public use with environmental protection. They provide continuous access along the coast while implementing measures to mitigate erosion, protect wildlife habitats, and ensure the long\u2011term sustainability of the shoreline.\n\nThe path\u2019s record\u2011breaking status refers to its length and the fact that it is the longest managed coastal path in the world, stretching continuously along England\u2019s coast.1\n\nThe forces of nature driving the need for relocation include rising sea levels, increased storm frequency, and accelerated coastal erosion. These factors have intensified over recent decades, placing additional pressure on coastal infrastructure and natural habitats.\n\nStakeholders in the path\u2019s future include local communities that depend on tourism, businesses that benefit from the foot traffic, conservation groups that monitor the ecological impact, and the wider public who use the path for recreation and education.\n\nRelocating sections of the path inland would require new infrastructure, such as bridges, footbridges, and signage, and could alter existing habitats. Environmental assessments will be necessary to evaluate the potential impacts on local ecosystems and to ensure compliance with conservation regulations.\n\nThe move could set a precedent for other coastal paths facing similar threats, underscoring the need for adaptive management strategies that anticipate and respond to climate\u2011related risks. It highlights the broader challenge of balancing public access with the protection of vulnerable coastal environments.\n\nThe cost of relocation remains uncertain, and authorities are exploring funding options that may involve government grants, private partnerships, or community fundraising initiatives.\n\nAuthorities are expected to publish a detailed plan within the next year, outlining the proposed routes, environmental assessments, and consultation processes. The timeline for implementation and the final decision will depend on the outcomes of these studies and the availability of resources.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+      "guid": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o#0"
+    },
+    "abcau_adc38b69": {
+      "id": "abcau_adc38b69",
+      "title": "Cubans in Australia experiencing anger and hope over US strikes - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+      "category": "World",
+      "source": "abcau",
+      "time": "2026-12-31T05:51:56",
+      "read": "1 min read",
+      "mode": "compact",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27450%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%231a1a1a%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27hsl%28296%2C45%25%2C16%25%29%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%27256%27%20cy%3D%27297%27%20r%3D%27140%27%20fill%3D%27hsl%28336%2C55%25%2C45%25%29%27%20opacity%3D%270.18%27%2F%3E%3C%2Fsvg%3E",
+      "content": "Cubans living in Australia are reacting with a mix of anger and hope to recent U.S. strikes against Cuba.\u202f[1]\n\nThe emotional response reflects the complex feelings of the Cuban diaspora, who view the U.S. actions as both a threat to their homeland and a possible catalyst for change. The sentiment matters to Australian Cuban communities and to policymakers who monitor how diaspora groups interpret U.S. foreign policy.\n\nAccording to ABC News, Cuban Australians have expressed anger over the U.S. strikes, but also hope that these actions might lead to reforms in Cuba. The reporting does not detail the specific nature of the strikes or the reactions beyond these emotions, nor does it provide dates or figures.\u202f[1]\n\nThe U.S. has a long history of sanctions and military actions against Cuba, beginning in the 1960s. These measures have shaped Cuban society and the political views of the diaspora, who often maintain close ties to the island through family, cultural events, and community organizations.\n\nCuban Australians, as a minority community, are directly affected by U.S. policies that influence their homeland. Their emotional response indicates a divided perspective on the efficacy of U.S. pressure. The Australian government may monitor diaspora sentiment for diplomatic considerations, especially as it relates to bilateral relations with Cuba and the broader Caribbean region.\n\nThe mixed feelings suggest that U.S. actions may not uniformly galvanize opposition within the Cuban diaspora. The hope expressed could indicate a belief that external pressure might open avenues for dialogue or reform, though the limited reporting does not confirm how widespread or sustained this optimism is.\n\nFuture coverage may clarify the specifics of the U.S. strikes and the community\u2019s response. Australian authorities may engage with Cuban community leaders to gauge sentiment, and subsequent U.S. policy moves toward Cuba will likely influence the diaspora\u2019s outlook.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "ABC News (Australia)",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQclAzOW5aSUpUNWJUZkJPOElnNlkyQ1IwMDh6OTVaalZrendSWERkWmF4MXdYcGhqWkw3UDFFZktzQmVCVTlTRGhEcWtaSXMzcHh0RDl0QUFmVjVVYXdEUG4zTE9VbnF6QzhPNlFfeFZrOXBZNkZpREE4MTNyTDBqdXdvYlF2S0pYRnNYbU5lU3VhS2xXS0paeW41X1NBaENCUmprNUZDSm5WOVJmdHcxYU10Zw?oc=5"
+        }
+      ],
+      "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQclAzOW5aSUpUNWJUZkJPOElnNlkyQ1IwMDh6OTVaalZrendSWERkWmF4MXdYcGhqWkw3UDFFZktzQmVCVTlTRGhEcWtaSXMzcHh0RDl0QUFmVjVVYXdEUG4zTE9VbnF6QzhPNlFfeFZrOXBZNkZpREE4MTNyTDBqdXdvYlF2S0pYRnNYbU5lU3VhS2xXS0paeW41X1NBaENCUmprNUZDSm5WOVJmdHcxYU10Zw?oc=5",
+      "guid": "CBMiswFBVV95cUxQclAzOW5aSUpUNWJUZkJPOElnNlkyQ1IwMDh6OTVaalZrendSWERkWmF4MXdYcGhqWkw3UDFFZktzQmVCVTlTRGhEcWtaSXMzcHh0RDl0QUFmVjVVYXdEUG4zTE9VbnF6QzhPNlFfeFZrOXBZNkZpREE4MTNyTDBqdXdvYlF2S0pYRnNYbU5lU3VhS2xXS0paeW41X1NBaENCUmprNUZDSm5WOVJmdHcxYU10Zw"
+    },
+    "berkeleyuniv_8f33f4f1": {
+      "id": "berkeleyuniv_8f33f4f1",
+      "title": "Tackling air pollution on a human scale, in West Oakland and beyond",
+      "category": "Science",
+      "source": "berkeleyuniv",
+      "time": "2026-12-31T05:52:25",
+      "read": "2 min read",
+      "mode": "long",
+      "image": "https://news.berkeley.edu/wp-content/uploads/2026/12/oakland_air-1024x620.jpg",
+      "content": "UC Berkeley researchers have refined a way to measure hyperlocal air pollution \u2014 and identify the sources of that dirty air. The post appeared first on Berkeley News. [1]\n\nThe new approach matters because air quality can differ dramatically over a few city blocks, and communities that live near major roads or industrial facilities often experience higher exposure than regional monitoring stations indicate. Understanding these fine\u2011scale variations can inform public health advisories, zoning decisions, and targeted pollution\u2011control measures.\n\nIn the study, the researchers developed a method that combines high\u2011resolution data collection with analytical techniques to pinpoint where pollutants originate. The work was reported in a Berkeley News article that highlighted the potential to apply the technique in West Oakland and other urban neighborhoods.\n\nHistorically, air\u2011quality monitoring has relied on fixed stations that provide data averaged over large areas. These stations are valuable for tracking long\u2011term trends but lack the spatial granularity needed to assess exposure for individual residents or to identify specific emission sources within a city block.\n\nWest Oakland is a community that has long been concerned about local air\u2011quality conditions. The new measurement technique could give residents and local advocates a clearer picture of which activities\u2014whether traffic, freight rail, or other sources\u2014contribute most to their daily exposure.\n\nStakeholders likely to use the data include residents, community groups, city planners, and environmental regulators. By knowing where pollution is coming from, these parties can design more effective interventions, such as traffic\u2011flow adjustments or stricter emissions controls for nearby facilities.\n\nIf the method proves reliable, it could help reduce health risks associated with fine\u2011particle pollution, which is linked to respiratory and cardiovascular problems. More precise source attribution also supports equitable environmental decision\u2011making by ensuring that interventions target the most affected areas.\n\nThe refined approach could serve as a model for other cities seeking to move beyond broad\u2011scale monitoring. However, the study\u2019s limitations\u2014such as the need for dense sensor networks and the accuracy of source\u2011attribution algorithms\u2014will need to be addressed in future work.\n\nResearchers are expected to publish detailed methodology and results in a peer\u2011reviewed journal, and city officials may consider incorporating the technique into official air\u2011quality monitoring plans. The next steps will determine how quickly the approach can be scaled and integrated into policy frameworks.",
+      "sources": [
+        {
+          "n": 1,
+          "label": "UC Berkeley News",
+          "url": "https://news.berkeley.edu/2026/12/28/tackling-air-pollution-on-a-human-scale-in-west-oakland-and-beyond/"
+        }
+      ],
+      "original_url": "https://news.berkeley.edu/2026/12/28/tackling-air-pollution-on-a-human-scale-in-west-oakland-and-beyond/",
+      "guid": "https://news.berkeley.edu/?p=143545"
     }
   },
   "featured": {
-    "hero": "bbc_cdecff61",
+    "hero": "bbc_d85228ca",
     "stack": [
-      "france24_e13e11ef",
-      "bangkokpost_474830a4",
-      "ap_87a35b79"
+      "bbc_204a9659",
+      "abcau_adc38b69",
+      "berkeleyuniv_8f33f4f1"
     ],
     "latest": [
+      "berkeleyuniv_8f33f4f1",
+      "abcau_adc38b69",
+      "bbc_204a9659",
+      "bbc_cdecff61",
       "ap_87a35b79",
-      "bangkokpost_474830a4",
-      "france24_e13e11ef",
-      "irishtimes_3277e5d4",
-      "pbs_41ae3f8e",
-      "japantimes_033389c2"
+      "bangkokpost_474830a4"
     ],
     "world": [
+      "abcau_adc38b69",
       "france24_e13e11ef",
       "bangkokpost_474830a4",
-      "straitstimes_6a04a987",
-      "irishtimes_3277e5d4"
+      "straitstimes_6a04a987"
     ]
   },
   "categoryIndex": {
     "News": [
+      "pbs_41ae3f8e",
       "pbs_d2104b3e",
       "npr_90570568",
       "ap_63cdfc21",
@@ -16033,20 +16034,19 @@
       "npr_e02fbee4",
       "ap_2a7ec7e0",
       "pbs_1a02f9b0",
-      "ap_941c4929",
-      "pbs_0aa0aade"
+      "ap_941c4929"
     ],
     "World": [
+      "france24_e13e11ef",
+      "irishtimes_3277e5d4",
+      "japantimes_033389c2",
       "straitstimes_6a04a987",
       "bangkokpost_4a728b25",
       "straitstimes_53a5f3a8",
       "cna_dce4c5e1",
       "france24_1803645d",
       "japantimes_e96828c6",
-      "france24_bc90c1fb",
-      "straitstimes_f7552521",
-      "cna_08662b11",
-      "bbc_6703d293"
+      "france24_bc90c1fb"
     ],
     "Politics": [
       "bbc_aa53651c",
@@ -16109,7 +16109,7 @@
       "googlenews_12f9ca23"
     ]
   },
-  "breaking": "German police charge man with murder after fire triggers apartment collapse",
+  "breaking": "Cubans in Australia experiencing anger and hope over US strikes - ABC News & Headlines \u2013 Australian ",
   "events": [
     {
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status - The Ne",
@@ -16123,9 +16123,9 @@
     }
   ],
   "mostRead": [
+    "California's Rose Parade postponed for first time ever over relentless storm",
+    "England's record-breaking coastal path facing rerouting in battle with sea",
     "Be vigilant for end-of-year heart attack spike, NHS warns",
-    "Surprise sisters to epic journeys - five remarkable stories we heard this year",
-    "Trump plans to ban money transfers from the US to Somalia",
-    "German police charge man with murder after fire triggers apartment collapse"
+    "Surprise sisters to epic journeys - five remarkable stories we heard this year"
   ]
 }
